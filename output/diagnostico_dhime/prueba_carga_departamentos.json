@@ -1,0 +1,349 @@
+{
+  "seleccion": {
+    "ok": true,
+    "texto": "Precipitación",
+    "valor": "PRECIPITACION"
+  },
+  "inicial": [
+    {
+      "cantidadDatos": 27,
+      "habilitado": false,
+      "id": "Parametro",
+      "kendo": true,
+      "opciones": [
+        {
+          "texto": "Seleccione Variable...",
+          "valor": "seleccione"
+        },
+        {
+          "texto": "Altura de la base de la nube",
+          "valor": "ALTURA"
+        },
+        {
+          "texto": "Ángulo de elevación de la nube",
+          "valor": "ANG ELEVACION"
+        },
+        {
+          "texto": "Brillo solar",
+          "valor": "BRILLO SOLAR"
+        },
+        {
+          "texto": "Caudal",
+          "valor": "CAUDAL"
+        },
+        {
+          "texto": "Clasificación de la nube",
+          "valor": "TIPO NUBOSIDAD"
+        },
+        {
+          "texto": "Concentración media de sedimentos",
+          "valor": "CM"
+        },
+        {
+          "texto": "Concentración superficial de sedimentos",
+          "valor": "CS"
+        },
+        {
+          "texto": "Dirección del viento",
+          "valor": "DIR VIENTO"
+        },
+        {
+          "texto": "Dirección nube convectiva",
+          "valor": "DIR NUBOSIDAD"
+        },
+        {
+          "texto": "Estado suelo",
+          "valor": "ESTADO SUELO"
+        },
+        {
+          "texto": "Evaporación",
+          "valor": "EVAPORACION"
+        },
+        {
+          "texto": "Fenómenos atmosféricos",
+          "valor": "FEN ATMOS"
+        },
+        {
+          "texto": "Humedad del suelo",
+          "valor": "HUM SUELO"
+        },
+        {
+          "texto": "Humedad relativa",
+          "valor": "HUM RELATIVA"
+        },
+        {
+          "texto": "Nivel",
+          "valor": "NIVEL"
+        },
+        {
+          "texto": "Nubosidad",
+          "valor": "NUBOSIDAD"
+        },
+        {
+          "texto": "Número de días con lluvia",
+          "valor": "DURACION"
+        },
+        {
+          "texto": "Precipitación",
+          "valor": "PRECIPITACION"
+        },
+        {
+          "texto": "Presión atmosférica",
+          "valor": "PRES ATMOS"
+        },
+        {
+          "texto": "Radiación ultravioleta",
+          "valor": "RAD UV"
+        },
+        {
+          "texto": "Radicación solar",
+          "valor": "RAD SOLAR"
+        },
+        {
+          "texto": "Temperatura",
+          "valor": "TEMPERATURA"
+        },
+        {
+          "texto": "Temperatura del suelo",
+          "valor": "TEMP SUELO"
+        },
+        {
+          "texto": "Tensión vapor",
+          "valor": "TENSION VAPOR"
+        },
+        {
+          "texto": "Transporte de sedimentos",
+          "valor": "TM"
+        },
+        {
+          "texto": "Velocidad del viento",
+          "valor": "VEL VIENTO"
+        }
+      ],
+      "valor": "seleccione"
+    },
+    {
+      "cantidadDatos": 1,
+      "habilitado": false,
+      "id": "deptos",
+      "kendo": true,
+      "opciones": [
+        {
+          "texto": "Seleccione Departamento...",
+          "valor": "Seleccione Departamento..."
+        }
+      ],
+      "valor": "Seleccione Departamento..."
+    },
+    {
+      "cantidadDatos": 1,
+      "habilitado": false,
+      "id": "municipio",
+      "kendo": true,
+      "opciones": [
+        {
+          "texto": "Seleccione Municipio...",
+          "valor": "Seleccione Municipio..."
+        }
+      ],
+      "valor": "Seleccione Municipio..."
+    },
+    {
+      "cantidadDatos": 1,
+      "habilitado": false,
+      "id": "Codigo",
+      "kendo": true,
+      "opciones": [
+        {
+          "texto": "Seleccione Código...",
+          "valor": "Seleccione Código..."
+        }
+      ],
+      "valor": "Seleccione Código..."
+    },
+    {
+      "cantidadDatos": 1,
+      "habilitado": false,
+      "id": "Estacion",
+      "kendo": true,
+      "opciones": [
+        {
+          "texto": "Seleccione Nombre...",
+          "valor": "Seleccione Nombre..."
+        }
+      ],
+      "valor": "Seleccione Nombre..."
+    }
+  ],
+  "despues": [
+    {
+      "cantidadDatos": 27,
+      "habilitado": false,
+      "id": "Parametro",
+      "kendo": true,
+      "opciones": [
+        {
+          "texto": "Seleccione Variable...",
+          "valor": "seleccione"
+        },
+        {
+          "texto": "Altura de la base de la nube",
+          "valor": "ALTURA"
+        },
+        {
+          "texto": "Ángulo de elevación de la nube",
+          "valor": "ANG ELEVACION"
+        },
+        {
+          "texto": "Brillo solar",
+          "valor": "BRILLO SOLAR"
+        },
+        {
+          "texto": "Caudal",
+          "valor": "CAUDAL"
+        },
+        {
+          "texto": "Clasificación de la nube",
+          "valor": "TIPO NUBOSIDAD"
+        },
+        {
+          "texto": "Concentración media de sedimentos",
+          "valor": "CM"
+        },
+        {
+          "texto": "Concentración superficial de sedimentos",
+          "valor": "CS"
+        },
+        {
+          "texto": "Dirección del viento",
+          "valor": "DIR VIENTO"
+        },
+        {
+          "texto": "Dirección nube convectiva",
+          "valor": "DIR NUBOSIDAD"
+        },
+        {
+          "texto": "Estado suelo",
+          "valor": "ESTADO SUELO"
+        },
+        {
+          "texto": "Evaporación",
+          "valor": "EVAPORACION"
+        },
+        {
+          "texto": "Fenómenos atmosféricos",
+          "valor": "FEN ATMOS"
+        },
+        {
+          "texto": "Humedad del suelo",
+          "valor": "HUM SUELO"
+        },
+        {
+          "texto": "Humedad relativa",
+          "valor": "HUM RELATIVA"
+        },
+        {
+          "texto": "Nivel",
+          "valor": "NIVEL"
+        },
+        {
+          "texto": "Nubosidad",
+          "valor": "NUBOSIDAD"
+        },
+        {
+          "texto": "Número de días con lluvia",
+          "valor": "DURACION"
+        },
+        {
+          "texto": "Precipitación",
+          "valor": "PRECIPITACION"
+        },
+        {
+          "texto": "Presión atmosférica",
+          "valor": "PRES ATMOS"
+        },
+        {
+          "texto": "Radiación ultravioleta",
+          "valor": "RAD UV"
+        },
+        {
+          "texto": "Radicación solar",
+          "valor": "RAD SOLAR"
+        },
+        {
+          "texto": "Temperatura",
+          "valor": "TEMPERATURA"
+        },
+        {
+          "texto": "Temperatura del suelo",
+          "valor": "TEMP SUELO"
+        },
+        {
+          "texto": "Tensión vapor",
+          "valor": "TENSION VAPOR"
+        },
+        {
+          "texto": "Transporte de sedimentos",
+          "valor": "TM"
+        },
+        {
+          "texto": "Velocidad del viento",
+          "valor": "VEL VIENTO"
+        }
+      ],
+      "valor": "PRECIPITACION"
+    },
+    {
+      "cantidadDatos": 1,
+      "habilitado": false,
+      "id": "deptos",
+      "kendo": true,
+      "opciones": [
+        {
+          "texto": "Seleccione Departamento...",
+          "valor": "seleccione"
+        }
+      ],
+      "valor": "seleccione"
+    },
+    {
+      "cantidadDatos": 1,
+      "habilitado": false,
+      "id": "municipio",
+      "kendo": true,
+      "opciones": [
+        {
+          "texto": "Seleccione Municipio...",
+          "valor": "seleccione"
+        }
+      ],
+      "valor": "seleccione"
+    },
+    {
+      "cantidadDatos": 1,
+      "habilitado": false,
+      "id": "Codigo",
+      "kendo": true,
+      "opciones": [
+        {
+          "texto": "Seleccione Código...",
+          "valor": "Seleccione Código..."
+        }
+      ],
+      "valor": "Seleccione Código..."
+    },
+    {
+      "cantidadDatos": 1,
+      "habilitado": false,
+      "id": "Estacion",
+      "kendo": true,
+      "opciones": [
+        {
+          "texto": "Seleccione Nombre...",
+          "valor": "Seleccione Nombre..."
+        }
+      ],
+      "valor": "Seleccione Nombre..."
+    }
+  ]
+}

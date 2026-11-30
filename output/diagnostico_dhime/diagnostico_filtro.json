@@ -1,0 +1,312 @@
+{
+  "botones": [
+    {
+      "clase": "k-select",
+      "html": "<span unselectable=\"on\" class=\"k-select\" role=\"button\" aria-controls=\"datepicker_dateview\"><span unselectable=\"on\" class=\"k-icon k-i-calendar\">select</span></span>",
+      "id": "",
+      "tag": "SPAN",
+      "texto": "select",
+      "title": "",
+      "visible": true
+    },
+    {
+      "clase": "k-select",
+      "html": "<span unselectable=\"on\" class=\"k-select\" role=\"button\" aria-controls=\"datepicker1_dateview\"><span unselectable=\"on\" class=\"k-icon k-i-calendar\">select</span></span>",
+      "id": "",
+      "tag": "SPAN",
+      "texto": "select",
+      "title": "",
+      "visible": true
+    }
+  ],
+  "combos": [
+    {
+      "id": "Parametro",
+      "opciones": [
+        {
+          "texto": "Seleccione Variable...",
+          "valor": "seleccione"
+        },
+        {
+          "texto": "Altura de la base de la nube",
+          "valor": "ALTURA"
+        },
+        {
+          "texto": "Ángulo de elevación de la nube",
+          "valor": "ANG ELEVACION"
+        },
+        {
+          "texto": "Brillo solar",
+          "valor": "BRILLO SOLAR"
+        },
+        {
+          "texto": "Caudal",
+          "valor": "CAUDAL"
+        },
+        {
+          "texto": "Clasificación de la nube",
+          "valor": "TIPO NUBOSIDAD"
+        },
+        {
+          "texto": "Concentración media de sedimentos",
+          "valor": "CM"
+        },
+        {
+          "texto": "Concentración superficial de sedimentos",
+          "valor": "CS"
+        },
+        {
+          "texto": "Dirección del viento",
+          "valor": "DIR VIENTO"
+        },
+        {
+          "texto": "Dirección nube convectiva",
+          "valor": "DIR NUBOSIDAD"
+        },
+        {
+          "texto": "Estado suelo",
+          "valor": "ESTADO SUELO"
+        },
+        {
+          "texto": "Evaporación",
+          "valor": "EVAPORACION"
+        },
+        {
+          "texto": "Fenómenos atmosféricos",
+          "valor": "FEN ATMOS"
+        },
+        {
+          "texto": "Humedad del suelo",
+          "valor": "HUM SUELO"
+        },
+        {
+          "texto": "Humedad relativa",
+          "valor": "HUM RELATIVA"
+        },
+        {
+          "texto": "Nivel",
+          "valor": "NIVEL"
+        },
+        {
+          "texto": "Nubosidad",
+          "valor": "NUBOSIDAD"
+        },
+        {
+          "texto": "Número de días con lluvia",
+          "valor": "DURACION"
+        },
+        {
+          "texto": "Precipitación",
+          "valor": "PRECIPITACION"
+        },
+        {
+          "texto": "Presión atmosférica",
+          "valor": "PRES ATMOS"
+        },
+        {
+          "texto": "Radiación ultravioleta",
+          "valor": "RAD UV"
+        },
+        {
+          "texto": "Radicación solar",
+          "valor": "RAD SOLAR"
+        },
+        {
+          "texto": "Temperatura",
+          "valor": "TEMPERATURA"
+        },
+        {
+          "texto": "Temperatura del suelo",
+          "valor": "TEMP SUELO"
+        },
+        {
+          "texto": "Tensión vapor",
+          "valor": "TENSION VAPOR"
+        },
+        {
+          "texto": "Transporte de sedimentos",
+          "valor": "TM"
+        },
+        {
+          "texto": "Velocidad del viento",
+          "valor": "VEL VIENTO"
+        }
+      ],
+      "valor": "seleccione",
+      "visible": false
+    },
+    {
+      "id": "FrecuenciaE",
+      "opciones": [
+        {
+          "texto": "Seleccione Frecuencia...",
+          "valor": "Seleccione Frecuencia..."
+        },
+        {
+          "texto": "Decadal",
+          "valor": "Decadal"
+        },
+        {
+          "texto": "Multianual",
+          "valor": "Multianual"
+        }
+      ],
+      "valor": "Seleccione Frecuencia...",
+      "visible": false
+    },
+    {
+      "id": "ParametroE",
+      "opciones": [
+        {
+          "texto": "Seleccione Variable...",
+          "valor": "Seleccione Variable..."
+        }
+      ],
+      "valor": "Seleccione Variable...",
+      "visible": false
+    },
+    {
+      "id": "deptos",
+      "opciones": [
+        {
+          "texto": "Seleccione Departamento...",
+          "valor": "Seleccione Departamento..."
+        }
+      ],
+      "valor": "Seleccione Departamento...",
+      "visible": false
+    },
+    {
+      "id": "municipio",
+      "opciones": [
+        {
+          "texto": "Seleccione Municipio...",
+          "valor": "Seleccione Municipio..."
+        }
+      ],
+      "valor": "Seleccione Municipio...",
+      "visible": false
+    },
+    {
+      "id": "Codigo",
+      "opciones": [
+        {
+          "texto": "Seleccione Código...",
+          "valor": "Seleccione Código..."
+        }
+      ],
+      "valor": "Seleccione Código...",
+      "visible": false
+    },
+    {
+      "id": "Estacion",
+      "opciones": [
+        {
+          "texto": "Seleccione Nombre...",
+          "valor": "Seleccione Nombre..."
+        }
+      ],
+      "valor": "Seleccione Nombre...",
+      "visible": false
+    },
+    {
+      "id": "deptos2",
+      "opciones": [
+        {
+          "texto": "Seleccione Departamento...",
+          "valor": "Seleccione Departamento..."
+        }
+      ],
+      "valor": "Seleccione Departamento...",
+      "visible": false
+    },
+    {
+      "id": "municipio2",
+      "opciones": [
+        {
+          "texto": "Seleccione Municipio...",
+          "valor": "Seleccione Municipio..."
+        }
+      ],
+      "valor": "Seleccione Municipio...",
+      "visible": false
+    },
+    {
+      "id": "nombreEstacion",
+      "opciones": [
+        {
+          "texto": "Seleccione Nombre...",
+          "valor": "Seleccione Nombre..."
+        }
+      ],
+      "valor": "Seleccione Nombre...",
+      "visible": false
+    }
+  ],
+  "tablas": [
+    {
+      "filas": 3,
+      "html": "<table>\n                        <tbody><tr>\n                            <td style=\"width: 100px\">\n                                Variable:\n                            </td>\n                            <td>\n                                <span style=\"width: 219px;\" class=\"k-widget k-dropdown k-header\" unselectable=\"on\" role=\"listbox\" aria-haspopup=\"true\" aria-expanded=\"false\" tabindex=\"0\" aria-owns=\"Parametro_listbox\" aria-disabled=\"false\" aria-readonly=\"false\" aria-busy=\"false\" aria-activedescendant=\"48e5f8cd-c439-477e-9b98-0686183c8a7e\"><span unselectable=\"on\" class=\"k-dropdown-wrap k-state-default\"><span unselectable=\"on\" class=\"k-input\">Seleccione Variable...</span><span unselectable=\"on\" class=\"k-select\"><span unselectable=\"on\" class=\"k-icon k-i-arrow-s\">select</span></span></span><select id=\"Parametro\" multiple=\"multiple\" style=\"width: 219px; display: none;\" data-placeholder=\"Seleccione Parámetro...\" data-role=\"dropdownlist\"><option value=\"seleccione\" selected=\"selected\">Seleccione Variable...</option><option value=\"ALTURA\">Altura de la base de la nube</option><option value=\"ANG ELEVACION\">Ángulo de elevación de la nube</option><option value=\"BRILLO SOLAR\">Brillo solar</option><option value=\"CAUDAL\">Caudal</option><option value=\"TIPO NUBOSIDAD\">Clasificación de la nube</option><option value=\"CM\">Concentración media de sedimentos</option><option value=\"CS\">Concentración superficial de sedimentos</option><option value=\"DIR VIENTO\">Dirección del viento</option><option val",
+      "id": "",
+      "indice": 0,
+      "texto": "Variable: Seleccione Variable... select Parámetro:"
+    },
+    {
+      "filas": 3,
+      "html": "<table>\n                        <tbody><tr>\n                            <td style=\"width: 100px\">\n                                * Frecuencia:\n                            </td>\n                            <td>\n                                <span style=\"width: 250px;\" class=\"k-widget k-dropdown k-header\" unselectable=\"on\" role=\"listbox\" aria-haspopup=\"true\" aria-expanded=\"false\" tabindex=\"0\" aria-owns=\"FrecuenciaE_listbox\" aria-disabled=\"false\" aria-readonly=\"false\" aria-busy=\"false\" aria-activedescendant=\"4d3abf75-82f5-47dc-9736-c921431db3f3\"><span unselectable=\"on\" class=\"k-dropdown-wrap k-state-default\"><span unselectable=\"on\" class=\"k-input\">Seleccione Frecuencia...</span><span unselectable=\"on\" class=\"k-select\"><span unselectable=\"on\" class=\"k-icon k-i-arrow-s\">select</span></span></span><select id=\"FrecuenciaE\" multiple=\"multiple\" style=\"width: 250px; display: none;\" data-placeholder=\"Seleccione Frecuencia...\" data-role=\"dropdownlist\"><option value=\"Seleccione Frecuencia...\" selected=\"selected\">Seleccione Frecuencia...</option><option value=\"Decadal\">Decadal</option><option value=\"Multianual\">Multianual</option></select></span>\n                            </td>\n                        </tr>\n                        <tr>\n                            <td>\n                                * Variable:\n                            </td>\n                            <td>\n                                <span style=\"width: 250px;\" class=\"k-widget k-dropdown k-header\" unselectable",
+      "id": "",
+      "indice": 1,
+      "texto": "* Frecuencia: Seleccione Frecuencia...selectSeleccione Frecuencia...DecadalMultianual * Variable: Seleccione Variable...selectSeleccione Variable... * Parámetro:"
+    },
+    {
+      "filas": 1,
+      "html": "<table id=\"tablaEst\" style=\"width: 100%\">\n                        <tbody><tr>\n                            <td align=\"center\">\n                                <div class=\"dijit dijitReset dijitInline dijitRadio dijitRadioChecked dijitChecked\" role=\"presentation\" widgetid=\"completaEst\"><input name=\"listadosEst\" type=\"radio\" role=\"radio\" aria-checked=\"true\" class=\"dijitReset dijitCheckBoxInput\" data-dojo-attach-point=\"focusNode\" data-dojo-attach-event=\"ondijitclick:_onClick\" tabindex=\"0\" id=\"completaEst\" value=\" \" checked=\"checked\" style=\"user-select: none;\"></div>\n                            </td>\n                            <td>\n                                <label for=\"completa\">Lista Completa</label>\n                            </td>\n                            <td align=\"center\">\n                                <div class=\"dijit dijitReset dijitInline dijitRadio\" role=\"presentation\" widgetid=\"abreviadoEst\"><input name=\"listadosEst\" type=\"radio\" role=\"radio\" aria-checked=\"false\" class=\"dijitReset dijitCheckBoxInput\" data-dojo-attach-point=\"focusNode\" data-dojo-attach-event=\"ondijitclick:_onClick\" tabindex=\"0\" id=\"abreviadoEst\" value=\" \" style=\"user-select: none;\"></div>\n                            </td>\n                            <td>\n                                <label for=\"abreviado\">Listado abreviado</label>\n                            </td>\n                        </tr>\n                    </tbody></table>",
+      "id": "tablaEst",
+      "indice": 2,
+      "texto": "Lista Completa Listado abreviado"
+    },
+    {
+      "filas": 1,
+      "html": "<table id=\"tablaEsp\" style=\"width: 100%;display: none\">\n                        <tbody><tr>\n                            <td align=\"center\">\n                                <div class=\"dijit dijitReset dijitInline dijitRadio dijitRadioChecked dijitChecked\" role=\"presentation\" widgetid=\"completaEsp\"><input name=\"listadosEsp\" type=\"radio\" role=\"radio\" aria-checked=\"true\" class=\"dijitReset dijitCheckBoxInput\" data-dojo-attach-point=\"focusNode\" data-dojo-attach-event=\"ondijitclick:_onClick\" tabindex=\"0\" id=\"completaEsp\" value=\" \" checked=\"checked\" style=\"user-select: none;\"></div>\n                            </td>\n                            <td>\n                                <label for=\"completa\">Lista Completa</label>\n                            </td>\n                            <td align=\"center\">\n                                <div class=\"dijit dijitReset dijitInline dijitRadio\" role=\"presentation\" widgetid=\"abreviadoEsp\"><input name=\"listadosEsp\" type=\"radio\" role=\"radio\" aria-checked=\"false\" class=\"dijitReset dijitCheckBoxInput\" data-dojo-attach-point=\"focusNode\" data-dojo-attach-event=\"ondijitclick:_onClick\" tabindex=\"0\" id=\"abreviadoEsp\" value=\" \" style=\"user-select: none;\"></div>\n                            </td>\n                            <td>\n                                <label for=\"abreviado\">Listado abreviado</label>\n                            </td>\n                        </tr>\n                    </tbody></table>",
+      "id": "tablaEsp",
+      "indice": 3,
+      "texto": "Lista Completa Listado abreviado"
+    },
+    {
+      "filas": 2,
+      "html": "<table style=\"font-size:12px;width:100%;margin-top:10px\">\n                    <tbody><tr>\n                        <td align=\"center\" style=\"background:#3343a4;padding:5px;color:white;width: 10%\">\n\n                        </td>\n                        <td align=\"center\" style=\"background:#3343a4;padding:5px;color:white;width: 90%\">\n                            Descripción\n                        </td>\n                    </tr>\n                    <tr>\n                        <td colspan=\"2\">\n                            <input id=\"search\" type=\"text\" placeholder=\"Busqueda\" style=\"width: 100%;\n                            padding: 12px 20px;\n                            margin: 8px 0;\n                            display: inline-block;\n                            border: 1px solid #ccc;\n                            border-radius: 4px;\n                            box-sizing: border-box;\" onkeyup=\"buscadorVariables()\">\n                        </td>\n                    </tr>\n                </tbody></table>",
+      "id": "",
+      "indice": 4,
+      "texto": "Descripción"
+    },
+    {
+      "filas": 4,
+      "html": "<table>\n                    <tbody><tr>\n                        <td style=\"width: 100px\">\n                            Departamento:\n                            <label style=\"color: red;\">*</label>\n                        </td>\n                        <td>\n                            <span class=\"k-widget k-dropdown k-header\" unselectable=\"on\" role=\"listbox\" aria-haspopup=\"true\" aria-expanded=\"false\" tabindex=\"0\" aria-owns=\"deptos_listbox\" aria-disabled=\"false\" aria-readonly=\"false\" aria-busy=\"false\" aria-activedescendant=\"7f3388d4-542c-41d6-ae66-f4cfa18ec544\" style=\"width: 250px;\"><span unselectable=\"on\" class=\"k-dropdown-wrap k-state-default\"><span unselectable=\"on\" class=\"k-input\">Seleccione Departamento...</span><span unselectable=\"on\" class=\"k-select\"><span unselectable=\"on\" class=\"k-icon k-i-arrow-s\">select</span></span></span><select id=\"deptos\" style=\"width: 250px; display: none;\" data-placeholder=\"Seleccione el departamento...\" data-role=\"dropdownlist\"><option value=\"Seleccione Departamento...\" selected=\"selected\">Seleccione Departamento...</option></select></span>\n                        </td>\n                    </tr>\n                    <tr>\n                        <td>\n                            Municipio:\n                            <label style=\"color: red;\">*</label>\n                        </td>\n                        <td>\n                            <span class=\"k-widget k-dropdown k-header\" unselectable=\"on\" role=\"listbox\" aria-haspopup=\"true\" aria-expande",
+      "id": "",
+      "indice": 5,
+      "texto": "Departamento: * Seleccione Departamento...selectSeleccione Departamento... Municipio: * Seleccione Municipio...selectSeleccione Municipio... Código: Seleccione Código...selectSeleccione Código... Nombre: Seleccione Nombre...selectSeleccione Nombre..."
+    },
+    {
+      "filas": 3,
+      "html": "<table>\n                <tbody><tr>\n                    <td style=\"width: 100px\">\n                        Departamento(<label style=\"color: red;\">*</label>):\n                    </td>\n                    <td>\n                        <span style=\"width: 250px;\" class=\"k-widget k-dropdown k-header\" unselectable=\"on\" role=\"listbox\" aria-haspopup=\"true\" aria-expanded=\"false\" tabindex=\"0\" aria-owns=\"deptos2_listbox\" aria-disabled=\"false\" aria-readonly=\"false\" aria-busy=\"false\" aria-activedescendant=\"d41c0aef-7ed3-4570-9f64-d64d59431296\"><span unselectable=\"on\" class=\"k-dropdown-wrap k-state-default\"><span unselectable=\"on\" class=\"k-input\">Seleccione Departamento...</span><span unselectable=\"on\" class=\"k-select\"><span unselectable=\"on\" class=\"k-icon k-i-arrow-s\">select</span></span></span><select id=\"deptos2\" style=\"width: 250px; display: none;\" data-placeholder=\"Seleccione el departamento...\" data-role=\"dropdownlist\"><option value=\"Seleccione Departamento...\" selected=\"selected\">Seleccione Departamento...</option></select></span>\n                    </td>\n                </tr>\n                <tr>\n                    <td>\n                        Municipio(<label style=\"color: red;\">*</label>):\n                    </td>\n                    <td>\n                        <span style=\"width: 250px;\" class=\"k-widget k-dropdown k-header\" unselectable=\"on\" role=\"listbox\" aria-haspopup=\"true\" aria-expanded=\"false\" tabindex=\"0\" aria-owns=\"municipio2_listbox\" aria-disabled=\"false\" aria-reado",
+      "id": "",
+      "indice": 6,
+      "texto": "Departamento(*): Seleccione Departamento... select Municipio(*): Seleccione Municipio... select Nombre o código: Seleccione Nombre... select"
+    },
+    {
+      "filas": 2,
+      "html": "<table style=\"font-size:12px;width:550px;margin-top:10px\">\n                    <tbody><tr>\n                        <td align=\"center\" style=\"background:#3343a4;padding:5px;color:white;width: 50px\">\n                            <input onclick=\"seleccionarTodosCheckMetaData();\" id=\"checkTodosMetaData\" style=\"margin-top:3px\" type=\"checkbox\">\n                        </td>\n                        <td align=\"center\" style=\"background:#3343a4;padding:5px;color:white;width: 200px\">\n                            Código\n                        </td>\n                        <td align=\"center\" style=\"background:#3343a4;padding:5px;color:white;width: 450px\">\n                            Nombre\n                        </td>\n                        <td title=\"Menor fecha entre la fecha inicial de la variable y la fecha inicial de la consulta, a partir de la cual se encuentran datos para la variable consultada.\" align=\"center\" style=\"background:#3343a4;padding:5px;color:white;width: 200px\">\n                            FechaIni\n                        </td>\n                        <td title=\"Mayor fecha entre la fecha final de la variable y la fecha final de la consulta, hasta donde se encuentran datos para la variable consultada.\" align=\"center\" style=\"background:#3343a4;padding:5px;color:white;width: 200px\">\n                            FechaFin\n                        </td>\n                        <td title=\"Cantidad de datos acorde a la frecuencia de la variable, que se pueden encontrar en el ",
+      "id": "",
+      "indice": 7,
+      "texto": "Código Nombre FechaIni FechaFin Cantidad Probable"
+    },
+    {
+      "filas": 2,
+      "html": "<table>\n                    <tbody><tr>\n                        <td style=\"width: 100px\">\n                            Fecha Inicial:\n                        </td>\n                        <td>\n                            <span class=\"k-widget k-datepicker k-header\" style=\"width: 250px;\"><span class=\"k-picker-wrap k-state-default\"><input id=\"datepicker\" value=\"01/01/1990\" style=\"width: 100%;\" title=\"datepicker\" data-role=\"datepicker\" type=\"text\" class=\"k-input\" role=\"combobox\" aria-expanded=\"false\" aria-owns=\"datepicker_dateview\" aria-disabled=\"false\" aria-readonly=\"false\"><span unselectable=\"on\" class=\"k-select\" role=\"button\" aria-controls=\"datepicker_dateview\"><span unselectable=\"on\" class=\"k-icon k-i-calendar\">select</span></span></span></span>\n                        </td>\n                    </tr>\n                    <tr>\n                        <td style=\"width: 100px\">\n                            Fecha Final:\n                        </td>\n                        <td>\n                            <span class=\"k-widget k-datepicker k-header\" style=\"width: 250px;\"><span class=\"k-picker-wrap k-state-default\"><input id=\"datepicker1\" value=\"01/01/1990\" style=\"width: 100%;\" title=\"datepicker\" data-role=\"datepicker\" type=\"text\" class=\"k-input\" role=\"combobox\" aria-expanded=\"false\" aria-owns=\"datepicker1_dateview\" aria-disabled=\"false\" aria-readonly=\"false\"><span unselectable=\"on\" class=\"k-select\" role=\"button\" aria-controls=\"datepicker1_dateview\"><span unselectable=\"on\" class=\"k-",
+      "id": "",
+      "indice": 8,
+      "texto": "Fecha Inicial: select Fecha Final: select"
+    }
+  ],
+  "textoPanel": "Serie de Tiempo y Frecuencia Estándar Especial (decadal/multianual) Variable: Seleccione Variable... select Parámetro: Lista Completa Listado abreviado Descripción Datos Estación Departamento(*): Seleccione Departamento... select Municipio(*): Seleccione Municipio... select Nombre o código: Seleccione Nombre... select Filtrar Seleccione las estaciones a descargar: Código Nombre FechaIni FechaFin Cantidad Probable Periodo Fecha Inicial: select Fecha Final: select Agregar a la Consulta Limpiar Filtros"
+}

@@ -1,0 +1,217 @@
+{
+  "Parametro": {
+    "cantidadOpciones": 27,
+    "cantidadWidget": 27,
+    "deshabilitado": false,
+    "encontrado": true,
+    "id": "Parametro",
+    "kendo": true,
+    "opciones": [
+      {
+        "seleccionado": false,
+        "texto": "Seleccione Variable...",
+        "valor": "seleccione"
+      },
+      {
+        "seleccionado": false,
+        "texto": "Altura de la base de la nube",
+        "valor": "ALTURA"
+      },
+      {
+        "seleccionado": false,
+        "texto": "Ángulo de elevación de la nube",
+        "valor": "ANG ELEVACION"
+      },
+      {
+        "seleccionado": false,
+        "texto": "Brillo solar",
+        "valor": "BRILLO SOLAR"
+      },
+      {
+        "seleccionado": false,
+        "texto": "Caudal",
+        "valor": "CAUDAL"
+      },
+      {
+        "seleccionado": false,
+        "texto": "Clasificación de la nube",
+        "valor": "TIPO NUBOSIDAD"
+      },
+      {
+        "seleccionado": false,
+        "texto": "Concentración media de sedimentos",
+        "valor": "CM"
+      },
+      {
+        "seleccionado": false,
+        "texto": "Concentración superficial de sedimentos",
+        "valor": "CS"
+      },
+      {
+        "seleccionado": false,
+        "texto": "Dirección del viento",
+        "valor": "DIR VIENTO"
+      },
+      {
+        "seleccionado": false,
+        "texto": "Dirección nube convectiva",
+        "valor": "DIR NUBOSIDAD"
+      },
+      {
+        "seleccionado": false,
+        "texto": "Estado suelo",
+        "valor": "ESTADO SUELO"
+      },
+      {
+        "seleccionado": false,
+        "texto": "Evaporación",
+        "valor": "EVAPORACION"
+      },
+      {
+        "seleccionado": false,
+        "texto": "Fenómenos atmosféricos",
+        "valor": "FEN ATMOS"
+      },
+      {
+        "seleccionado": false,
+        "texto": "Humedad del suelo",
+        "valor": "HUM SUELO"
+      },
+      {
+        "seleccionado": false,
+        "texto": "Humedad relativa",
+        "valor": "HUM RELATIVA"
+      },
+      {
+        "seleccionado": false,
+        "texto": "Nivel",
+        "valor": "NIVEL"
+      },
+      {
+        "seleccionado": false,
+        "texto": "Nubosidad",
+        "valor": "NUBOSIDAD"
+      },
+      {
+        "seleccionado": false,
+        "texto": "Número de días con lluvia",
+        "valor": "DURACION"
+      },
+      {
+        "seleccionado": true,
+        "texto": "Precipitación",
+        "valor": "PRECIPITACION"
+      },
+      {
+        "seleccionado": false,
+        "texto": "Presión atmosférica",
+        "valor": "PRES ATMOS"
+      },
+      {
+        "seleccionado": false,
+        "texto": "Radiación ultravioleta",
+        "valor": "RAD UV"
+      },
+      {
+        "seleccionado": false,
+        "texto": "Radicación solar",
+        "valor": "RAD SOLAR"
+      },
+      {
+        "seleccionado": false,
+        "texto": "Temperatura",
+        "valor": "TEMPERATURA"
+      },
+      {
+        "seleccionado": false,
+        "texto": "Temperatura del suelo",
+        "valor": "TEMP SUELO"
+      },
+      {
+        "seleccionado": false,
+        "texto": "Tensión vapor",
+        "valor": "TENSION VAPOR"
+      },
+      {
+        "seleccionado": false,
+        "texto": "Transporte de sedimentos",
+        "valor": "TM"
+      },
+      {
+        "seleccionado": false,
+        "texto": "Velocidad del viento",
+        "valor": "VEL VIENTO"
+      }
+    ],
+    "valor": "PRECIPITACION",
+    "valorWidget": "PRECIPITACION"
+  },
+  "deptos": {
+    "cantidadOpciones": 1,
+    "cantidadWidget": 1,
+    "deshabilitado": false,
+    "encontrado": true,
+    "id": "deptos",
+    "kendo": true,
+    "opciones": [
+      {
+        "seleccionado": true,
+        "texto": "Seleccione Departamento...",
+        "valor": "seleccione"
+      }
+    ],
+    "valor": "seleccione",
+    "valorWidget": "seleccione"
+  },
+  "municipio": {
+    "cantidadOpciones": 1,
+    "cantidadWidget": 1,
+    "deshabilitado": false,
+    "encontrado": true,
+    "id": "municipio",
+    "kendo": true,
+    "opciones": [
+      {
+        "seleccionado": true,
+        "texto": "Seleccione Municipio...",
+        "valor": "seleccione"
+      }
+    ],
+    "valor": "seleccione",
+    "valorWidget": "seleccione"
+  },
+  "Codigo": {
+    "cantidadOpciones": 1,
+    "cantidadWidget": 1,
+    "deshabilitado": false,
+    "encontrado": true,
+    "id": "Codigo",
+    "kendo": true,
+    "opciones": [
+      {
+        "seleccionado": true,
+        "texto": "Seleccione Código...",
+        "valor": "Seleccione Código..."
+      }
+    ],
+    "valor": "Seleccione Código...",
+    "valorWidget": "Seleccione Código..."
+  },
+  "Estacion": {
+    "cantidadOpciones": 1,
+    "cantidadWidget": 1,
+    "deshabilitado": false,
+    "encontrado": true,
+    "id": "Estacion",
+    "kendo": true,
+    "opciones": [
+      {
+        "seleccionado": true,
+        "texto": "Seleccione Nombre...",
+        "valor": "Seleccione Nombre..."
+      }
+    ],
+    "valor": "Seleccione Nombre...",
+    "valorWidget": "Seleccione Nombre..."
+  }
+}

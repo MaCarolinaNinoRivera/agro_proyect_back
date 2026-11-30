@@ -1,0 +1,98 @@
+# syntax=docker/dockerfile:1
+# =============================================================================
+# Backend FastAPI · imagen LOCAL con la misma forma que la de producción
+#
+# La misma imagen sirve para dos procesos (ver docker-compose.yml):
+#   - api:         uvicorn (el CMD de abajo)
+#   - programador: python -m src.jobs.programador (recolección de precios, clima y modelo)
+#
+# IMPORTANTE para despliegue: el programador debe correr con UNA sola réplica.
+# Si se escala a dos copias, cada job (precios, pronóstico del tiempo) se ejecuta dos veces.
+# La API sí puede tener varias réplicas.
+# =============================================================================
+
+# ---------- Etapa 1: instalar dependencias ----------------------------------
+FROM python:3.11-slim AS dependencias
+
+# git: algunas dependencias se instalan desde GitHub (ej. CLIP para YOLO-World).
+# Solo existe en esta etapa: la imagen final no lo incluye.
+RUN apt-get update \
+    && apt-get install -y --no-install-recommends git \
+    && rm -rf /var/lib/apt/lists/*
+
+# uv: instalador de paquetes. Resuelve conflictos de versiones mejor que pip
+# (pip no encontraba la combinación supabase/gotrue/httpx) y es mucho más rápido.
+RUN pip install --no-cache-dir "uv>=0.5,<1"
+
+WORKDIR /build
+
+# Entorno virtual aislado que se copia luego a la imagen final
+RUN python -m venv /opt/venv
+ENV VIRTUAL_ENV=/opt/venv \
+    PATH="/opt/venv/bin:$PATH" \
+    UV_LINK_MODE=copy
+
+# Paso 1: PyTorch SOLO desde el índice de CPU.
+# Si se mezcla con el índice normal, se descarga la versión con GPU (varios GB más).
+RUN --mount=type=cache,target=/root/.cache/uv \
+    uv pip install --index-url https://download.pytorch.org/whl/cpu torch torchvision
+
+# Paso 2: el resto. PyTorch ya está instalado y cumple lo que piden los demás,
+# así que no se reemplaza.
+# Primero solo requirements.txt: si el código cambia pero las dependencias no,
+# Docker reutiliza esta capa y la construcción tarda segundos, no minutos.
+#
+# Pronóstico del tiempo (archivos GRIB): requirements.txt incluye eccodes, cfgrib,
+# xarray y herbie-data. El paquete eccodes de pip trae su librería en C ya compilada
+# (eccodeslib, para amd64 y arm64), así que NO hace falta instalar libeccodes con apt.
+COPY requirements.txt .
+RUN --mount=type=cache,target=/root/.cache/uv \
+    uv pip install -r requirements.txt
+
+
+# ---------- Etapa 2: imagen final, solo lo necesario para ejecutar ----------
+FROM python:3.11-slim
+
+# Librerías del sistema:
+#   libgl1, libglib2.0-0 → OpenCV (YOLO / procesamiento de imágenes)
+#   libgomp1             → LightGBM (modelo de pronóstico); sin ella: "OSError: libgomp.so.1"
+#   tzdata               → zonas horarias: el programador corre a las 5:00 hora de Colombia
+RUN apt-get update \
+    && apt-get install -y --no-install-recommends libgl1 libglib2.0-0 libgomp1 tzdata \
+    && rm -rf /var/lib/apt/lists/*
+
+ENV PATH="/opt/venv/bin:$PATH" \
+    PYTHONDONTWRITEBYTECODE=1 \
+    PYTHONUNBUFFERED=1 \
+    YOLO_CONFIG_DIR=/app/modelos \
+    TZ=America/Bogota \
+    BOLETINES_DIR=/app/datos/boletines_semanales \
+    GRIB_DIR=/app/datos/grib
+
+# Usuario sin privilegios: si alguien lograra ejecutar código, no sería root
+RUN useradd --create-home --uid 1000 agro
+
+WORKDIR /app
+COPY --from=dependencias /opt/venv /opt/venv
+COPY --chown=agro:agro . .
+
+# Carpetas que se escriben en ejecución (deben ser del usuario agro):
+#   /app/modelos                    → pesos de YOLO (se descargan la primera vez)
+#   /app/datos/boletines_semanales  → Excel de los boletines del DANE (se monta como volumen)
+#   /app/datos/grib                 → pronósticos GFS temporales (~1 GB máx.). Se borran
+#                                     después de cada corrida; puede ser almacenamiento efímero.
+RUN mkdir -p /app/modelos /app/datos/boletines_semanales /app/datos/grib \
+    && chown -R agro:agro /app/modelos /app/datos
+USER agro
+
+EXPOSE 8000
+
+# Docker revisa cada 30 s que la API responda.
+# El contenedor del programador no tiene API: en docker-compose.yml se le desactiva esta revisión.
+HEALTHCHECK --interval=30s --timeout=5s --start-period=40s --retries=3 \
+    CMD python -c "import urllib.request; urllib.request.urlopen('http://localhost:8000/', timeout=4)"
+
+# Sin --reload (eso es solo para desarrollar).
+# --proxy-headers: la API ve la IP real del usuario que envía Nginx.
+CMD ["uvicorn", "main:app", "--host", "0.0.0.0", "--port", "8000", \
+     "--workers", "2", "--proxy-headers", "--forwarded-allow-ips", "*"]

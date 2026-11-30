@@ -1,0 +1,23 @@
+[
+  {
+    "existe": true,
+    "id": "radio54",
+    "onclick": "cargarEtiquetaEst('PTPM_CON','Día pluviométrico (convencional)','Diario')",
+    "seleccionado": false,
+    "texto": "Día pluviométrico (convencional)"
+  },
+  {
+    "existe": true,
+    "id": "radio82",
+    "onclick": "cargarEtiquetaEst('PTPM_TT_M','Precipitación total mensual','Mensual')",
+    "seleccionado": false,
+    "texto": "Precipitación total mensual"
+  },
+  {
+    "existe": true,
+    "id": "radio116",
+    "onclick": "cargarEtiquetaEst('PTPM_TT_A','Precipitación total anual','Anual')",
+    "seleccionado": false,
+    "texto": "Precipitación total anual"
+  }
+]

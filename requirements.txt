@@ -1,0 +1,64 @@
+# --- API ---
+fastapi==0.110.0
+uvicorn==0.28.0
+pydantic==2.6.4
+pydantic-settings==2.2.1
+email-validator
+python-dotenv==1.0.1
+python-multipart==0.0.9
+# inference-sdk (Roboflow) exige requests>=2.33
+requests>=2.33,<3
+
+# --- Base de datos ---
+sqlalchemy==2.0.28
+psycopg2-binary==2.9.9
+openpyxl==3.1.5
+
+# --- Seguridad ---
+python-jose[cryptography]==3.3.0
+passlib==1.7.4
+bcrypt==4.0.1
+
+# --- Precios SIPSA (servicio SOAP del DANE) ---
+zeep>=4.2,<5
+
+# --- IA: Gemini ---
+google-genai
+grpcio>=1.62.0
+
+# --- IA: visión local (YOLO / YOLO-World) ---
+ultralytics>=8.3,<9
+torch
+Pillow
+# inference-sdk exige numpy 2.x; OpenCV 4.10+ ya es compatible con numpy 2
+numpy>=2,<2.4
+clip @ git+https://github.com/ultralytics/CLIP.git
+
+# OpenCV: ultralytics e inference-sdk usan opencv-python y roboflow usa la
+# versión "headless". Ambas instalan el mismo módulo cv2: se fijan en la
+# MISMA versión para que no se pisen entre sí.
+opencv-python==4.11.0.86
+opencv-python-headless==4.11.0.86
+
+# --- IA: Roboflow ---
+roboflow==1.5.0
+inference-sdk>=1.7,<2
+
+# --- Datos y Machine Learning ---
+pandas==2.2.3
+scikit-learn==1.6.1
+holidays==0.82
+lightgbm==4.6.0
+xlrd==2.0.2
+
+# --- Azure (App Configuration & Key Vault) ---
+azure-identity==1.17.1
+azure-keyvault-secrets==4.9.0
+azure-appconfiguration-provider==1.2.0
+azure-core==1.32.0
+
+# --- Clima
+eccodes==2.50.0
+cfgrib==0.9.15.1
+xarray==2026.9.0
+herbie-data==2026.10.0

@@ -1,0 +1,125 @@
+{
+  "campos": [
+    {
+      "id": "Estandar",
+      "nombre": "series",
+      "opciones": [],
+      "tag": "INPUT",
+      "texto": "",
+      "tipo": "radio",
+      "valor": " ",
+      "visible": true
+    },
+    {
+      "id": "Especial",
+      "nombre": "series",
+      "opciones": [],
+      "tag": "INPUT",
+      "texto": "",
+      "tipo": "radio",
+      "valor": " ",
+      "visible": true
+    },
+    {
+      "id": "completaEst",
+      "nombre": "listadosEst",
+      "opciones": [],
+      "tag": "INPUT",
+      "texto": "",
+      "tipo": "radio",
+      "valor": " ",
+      "visible": true
+    },
+    {
+      "id": "abreviadoEst",
+      "nombre": "listadosEst",
+      "opciones": [],
+      "tag": "INPUT",
+      "texto": "",
+      "tipo": "radio",
+      "valor": " ",
+      "visible": true
+    },
+    {
+      "id": "search",
+      "nombre": "",
+      "opciones": [],
+      "tag": "INPUT",
+      "texto": "",
+      "tipo": "text",
+      "valor": "",
+      "visible": true
+    },
+    {
+      "id": "checkTodosMetaData",
+      "nombre": "",
+      "opciones": [],
+      "tag": "INPUT",
+      "texto": "",
+      "tipo": "checkbox",
+      "valor": "on",
+      "visible": true
+    },
+    {
+      "id": "search-codigo",
+      "nombre": "",
+      "opciones": [],
+      "tag": "INPUT",
+      "texto": "",
+      "tipo": "text",
+      "valor": "",
+      "visible": true
+    },
+    {
+      "id": "search-estaciones",
+      "nombre": "",
+      "opciones": [],
+      "tag": "INPUT",
+      "texto": "",
+      "tipo": "text",
+      "valor": "",
+      "visible": true
+    },
+    {
+      "id": "search-fechaIni",
+      "nombre": "",
+      "opciones": [],
+      "tag": "INPUT",
+      "texto": "",
+      "tipo": "text",
+      "valor": "",
+      "visible": true
+    },
+    {
+      "id": "search-fechaFin",
+      "nombre": "",
+      "opciones": [],
+      "tag": "INPUT",
+      "texto": "",
+      "tipo": "text",
+      "valor": "",
+      "visible": true
+    },
+    {
+      "id": "datepicker",
+      "nombre": "",
+      "opciones": [],
+      "tag": "INPUT",
+      "texto": "",
+      "tipo": "text",
+      "valor": "21/10/2026",
+      "visible": true
+    },
+    {
+      "id": "datepicker1",
+      "nombre": "",
+      "opciones": [],
+      "tag": "INPUT",
+      "texto": "",
+      "tipo": "text",
+      "valor": "21/10/2026",
+      "visible": true
+    }
+  ],
+  "panelTexto": "Serie de Tiempo y Frecuencia Estándar Especial (decadal/multianual) Variable: Seleccione Variable... select Parámetro: Lista Completa Listado abreviado Descripción Datos Estación Departamento(*): Seleccione Departamento... select Municipio(*): Seleccione Municipio... select Nombre o código: Seleccione Nombre... select Filtrar Seleccione las estaciones a descargar: Código Nombre FechaIni FechaFin Cantidad Probable Periodo Fecha Inicial: select Fecha Final: select Agregar a la Consulta Limpiar Filtros"
+}

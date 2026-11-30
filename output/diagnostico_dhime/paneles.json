@@ -1,0 +1,2042 @@
+[
+  {
+    "clase": "",
+    "id": "widget_style_widgets_ZoomSlider_Widget",
+    "role": null,
+    "tag": "LINK",
+    "texto": "",
+    "visible": false
+  },
+  {
+    "clase": "",
+    "id": "widget_style_widgets_Scalebar_Widget",
+    "role": null,
+    "tag": "LINK",
+    "texto": "",
+    "visible": false
+  },
+  {
+    "clase": "",
+    "id": "widget_style_widgets_HomeButton_Widget",
+    "role": null,
+    "tag": "LINK",
+    "texto": "",
+    "visible": false
+  },
+  {
+    "clase": "",
+    "id": "widget_style_widgets_Coordinate_Widget",
+    "role": null,
+    "tag": "LINK",
+    "texto": "",
+    "visible": false
+  },
+  {
+    "clase": "",
+    "id": "widget_style_widgets_Splash_Widget",
+    "role": null,
+    "tag": "LINK",
+    "texto": "",
+    "visible": false
+  },
+  {
+    "clase": "",
+    "id": "widget_style_themes_JewelryBoxTheme_widgets_HeaderController_Widget",
+    "role": null,
+    "tag": "LINK",
+    "texto": "",
+    "visible": false
+  },
+  {
+    "clase": "",
+    "id": "widget_style_widgets_ExtentNavigate_Widget",
+    "role": null,
+    "tag": "LINK",
+    "texto": "",
+    "visible": false
+  },
+  {
+    "clase": "",
+    "id": "widget_style_widgets_Search_Widget",
+    "role": null,
+    "tag": "LINK",
+    "texto": "",
+    "visible": false
+  },
+  {
+    "clase": "",
+    "id": "widget_style_widgets_Ciudadano_Widget",
+    "role": null,
+    "tag": "LINK",
+    "texto": "",
+    "visible": false
+  },
+  {
+    "clase": "",
+    "id": "theme_JewelryBoxTheme_style_common",
+    "role": null,
+    "tag": "LINK",
+    "texto": "",
+    "visible": false
+  },
+  {
+    "clase": "",
+    "id": "theme_JewelryBoxTheme_style_yellow",
+    "role": null,
+    "tag": "LINK",
+    "texto": "",
+    "visible": false
+  },
+  {
+    "clase": "",
+    "id": "main-loading",
+    "role": null,
+    "tag": "DIV",
+    "texto": "Error Your browser is currently not supported. Please note that creating presentations is not supported in Internet Explorer versions 6, 7. We recomme",
+    "visible": false
+  },
+  {
+    "clase": "",
+    "id": "app-loading",
+    "role": null,
+    "tag": "DIV",
+    "texto": "",
+    "visible": false
+  },
+  {
+    "clase": "",
+    "id": "loading-gif",
+    "role": null,
+    "tag": "DIV",
+    "texto": "",
+    "visible": false
+  },
+  {
+    "clase": "",
+    "id": "ie-note",
+    "role": null,
+    "tag": "DIV",
+    "texto": "Error Your browser is currently not supported. Please note that creating presentations is not supported in Internet Explorer versions 6, 7. We recomme",
+    "visible": false
+  },
+  {
+    "clase": "",
+    "id": "main-page",
+    "role": null,
+    "tag": "DIV",
+    "texto": "8361 96 342 26 1012 70 3 3 400km + – -82,855 5,847 Grados ConsultarDescargarInformación EspecialCalidad del aguaRecursos Serie de Tiempo y Frecuencia ",
+    "visible": true
+  },
+  {
+    "clase": "jimu-ismobile JewelryBoxTheme yellow",
+    "id": "jimu-layout-manager",
+    "role": null,
+    "tag": "DIV",
+    "texto": "8361 96 342 26 1012 70 3 3 400km + – -82,855 5,847 Grados ConsultarDescargarInformación EspecialCalidad del aguaRecursos Serie de Tiempo y Frecuencia ",
+    "visible": true
+  },
+  {
+    "clase": "map",
+    "id": "map",
+    "role": null,
+    "tag": "DIV",
+    "texto": "8361 96 342 26 1012 70 3 3 400km + – -82,855 5,847 Grados",
+    "visible": true
+  },
+  {
+    "clase": "esriMapContainer",
+    "id": "map_root",
+    "role": null,
+    "tag": "DIV",
+    "texto": "8361 96 342 26 1012 70 3 3",
+    "visible": true
+  },
+  {
+    "clase": "esriMapContainer",
+    "id": "map_container",
+    "role": null,
+    "tag": "DIV",
+    "texto": "8361 96 342 26 1012 70 3 3",
+    "visible": true
+  },
+  {
+    "clase": "esriMapLayers",
+    "id": "map_layers",
+    "role": null,
+    "tag": "DIV",
+    "texto": "8361 96 342 26 1012 70 3 3",
+    "visible": true
+  },
+  {
+    "clase": "",
+    "id": "map_defaultBasemap",
+    "role": null,
+    "tag": "DIV",
+    "texto": "",
+    "visible": true
+  },
+  {
+    "clase": "layerTile",
+    "id": "map_defaultBasemap_tile_5_0_0",
+    "role": null,
+    "tag": "IMG",
+    "texto": "",
+    "visible": true
+  },
+  {
+    "clase": "layerTile",
+    "id": "map_defaultBasemap_tile_5_1_0",
+    "role": null,
+    "tag": "IMG",
+    "texto": "",
+    "visible": true
+  },
+  {
+    "clase": "layerTile",
+    "id": "map_defaultBasemap_tile_5_2_0",
+    "role": null,
+    "tag": "IMG",
+    "texto": "",
+    "visible": true
+  },
+  {
+    "clase": "layerTile",
+    "id": "map_defaultBasemap_tile_5_0_1",
+    "role": null,
+    "tag": "IMG",
+    "texto": "",
+    "visible": true
+  },
+  {
+    "clase": "layerTile",
+    "id": "map_defaultBasemap_tile_5_1_1",
+    "role": null,
+    "tag": "IMG",
+    "texto": "",
+    "visible": true
+  },
+  {
+    "clase": "layerTile",
+    "id": "map_defaultBasemap_tile_5_2_1",
+    "role": null,
+    "tag": "IMG",
+    "texto": "",
+    "visible": true
+  },
+  {
+    "clase": "layerTile",
+    "id": "map_defaultBasemap_tile_5_0_2",
+    "role": null,
+    "tag": "IMG",
+    "texto": "",
+    "visible": true
+  },
+  {
+    "clase": "layerTile",
+    "id": "map_defaultBasemap_tile_5_1_2",
+    "role": null,
+    "tag": "IMG",
+    "texto": "",
+    "visible": true
+  },
+  {
+    "clase": "layerTile",
+    "id": "map_defaultBasemap_tile_5_2_2",
+    "role": null,
+    "tag": "IMG",
+    "texto": "",
+    "visible": true
+  },
+  {
+    "clase": "layerTile",
+    "id": "map_defaultBasemap_tile_5_0_3",
+    "role": null,
+    "tag": "IMG",
+    "texto": "",
+    "visible": true
+  },
+  {
+    "clase": "layerTile",
+    "id": "map_defaultBasemap_tile_5_1_3",
+    "role": null,
+    "tag": "IMG",
+    "texto": "",
+    "visible": true
+  },
+  {
+    "clase": "layerTile",
+    "id": "map_defaultBasemap_tile_5_2_3",
+    "role": null,
+    "tag": "IMG",
+    "texto": "",
+    "visible": true
+  },
+  {
+    "clase": "layerTile",
+    "id": "map_defaultBasemap_tile_5_0_4",
+    "role": null,
+    "tag": "IMG",
+    "texto": "",
+    "visible": true
+  },
+  {
+    "clase": "layerTile",
+    "id": "map_defaultBasemap_tile_5_1_4",
+    "role": null,
+    "tag": "IMG",
+    "texto": "",
+    "visible": true
+  },
+  {
+    "clase": "layerTile",
+    "id": "map_defaultBasemap_tile_5_2_4",
+    "role": null,
+    "tag": "IMG",
+    "texto": "",
+    "visible": true
+  },
+  {
+    "clase": "",
+    "id": "map_Departamentos_164",
+    "role": null,
+    "tag": "DIV",
+    "texto": "",
+    "visible": true
+  },
+  {
+    "clase": "",
+    "id": "map_Municipios_985",
+    "role": null,
+    "tag": "DIV",
+    "texto": "",
+    "visible": true
+  },
+  {
+    "clase": "[object SVGAnimatedString]",
+    "id": "map_gc",
+    "role": null,
+    "tag": "svg",
+    "texto": "",
+    "visible": true
+  },
+  {
+    "clase": "[object SVGAnimatedString]",
+    "id": "clusters_layer",
+    "role": null,
+    "tag": "g",
+    "texto": "",
+    "visible": true
+  },
+  {
+    "clase": "[object SVGAnimatedString]",
+    "id": "Estaciones_9760_layer",
+    "role": null,
+    "tag": "g",
+    "texto": "",
+    "visible": false
+  },
+  {
+    "clase": "[object SVGAnimatedString]",
+    "id": "graphicsLayer1_layer",
+    "role": null,
+    "tag": "g",
+    "texto": "",
+    "visible": false
+  },
+  {
+    "clase": "[object SVGAnimatedString]",
+    "id": "map_graphics_layer",
+    "role": null,
+    "tag": "g",
+    "texto": "",
+    "visible": false
+  },
+  {
+    "clase": "esriSimpleSlider esriSimpleSliderVertical esriSimpleSliderTL",
+    "id": "map_zoom_slider",
+    "role": null,
+    "tag": "DIV",
+    "texto": "",
+    "visible": false
+  },
+  {
+    "clase": "jimu-widget-scalebar jimu-widget",
+    "id": "widgets_Scalebar_Widget_22",
+    "role": null,
+    "tag": "DIV",
+    "texto": "400km",
+    "visible": true
+  },
+  {
+    "clase": "jimu-corner-all jimu-widget-zoomslider jimu-widget vertical",
+    "id": "widgets_ZoomSlider_Widget_33",
+    "role": null,
+    "tag": "DIV",
+    "texto": "+ –",
+    "visible": true
+  },
+  {
+    "clase": "jimu-widget-homebutton jimu-widget",
+    "id": "widgets_HomeButton_Widget_29",
+    "role": null,
+    "tag": "DIV",
+    "texto": "",
+    "visible": true
+  },
+  {
+    "clase": "HomeButton",
+    "id": "esri_dijit_HomeButton_0",
+    "role": "presentation",
+    "tag": "DIV",
+    "texto": "",
+    "visible": true
+  },
+  {
+    "clase": "jimu-widget-coordinate jimu-widget",
+    "id": "widgets_Coordinate_Widget_24",
+    "role": null,
+    "tag": "DIV",
+    "texto": "-82,855 5,847 Grados",
+    "visible": true
+  },
+  {
+    "clase": "dijit dijitMenu dijitMenuPassive dijitReset dijitMenuTable",
+    "id": "dijit_DropDownMenu_0",
+    "role": "menu",
+    "tag": "TABLE",
+    "texto": "(3857) Predeterminado +",
+    "visible": false
+  },
+  {
+    "clase": "dijitReset dijitMenuItem",
+    "id": "dijit_MenuItem_1",
+    "role": "menuitem",
+    "tag": "TR",
+    "texto": "(3857) Predeterminado +",
+    "visible": false
+  },
+  {
+    "clase": "dijitReset dijitMenuItemLabel",
+    "id": "dijit_MenuItem_1_text",
+    "role": "presentation",
+    "tag": "TD",
+    "texto": "(3857) Predeterminado",
+    "visible": false
+  },
+  {
+    "clase": "dijitReset dijitMenuItemAccelKey",
+    "id": "dijit_MenuItem_1_accel",
+    "role": null,
+    "tag": "TD",
+    "texto": "",
+    "visible": false
+  },
+  {
+    "clase": "jimu-widget-overview jimu-widget",
+    "id": "widgets_OverviewMap_Widget_28",
+    "role": null,
+    "tag": "DIV",
+    "texto": "",
+    "visible": false
+  },
+  {
+    "clase": "esriOverviewMap ovwBR",
+    "id": "esri_dijit_OverviewMap_1",
+    "role": null,
+    "tag": "DIV",
+    "texto": "",
+    "visible": true
+  },
+  {
+    "clase": "",
+    "id": "esri_dijit_OverviewMap_1-map",
+    "role": null,
+    "tag": "DIV",
+    "texto": "",
+    "visible": false
+  },
+  {
+    "clase": "jimu-corner-all jimu-widget-extent-navigate jimu-widget vertical",
+    "id": "widgets_ExtentNavigate_Widget_34",
+    "role": null,
+    "tag": "DIV",
+    "texto": "",
+    "visible": true
+  },
+  {
+    "clase": "jimu-panel jimu-ldockable-panel",
+    "id": "_20_panel",
+    "role": null,
+    "tag": "DIV",
+    "texto": "ConsultarDescargarInformación EspecialCalidad del aguaRecursos Serie de Tiempo y Frecuencia Estándar Especial (decadal/multianual) Variable: Seleccion",
+    "visible": true
+  },
+  {
+    "clase": "jimu-widget-frame jimu-container",
+    "id": "dijit__WidgetBase_0",
+    "role": null,
+    "tag": "DIV",
+    "texto": "ConsultarDescargarInformación EspecialCalidad del aguaRecursos Serie de Tiempo y Frecuencia Estándar Especial (decadal/multianual) Variable: Seleccion",
+    "visible": true
+  },
+  {
+    "clase": "jimu-widget-Ciudadano jimu-widget",
+    "id": "widgets_Ciudadano_Widget_38",
+    "role": null,
+    "tag": "DIV",
+    "texto": "ConsultarDescargarInformación EspecialCalidad del aguaRecursos Serie de Tiempo y Frecuencia Estándar Especial (decadal/multianual) Variable: Seleccion",
+    "visible": false
+  },
+  {
+    "clase": "dijitTabContainer dijitTabContainerTop dijitContainer dijitLayoutContainer tabStrip-disabled",
+    "id": "ContenedorCiudadano",
+    "role": null,
+    "tag": "DIV",
+    "texto": "ConsultarDescargarInformación EspecialCalidad del aguaRecursos Serie de Tiempo y Frecuencia Estándar Especial (decadal/multianual) Variable: Seleccion",
+    "visible": false
+  },
+  {
+    "clase": "dijitTabListContainer-top dijitTabController dijitScrollingTabController tabStrip-disabled dijitAlignTop dijitLayoutContainer",
+    "id": "ContenedorCiudadano_tablist",
+    "role": null,
+    "tag": "DIV",
+    "texto": "ConsultarDescargarInformación EspecialCalidad del aguaRecursos",
+    "visible": true
+  },
+  {
+    "clase": "dijitTabInnerDiv dijitTabContent dijitButtonContents dijitTab tabStripButton dijitbelow-altArrowButton tabStripButton-top dijitAlignRight",
+    "id": "ContenedorCiudadano_tablist_menuBtn",
+    "role": "button",
+    "tag": "DIV",
+    "texto": "",
+    "visible": true
+  },
+  {
+    "clase": "dijitTabInnerDiv dijitTabContent dijitButtonContents tabStripButton-top dijitAlignLeft dijitTab tabStripButton dijitTabDisabled tabStripButtonDisabled dijitDisabled",
+    "id": "ContenedorCiudadano_tablist_leftBtn",
+    "role": "button",
+    "tag": "DIV",
+    "texto": "",
+    "visible": true
+  },
+  {
+    "clase": "dijitTabInnerDiv dijitTabContent dijitButtonContents dijitTab tabStripButton tabStripButton-top dijitAlignRight",
+    "id": "ContenedorCiudadano_tablist_rightBtn",
+    "role": "button",
+    "tag": "DIV",
+    "texto": "",
+    "visible": true
+  },
+  {
+    "clase": "tabLabel",
+    "id": "ContenedorCiudadano_tablist_first",
+    "role": "tab",
+    "tag": "SPAN",
+    "texto": "Consultar",
+    "visible": true
+  },
+  {
+    "clase": "tabLabel",
+    "id": "ContenedorCiudadano_tablist_second",
+    "role": "tab",
+    "tag": "SPAN",
+    "texto": "Descargar",
+    "visible": true
+  },
+  {
+    "clase": "tabLabel",
+    "id": "ContenedorCiudadano_tablist_third",
+    "role": "tab",
+    "tag": "SPAN",
+    "texto": "Información Especial",
+    "visible": true
+  },
+  {
+    "clase": "tabLabel",
+    "id": "ContenedorCiudadano_tablist_fifth",
+    "role": "tab",
+    "tag": "SPAN",
+    "texto": "Calidad del agua",
+    "visible": true
+  },
+  {
+    "clase": "tabLabel",
+    "id": "ContenedorCiudadano_tablist_quarter",
+    "role": "tab",
+    "tag": "SPAN",
+    "texto": "Recursos",
+    "visible": true
+  },
+  {
+    "clase": "dijitTabContainerTopChildWrapper dijitVisible",
+    "id": "",
+    "role": "tabpanel",
+    "tag": "DIV",
+    "texto": "Serie de Tiempo y Frecuencia Estándar Especial (decadal/multianual) Variable: Seleccione Variable... select Parámetro: Lista Completa Listado abreviad",
+    "visible": true
+  },
+  {
+    "clase": "dijitContentPane dijitTabPane dijitTabContainerTop-child dijitTabContainerTop-dijitContentPane",
+    "id": "first",
+    "role": null,
+    "tag": "DIV",
+    "texto": "Serie de Tiempo y Frecuencia Estándar Especial (decadal/multianual) Variable: Seleccione Variable... select Parámetro: Lista Completa Listado abreviad",
+    "visible": true
+  },
+  {
+    "clase": "dijitReset dijitCheckBoxInput",
+    "id": "Estandar",
+    "role": "radio",
+    "tag": "INPUT",
+    "texto": "",
+    "visible": true
+  },
+  {
+    "clase": "dijitReset dijitCheckBoxInput",
+    "id": "Especial",
+    "role": "radio",
+    "tag": "INPUT",
+    "texto": "",
+    "visible": true
+  },
+  {
+    "clase": "",
+    "id": "pnlEstandar",
+    "role": null,
+    "tag": "DIV",
+    "texto": "Variable: Seleccione Variable... select Parámetro:",
+    "visible": true
+  },
+  {
+    "clase": "",
+    "id": "Parametro",
+    "role": null,
+    "tag": "SELECT",
+    "texto": "Seleccione Variable...Altura de la base de la nubeÁngulo de elevación de la nubeBrillo solarCaudalClasificación de la nubeConcentración media de sedim",
+    "visible": false
+  },
+  {
+    "clase": "tooltiptext",
+    "id": "tooltiptextVariable",
+    "role": null,
+    "tag": "SPAN",
+    "texto": "",
+    "visible": false
+  },
+  {
+    "clase": "",
+    "id": "pnlEspecial",
+    "role": null,
+    "tag": "DIV",
+    "texto": "* Frecuencia: Seleccione Frecuencia...selectSeleccione Frecuencia...DecadalMultianual * Variable: Seleccione Variable...selectSeleccione Variable... *",
+    "visible": false
+  },
+  {
+    "clase": "",
+    "id": "FrecuenciaE",
+    "role": null,
+    "tag": "SELECT",
+    "texto": "Seleccione Frecuencia...DecadalMultianual",
+    "visible": false
+  },
+  {
+    "clase": "",
+    "id": "ParametroE",
+    "role": null,
+    "tag": "SELECT",
+    "texto": "Seleccione Variable...",
+    "visible": false
+  },
+  {
+    "clase": "jimu-btn",
+    "id": "eventoDepto",
+    "role": null,
+    "tag": "DIV",
+    "texto": "",
+    "visible": false
+  },
+  {
+    "clase": "",
+    "id": "textEtiquetaEst",
+    "role": null,
+    "tag": "INPUT",
+    "texto": "",
+    "visible": false
+  },
+  {
+    "clase": "",
+    "id": "textEtiquetaPer",
+    "role": null,
+    "tag": "INPUT",
+    "texto": "",
+    "visible": false
+  },
+  {
+    "clase": "",
+    "id": "textEtiquetaEsp",
+    "role": null,
+    "tag": "INPUT",
+    "texto": "",
+    "visible": false
+  },
+  {
+    "clase": "",
+    "id": "textEtiquetaDesc",
+    "role": null,
+    "tag": "INPUT",
+    "texto": "",
+    "visible": false
+  },
+  {
+    "clase": "",
+    "id": "calculoEtiquetaEsp",
+    "role": null,
+    "tag": "INPUT",
+    "texto": "",
+    "visible": false
+  },
+  {
+    "clase": "",
+    "id": "tablaEst",
+    "role": null,
+    "tag": "TABLE",
+    "texto": "Lista Completa Listado abreviado",
+    "visible": true
+  },
+  {
+    "clase": "dijitReset dijitCheckBoxInput",
+    "id": "completaEst",
+    "role": "radio",
+    "tag": "INPUT",
+    "texto": "",
+    "visible": true
+  },
+  {
+    "clase": "dijitReset dijitCheckBoxInput",
+    "id": "abreviadoEst",
+    "role": "radio",
+    "tag": "INPUT",
+    "texto": "",
+    "visible": true
+  },
+  {
+    "clase": "",
+    "id": "tablaEsp",
+    "role": null,
+    "tag": "TABLE",
+    "texto": "Lista Completa Listado abreviado",
+    "visible": false
+  },
+  {
+    "clase": "dijitReset dijitCheckBoxInput",
+    "id": "completaEsp",
+    "role": "radio",
+    "tag": "INPUT",
+    "texto": "",
+    "visible": false
+  },
+  {
+    "clase": "dijitReset dijitCheckBoxInput",
+    "id": "abreviadoEsp",
+    "role": "radio",
+    "tag": "INPUT",
+    "texto": "",
+    "visible": false
+  },
+  {
+    "clase": "",
+    "id": "search",
+    "role": null,
+    "tag": "INPUT",
+    "texto": "",
+    "visible": true
+  },
+  {
+    "clase": "",
+    "id": "contenidoVariablesEst",
+    "role": null,
+    "tag": "DIV",
+    "texto": "",
+    "visible": true
+  },
+  {
+    "clase": "",
+    "id": "contenidoVariablesEsp",
+    "role": null,
+    "tag": "DIV",
+    "texto": "",
+    "visible": false
+  },
+  {
+    "clase": "demo-section k-content",
+    "id": "panel",
+    "role": null,
+    "tag": "DIV",
+    "texto": "Datos Estación Departamento: * Seleccione Departamento...selectSeleccione Departamento... Municipio: * Seleccione Municipio...selectSeleccione Municip",
+    "visible": false
+  },
+  {
+    "clase": "",
+    "id": "deptos",
+    "role": null,
+    "tag": "SELECT",
+    "texto": "Seleccione Departamento...",
+    "visible": false
+  },
+  {
+    "clase": "",
+    "id": "municipio",
+    "role": null,
+    "tag": "SELECT",
+    "texto": "Seleccione Municipio...",
+    "visible": false
+  },
+  {
+    "clase": "",
+    "id": "Codigo",
+    "role": null,
+    "tag": "SELECT",
+    "texto": "Seleccione Código...",
+    "visible": false
+  },
+  {
+    "clase": "",
+    "id": "Estacion",
+    "role": null,
+    "tag": "SELECT",
+    "texto": "Seleccione Nombre...",
+    "visible": false
+  },
+  {
+    "clase": "tooltiptext",
+    "id": "tooltiptextDatosEstacion",
+    "role": null,
+    "tag": "SPAN",
+    "texto": "",
+    "visible": false
+  },
+  {
+    "clase": "",
+    "id": "deptos2",
+    "role": null,
+    "tag": "SELECT",
+    "texto": "Seleccione Departamento...",
+    "visible": false
+  },
+  {
+    "clase": "",
+    "id": "municipio2",
+    "role": null,
+    "tag": "SELECT",
+    "texto": "Seleccione Municipio...",
+    "visible": false
+  },
+  {
+    "clase": "",
+    "id": "nombreEstacion",
+    "role": null,
+    "tag": "SELECT",
+    "texto": "Seleccione Nombre...",
+    "visible": false
+  },
+  {
+    "clase": "",
+    "id": "checkTodosMetaData",
+    "role": null,
+    "tag": "INPUT",
+    "texto": "",
+    "visible": true
+  },
+  {
+    "clase": "",
+    "id": "search-codigo",
+    "role": null,
+    "tag": "INPUT",
+    "texto": "",
+    "visible": true
+  },
+  {
+    "clase": "",
+    "id": "search-estaciones",
+    "role": null,
+    "tag": "INPUT",
+    "texto": "",
+    "visible": true
+  },
+  {
+    "clase": "",
+    "id": "search-fechaIni",
+    "role": null,
+    "tag": "INPUT",
+    "texto": "",
+    "visible": true
+  },
+  {
+    "clase": "",
+    "id": "search-fechaFin",
+    "role": null,
+    "tag": "INPUT",
+    "texto": "",
+    "visible": true
+  },
+  {
+    "clase": "",
+    "id": "contenidoCantidadMetadata",
+    "role": null,
+    "tag": "DIV",
+    "texto": "",
+    "visible": true
+  },
+  {
+    "clase": "k-input",
+    "id": "datepicker",
+    "role": "combobox",
+    "tag": "INPUT",
+    "texto": "",
+    "visible": true
+  },
+  {
+    "clase": "k-input",
+    "id": "datepicker1",
+    "role": "combobox",
+    "tag": "INPUT",
+    "texto": "",
+    "visible": true
+  },
+  {
+    "clase": "dijitTabContainerTopChildWrapper dijitHidden",
+    "id": "",
+    "role": "tabpanel",
+    "tag": "DIV",
+    "texto": "",
+    "visible": false
+  },
+  {
+    "clase": "dijitContentPane dijitTabPane dijitTabContainerTop-child dijitTabContainerTop-dijitContentPane",
+    "id": "second",
+    "role": null,
+    "tag": "DIV",
+    "texto": "",
+    "visible": false
+  },
+  {
+    "clase": "",
+    "id": "periodo",
+    "role": null,
+    "tag": "DIV",
+    "texto": "",
+    "visible": false
+  },
+  {
+    "clase": "element",
+    "id": "div_1",
+    "role": null,
+    "tag": "DIV",
+    "texto": "",
+    "visible": false
+  },
+  {
+    "clase": "form",
+    "id": "comboTipoDescarga",
+    "role": null,
+    "tag": "DIV",
+    "texto": "",
+    "visible": false
+  },
+  {
+    "clase": "form-check-input",
+    "id": "OptionCSV",
+    "role": null,
+    "tag": "INPUT",
+    "texto": "",
+    "visible": false
+  },
+  {
+    "clase": "form-check-input",
+    "id": "OptionExcel",
+    "role": null,
+    "tag": "INPUT",
+    "texto": "",
+    "visible": false
+  },
+  {
+    "clase": "element2",
+    "id": "imagen",
+    "role": null,
+    "tag": "DIV",
+    "texto": "",
+    "visible": false
+  },
+  {
+    "clase": "",
+    "id": "mensajeUsuarioMetadata",
+    "role": null,
+    "tag": "TABLE",
+    "texto": "Estimado usuario, se están descargando la metadata de cada estación, el tiempo depende del tamaño del departamento y el número de estaciones y archivo",
+    "visible": false
+  },
+  {
+    "clase": "element2",
+    "id": "div2_1",
+    "role": null,
+    "tag": "DIV",
+    "texto": "",
+    "visible": false
+  },
+  {
+    "clase": "dijitTabContainerTopChildWrapper dijitHidden",
+    "id": "",
+    "role": "tabpanel",
+    "tag": "DIV",
+    "texto": "",
+    "visible": false
+  },
+  {
+    "clase": "dijitContentPane dijitTabPane dijitTabContainerTop-child dijitTabContainerTop-dijitContentPane",
+    "id": "third",
+    "role": null,
+    "tag": "DIV",
+    "texto": "",
+    "visible": false
+  },
+  {
+    "clase": "demo-section k-content",
+    "id": "panel3",
+    "role": null,
+    "tag": "DIV",
+    "texto": "",
+    "visible": false
+  },
+  {
+    "clase": "",
+    "id": "tipoDocumento",
+    "role": null,
+    "tag": "SELECT",
+    "texto": "Seleccione ...Perfiles TransversalesCurvas IDFRed de isotopíaRadiación Global-Promedios",
+    "visible": false
+  },
+  {
+    "clase": "tooltip",
+    "id": "iconIsotopia",
+    "role": null,
+    "tag": "SPAN",
+    "texto": "Para mayor información dirijase a la pestaña de recursos y descargue el manual del dato isotópico.",
+    "visible": false
+  },
+  {
+    "clase": "tooltiptext",
+    "id": "tooltipIsotopia",
+    "role": null,
+    "tag": "SPAN",
+    "texto": "Para mayor información dirijase a la pestaña de recursos y descargue el manual del dato isotópico.",
+    "visible": false
+  },
+  {
+    "clase": "",
+    "id": "rowEstacion",
+    "role": null,
+    "tag": "TR",
+    "texto": "Tipo de estación Seleccione ...selectSeleccione ...ConvencionalesAutomáticas",
+    "visible": false
+  },
+  {
+    "clase": "",
+    "id": "tipoEstacion",
+    "role": null,
+    "tag": "SELECT",
+    "texto": "Seleccione ...ConvencionalesAutomáticas",
+    "visible": false
+  },
+  {
+    "clase": "",
+    "id": "rowReporte",
+    "role": null,
+    "tag": "TR",
+    "texto": "Reporte: Seleccione ...selectSeleccione ...",
+    "visible": false
+  },
+  {
+    "clase": "",
+    "id": "tipoReporte",
+    "role": null,
+    "tag": "SELECT",
+    "texto": "Seleccione ...",
+    "visible": false
+  },
+  {
+    "clase": "",
+    "id": "deptos3",
+    "role": null,
+    "tag": "SELECT",
+    "texto": "Seleccione el Departamento...AntioquiaAtlanticoBogotáBolívarBoyacáCaldasCaquetáCaucaCesarCórdobaCundinamarcaChocóHuilaLa GuajiraMagdalenaMetaNariñoNor",
+    "visible": false
+  },
+  {
+    "clase": "",
+    "id": "tableInformacionEspecial1",
+    "role": null,
+    "tag": "TABLE",
+    "texto": "",
+    "visible": false
+  },
+  {
+    "clase": "",
+    "id": "fechaMuestreo",
+    "role": null,
+    "tag": "TD",
+    "texto": "Inicio Muestreo",
+    "visible": false
+  },
+  {
+    "clase": "",
+    "id": "seleccionCheckEnlaces",
+    "role": null,
+    "tag": "INPUT",
+    "texto": "",
+    "visible": false
+  },
+  {
+    "clase": "",
+    "id": "tableInformacionEspecial2",
+    "role": null,
+    "tag": "TABLE",
+    "texto": "Código Nombre Municipio FechaIni FechaFin Cantidad Probable",
+    "visible": false
+  },
+  {
+    "clase": "",
+    "id": "seleccionCheckEnlaces2",
+    "role": null,
+    "tag": "INPUT",
+    "texto": "",
+    "visible": false
+  },
+  {
+    "clase": "",
+    "id": "cargaMunicipios",
+    "role": null,
+    "tag": "DIV",
+    "texto": "Estimado usuario, se están descargando los enlaces de los archivos de cada estación, el tiempo depende del tamaño del departamento y el número de esta",
+    "visible": false
+  },
+  {
+    "clase": "",
+    "id": "cargaMunicipios2",
+    "role": null,
+    "tag": "DIV",
+    "texto": "",
+    "visible": false
+  },
+  {
+    "clase": "",
+    "id": "contenidoMunicipios",
+    "role": null,
+    "tag": "DIV",
+    "texto": "",
+    "visible": false
+  },
+  {
+    "clase": "",
+    "id": "CajaTexo",
+    "role": null,
+    "tag": "INPUT",
+    "texto": "",
+    "visible": false
+  },
+  {
+    "clase": "demo-section k-content",
+    "id": "special-information-period",
+    "role": null,
+    "tag": "DIV",
+    "texto": "Periodo Fecha Inicial: select Fecha Final: select",
+    "visible": false
+  },
+  {
+    "clase": "k-input",
+    "id": "datepicker2",
+    "role": "combobox",
+    "tag": "INPUT",
+    "texto": "",
+    "visible": false
+  },
+  {
+    "clase": "k-input",
+    "id": "datepicker3",
+    "role": "combobox",
+    "tag": "INPUT",
+    "texto": "",
+    "visible": false
+  },
+  {
+    "clase": "demo-section k-content",
+    "id": "special-information-radiacion",
+    "role": null,
+    "tag": "DIV",
+    "texto": "Fecha: select",
+    "visible": false
+  },
+  {
+    "clase": "k-input",
+    "id": "yearpicker",
+    "role": "combobox",
+    "tag": "INPUT",
+    "texto": "",
+    "visible": false
+  },
+  {
+    "clase": "",
+    "id": "informacionEspecial",
+    "role": null,
+    "tag": "DIV",
+    "texto": "",
+    "visible": false
+  },
+  {
+    "clase": "element3",
+    "id": "div3_1",
+    "role": null,
+    "tag": "DIV",
+    "texto": "",
+    "visible": false
+  },
+  {
+    "clase": "",
+    "id": "cargaEnlaces",
+    "role": null,
+    "tag": "IMG",
+    "texto": "",
+    "visible": false
+  },
+  {
+    "clase": "",
+    "id": "div_enlaces",
+    "role": null,
+    "tag": "DIV",
+    "texto": "",
+    "visible": false
+  },
+  {
+    "clase": "jimu-btn",
+    "id": "btnArchivos",
+    "role": null,
+    "tag": "BUTTON",
+    "texto": "Consultar",
+    "visible": false
+  },
+  {
+    "clase": "jimu-btn",
+    "id": "descargarZipIsotopia",
+    "role": null,
+    "tag": "DIV",
+    "texto": "Descargar",
+    "visible": false
+  },
+  {
+    "clase": "jimu-btn",
+    "id": "descargarZipRadiacion",
+    "role": null,
+    "tag": "DIV",
+    "texto": "Descargar",
+    "visible": false
+  },
+  {
+    "clase": "dijitTabContainerTopChildWrapper dijitHidden",
+    "id": "",
+    "role": "tabpanel",
+    "tag": "DIV",
+    "texto": "",
+    "visible": false
+  },
+  {
+    "clase": "dijitContentPane dijitTabPane dijitTabContainerTop-child dijitTabContainerTop-dijitContentPane",
+    "id": "fifth",
+    "role": null,
+    "tag": "DIV",
+    "texto": "",
+    "visible": false
+  },
+  {
+    "clase": "",
+    "id": "redAgua",
+    "role": null,
+    "tag": "SELECT",
+    "texto": "Seleccione red...TodosRed de calidad del agua",
+    "visible": false
+  },
+  {
+    "clase": "",
+    "id": "deptosAgua",
+    "role": null,
+    "tag": "SELECT",
+    "texto": "Seleccione Departamento...",
+    "visible": false
+  },
+  {
+    "clase": "",
+    "id": "mpiosAgua",
+    "role": null,
+    "tag": "SELECT",
+    "texto": "Seleccione Municipio...",
+    "visible": false
+  },
+  {
+    "clase": "",
+    "id": "corrienteAgua",
+    "role": null,
+    "tag": "SELECT",
+    "texto": "Seleccione Corriente...",
+    "visible": false
+  },
+  {
+    "clase": "k-reset",
+    "id": "puntoAgua_taglist",
+    "role": "listbox",
+    "tag": "UL",
+    "texto": "",
+    "visible": false
+  },
+  {
+    "clase": "",
+    "id": "puntoAgua",
+    "role": null,
+    "tag": "SELECT",
+    "texto": "Seleccione punto...",
+    "visible": false
+  },
+  {
+    "clase": "k-reset",
+    "id": "variableAgua_taglist",
+    "role": "listbox",
+    "tag": "UL",
+    "texto": "",
+    "visible": false
+  },
+  {
+    "clase": "",
+    "id": "variableAgua",
+    "role": null,
+    "tag": "SELECT",
+    "texto": "Seleccione variable...",
+    "visible": false
+  },
+  {
+    "clase": "k-input",
+    "id": "datepickerini",
+    "role": "combobox",
+    "tag": "INPUT",
+    "texto": "",
+    "visible": false
+  },
+  {
+    "clase": "k-input",
+    "id": "datepickerfinal",
+    "role": "combobox",
+    "tag": "INPUT",
+    "texto": "",
+    "visible": false
+  },
+  {
+    "clase": "dijitTabContainerTopChildWrapper dijitHidden",
+    "id": "",
+    "role": "tabpanel",
+    "tag": "DIV",
+    "texto": "",
+    "visible": false
+  },
+  {
+    "clase": "dijitContentPane dijitTabPane dijitTabContainerTop-child dijitTabContainerTop-dijitContentPane",
+    "id": "quarter",
+    "role": null,
+    "tag": "DIV",
+    "texto": "",
+    "visible": false
+  },
+  {
+    "clase": "demo-section k-content",
+    "id": "panel4",
+    "role": null,
+    "tag": "DIV",
+    "texto": "",
+    "visible": false
+  },
+  {
+    "clase": "",
+    "id": "checkTodos",
+    "role": null,
+    "tag": "INPUT",
+    "texto": "",
+    "visible": false
+  },
+  {
+    "clase": "",
+    "id": "0",
+    "role": null,
+    "tag": "INPUT",
+    "texto": "",
+    "visible": false
+  },
+  {
+    "clase": "",
+    "id": "1",
+    "role": null,
+    "tag": "INPUT",
+    "texto": "",
+    "visible": false
+  },
+  {
+    "clase": "",
+    "id": "2",
+    "role": null,
+    "tag": "INPUT",
+    "texto": "",
+    "visible": false
+  },
+  {
+    "clase": "",
+    "id": "3",
+    "role": null,
+    "tag": "INPUT",
+    "texto": "",
+    "visible": false
+  },
+  {
+    "clase": "",
+    "id": "4",
+    "role": null,
+    "tag": "INPUT",
+    "texto": "",
+    "visible": false
+  },
+  {
+    "clase": "jimu-widget-splash-desktop jimu-widget-splash jimu-widget",
+    "id": "widgets_Splash_Widget_32",
+    "role": null,
+    "tag": "DIV",
+    "texto": "Aceptación de los términos y condiciones de uso, previo a realizar la descarga de información del banco de datos hidrometeorológicos del Ideam En cump",
+    "visible": false
+  },
+  {
+    "clase": "jimu-checkbox",
+    "id": "jimu_dijit_CheckBox_0",
+    "role": null,
+    "tag": "DIV",
+    "texto": "Acepto los términos y las condiciones anteriores",
+    "visible": false
+  },
+  {
+    "clase": "jimu-loading-shelter",
+    "id": "jimu_dijit_LoadingShelter_1",
+    "role": null,
+    "tag": "DIV",
+    "texto": "",
+    "visible": false
+  },
+  {
+    "clase": "jimu-widget-header-controller jimu-main-background jimu-widget",
+    "id": "themes_JewelryBoxTheme_widgets_HeaderController_Widget_21",
+    "role": null,
+    "tag": "DIV",
+    "texto": "Consulta y Descarga de Datos Hidrometeorológicos",
+    "visible": true
+  },
+  {
+    "clase": "jimu-widget-search jimu-widget",
+    "id": "widgets_Search_Widget_23",
+    "role": null,
+    "tag": "DIV",
+    "texto": "",
+    "visible": false
+  },
+  {
+    "clase": "popup-menu",
+    "id": "dijit__TemplatedMixin_0",
+    "role": null,
+    "tag": "DIV",
+    "texto": "",
+    "visible": false
+  },
+  {
+    "clase": "dijitDialog",
+    "id": "dijit_ConfirmDialog_0",
+    "role": "dialog",
+    "tag": "DIV",
+    "texto": "Consulta y Descarga de Datos Hidrometeorológicos x ●Aceptar ●Cancelar",
+    "visible": false
+  },
+  {
+    "clase": "dijitDialogTitle",
+    "id": "dijit_ConfirmDialog_0_title",
+    "role": "heading",
+    "tag": "SPAN",
+    "texto": "Consulta y Descarga de Datos Hidrometeorológicos",
+    "visible": false
+  },
+  {
+    "clase": "dijitReset dijitStretch dijitButtonContents",
+    "id": "dijit_form_Button_0",
+    "role": "button",
+    "tag": "SPAN",
+    "texto": "●Aceptar",
+    "visible": false
+  },
+  {
+    "clase": "dijitReset dijitInline dijitButtonText",
+    "id": "dijit_form_Button_0_label",
+    "role": null,
+    "tag": "SPAN",
+    "texto": "Aceptar",
+    "visible": false
+  },
+  {
+    "clase": "dijitReset dijitStretch dijitButtonContents",
+    "id": "dijit_form_Button_1",
+    "role": "button",
+    "tag": "SPAN",
+    "texto": "●Cancelar",
+    "visible": false
+  },
+  {
+    "clase": "dijitReset dijitInline dijitButtonText",
+    "id": "dijit_form_Button_1_label",
+    "role": null,
+    "tag": "SPAN",
+    "texto": "Cancelar",
+    "visible": false
+  },
+  {
+    "clase": "k-list-container k-popup k-group k-reset",
+    "id": "Parametro-list",
+    "role": null,
+    "tag": "DIV",
+    "texto": "selectSeleccione Variable...Altura de la base de la nubeÁngulo de elevación de la nubeBrillo solarCaudalClasificación de la nubeConcentración media de",
+    "visible": false
+  },
+  {
+    "clase": "k-list k-reset",
+    "id": "Parametro_listbox",
+    "role": "listbox",
+    "tag": "UL",
+    "texto": "Seleccione Variable...Altura de la base de la nubeÁngulo de elevación de la nubeBrillo solarCaudalClasificación de la nubeConcentración media de sedim",
+    "visible": false
+  },
+  {
+    "clase": "k-item k-state-focused k-state-selected",
+    "id": "a2b831e8-83ff-48e8-b85a-f44cc860052a",
+    "role": "option",
+    "tag": "LI",
+    "texto": "Seleccione Variable...",
+    "visible": false
+  },
+  {
+    "clase": "k-list-container k-popup k-group k-reset",
+    "id": "FrecuenciaE-list",
+    "role": null,
+    "tag": "DIV",
+    "texto": "selectSeleccione Frecuencia...DecadalMultianual",
+    "visible": false
+  },
+  {
+    "clase": "k-list k-reset",
+    "id": "FrecuenciaE_listbox",
+    "role": "listbox",
+    "tag": "UL",
+    "texto": "Seleccione Frecuencia...DecadalMultianual",
+    "visible": false
+  },
+  {
+    "clase": "k-item k-state-selected k-state-focused",
+    "id": "fd82cd1c-6e3a-48fa-8ae4-079fe50c918b",
+    "role": "option",
+    "tag": "LI",
+    "texto": "Seleccione Frecuencia...",
+    "visible": false
+  },
+  {
+    "clase": "k-list-container k-popup k-group k-reset",
+    "id": "ParametroE-list",
+    "role": null,
+    "tag": "DIV",
+    "texto": "selectSeleccione Variable...",
+    "visible": false
+  },
+  {
+    "clase": "k-list k-reset",
+    "id": "ParametroE_listbox",
+    "role": "listbox",
+    "tag": "UL",
+    "texto": "Seleccione Variable...",
+    "visible": false
+  },
+  {
+    "clase": "k-item k-state-selected k-state-focused",
+    "id": "714ffba7-de20-4b80-b3d7-bb43a766759d",
+    "role": "option",
+    "tag": "LI",
+    "texto": "Seleccione Variable...",
+    "visible": false
+  },
+  {
+    "clase": "k-list-container k-popup k-group k-reset",
+    "id": "deptos-list",
+    "role": null,
+    "tag": "DIV",
+    "texto": "selectSeleccione Departamento...",
+    "visible": false
+  },
+  {
+    "clase": "k-list k-reset",
+    "id": "deptos_listbox",
+    "role": "listbox",
+    "tag": "UL",
+    "texto": "Seleccione Departamento...",
+    "visible": false
+  },
+  {
+    "clase": "k-item k-state-focused k-state-selected",
+    "id": "bb348772-379f-4321-aca2-fdbe9e45c2c4",
+    "role": "option",
+    "tag": "LI",
+    "texto": "Seleccione Departamento...",
+    "visible": false
+  },
+  {
+    "clase": "k-list-container k-popup k-group k-reset",
+    "id": "deptos2-list",
+    "role": null,
+    "tag": "DIV",
+    "texto": "selectSeleccione Departamento...",
+    "visible": false
+  },
+  {
+    "clase": "k-list k-reset",
+    "id": "deptos2_listbox",
+    "role": "listbox",
+    "tag": "UL",
+    "texto": "Seleccione Departamento...",
+    "visible": false
+  },
+  {
+    "clase": "k-item k-state-focused k-state-selected",
+    "id": "8211875b-7823-4743-a848-29a90b977610",
+    "role": "option",
+    "tag": "LI",
+    "texto": "Seleccione Departamento...",
+    "visible": false
+  },
+  {
+    "clase": "k-list-container k-popup k-group k-reset",
+    "id": "municipio-list",
+    "role": null,
+    "tag": "DIV",
+    "texto": "selectSeleccione Municipio...",
+    "visible": false
+  },
+  {
+    "clase": "k-list k-reset",
+    "id": "municipio_listbox",
+    "role": "listbox",
+    "tag": "UL",
+    "texto": "Seleccione Municipio...",
+    "visible": false
+  },
+  {
+    "clase": "k-item k-state-focused k-state-selected",
+    "id": "6bb93385-dff2-4cf8-96f4-eb1bc56029d2",
+    "role": "option",
+    "tag": "LI",
+    "texto": "Seleccione Municipio...",
+    "visible": false
+  },
+  {
+    "clase": "k-list-container k-popup k-group k-reset",
+    "id": "municipio2-list",
+    "role": null,
+    "tag": "DIV",
+    "texto": "selectSeleccione Municipio...",
+    "visible": false
+  },
+  {
+    "clase": "k-list k-reset",
+    "id": "municipio2_listbox",
+    "role": "listbox",
+    "tag": "UL",
+    "texto": "Seleccione Municipio...",
+    "visible": false
+  },
+  {
+    "clase": "k-item k-state-focused k-state-selected",
+    "id": "33e72bba-0664-44b7-8b3e-48273777de63",
+    "role": "option",
+    "tag": "LI",
+    "texto": "Seleccione Municipio...",
+    "visible": false
+  },
+  {
+    "clase": "k-list-container k-popup k-group k-reset",
+    "id": "Codigo-list",
+    "role": null,
+    "tag": "DIV",
+    "texto": "Seleccione Código...",
+    "visible": false
+  },
+  {
+    "clase": "k-list k-reset",
+    "id": "Codigo_listbox",
+    "role": "listbox",
+    "tag": "UL",
+    "texto": "Seleccione Código...",
+    "visible": false
+  },
+  {
+    "clase": "k-item k-state-focused k-state-selected",
+    "id": "6738b545-5763-4305-86c2-a2b439dcd824",
+    "role": "option",
+    "tag": "LI",
+    "texto": "Seleccione Código...",
+    "visible": false
+  },
+  {
+    "clase": "k-list-container k-popup k-group k-reset",
+    "id": "Estacion-list",
+    "role": null,
+    "tag": "DIV",
+    "texto": "Seleccione Nombre...",
+    "visible": false
+  },
+  {
+    "clase": "k-list k-reset",
+    "id": "Estacion_listbox",
+    "role": "listbox",
+    "tag": "UL",
+    "texto": "Seleccione Nombre...",
+    "visible": false
+  },
+  {
+    "clase": "k-item k-state-focused k-state-selected",
+    "id": "1be2a726-9e55-4b5f-9872-6746e9da3334",
+    "role": "option",
+    "tag": "LI",
+    "texto": "Seleccione Nombre...",
+    "visible": false
+  },
+  {
+    "clase": "k-calendar-container k-popup k-group k-reset",
+    "id": "datepicker_dateview",
+    "role": null,
+    "tag": "DIV",
+    "texto": "",
+    "visible": false
+  },
+  {
+    "clase": "k-calendar-container k-popup k-group k-reset",
+    "id": "datepicker1_dateview",
+    "role": null,
+    "tag": "DIV",
+    "texto": "",
+    "visible": false
+  },
+  {
+    "clase": "k-calendar-container k-popup k-group k-reset",
+    "id": "datepickerini_dateview",
+    "role": null,
+    "tag": "DIV",
+    "texto": "",
+    "visible": false
+  },
+  {
+    "clase": "k-calendar-container k-popup k-group k-reset",
+    "id": "datepickerfinal_dateview",
+    "role": null,
+    "tag": "DIV",
+    "texto": "",
+    "visible": false
+  },
+  {
+    "clase": "k-calendar-container k-popup k-group k-reset",
+    "id": "datepicker2_dateview",
+    "role": null,
+    "tag": "DIV",
+    "texto": "",
+    "visible": false
+  },
+  {
+    "clase": "k-calendar-container k-popup k-group k-reset",
+    "id": "datepicker3_dateview",
+    "role": null,
+    "tag": "DIV",
+    "texto": "",
+    "visible": false
+  },
+  {
+    "clase": "k-calendar-container k-popup k-group k-reset",
+    "id": "yearpicker_dateview",
+    "role": null,
+    "tag": "DIV",
+    "texto": "",
+    "visible": false
+  },
+  {
+    "clase": "k-list-container k-popup k-group k-reset",
+    "id": "deptos3-list",
+    "role": null,
+    "tag": "DIV",
+    "texto": "selectSeleccione el Departamento...AntioquiaAtlanticoBogotáBolívarBoyacáCaldasCaquetáCaucaCesarCórdobaCundinamarcaChocóHuilaLa GuajiraMagdalenaMetaNar",
+    "visible": false
+  },
+  {
+    "clase": "k-list k-reset",
+    "id": "deptos3_listbox",
+    "role": "listbox",
+    "tag": "UL",
+    "texto": "Seleccione el Departamento...AntioquiaAtlanticoBogotáBolívarBoyacáCaldasCaquetáCaucaCesarCórdobaCundinamarcaChocóHuilaLa GuajiraMagdalenaMetaNariñoNor",
+    "visible": false
+  },
+  {
+    "clase": "k-item k-state-focused k-state-selected",
+    "id": "5291ba88-6bcb-462b-af61-1e05dd2aa94c",
+    "role": "option",
+    "tag": "LI",
+    "texto": "Seleccione el Departamento...",
+    "visible": false
+  },
+  {
+    "clase": "k-list-container k-popup k-group k-reset",
+    "id": "tipoDocumento-list",
+    "role": null,
+    "tag": "DIV",
+    "texto": "selectSeleccione ...Perfiles TransversalesCurvas IDFRed de isotopíaRadiación Global-Promedios",
+    "visible": false
+  },
+  {
+    "clase": "k-list k-reset",
+    "id": "tipoDocumento_listbox",
+    "role": "listbox",
+    "tag": "UL",
+    "texto": "Seleccione ...Perfiles TransversalesCurvas IDFRed de isotopíaRadiación Global-Promedios",
+    "visible": false
+  },
+  {
+    "clase": "k-item k-state-focused k-state-selected",
+    "id": "a0e1a1f4-e8dc-4820-9909-4b8c92c6223e",
+    "role": "option",
+    "tag": "LI",
+    "texto": "Seleccione ...",
+    "visible": false
+  },
+  {
+    "clase": "k-list-container k-popup k-group k-reset",
+    "id": "tipoEstacion-list",
+    "role": null,
+    "tag": "DIV",
+    "texto": "Seleccione ...ConvencionalesAutomáticas",
+    "visible": false
+  },
+  {
+    "clase": "k-list k-reset",
+    "id": "tipoEstacion_listbox",
+    "role": "listbox",
+    "tag": "UL",
+    "texto": "Seleccione ...ConvencionalesAutomáticas",
+    "visible": false
+  },
+  {
+    "clase": "k-item k-state-focused k-state-selected",
+    "id": "c0319495-623f-434d-b95e-e08590a05226",
+    "role": "option",
+    "tag": "LI",
+    "texto": "Seleccione ...",
+    "visible": false
+  },
+  {
+    "clase": "k-list-container k-popup k-group k-reset",
+    "id": "redAgua-list",
+    "role": null,
+    "tag": "DIV",
+    "texto": "Seleccione red...TodosRed de calidad del agua",
+    "visible": false
+  },
+  {
+    "clase": "k-list k-reset",
+    "id": "redAgua_listbox",
+    "role": "listbox",
+    "tag": "UL",
+    "texto": "Seleccione red...TodosRed de calidad del agua",
+    "visible": false
+  },
+  {
+    "clase": "k-item k-state-focused k-state-selected",
+    "id": "c9ccb023-41dd-4d59-ac4c-d4ad6f03d0d3",
+    "role": "option",
+    "tag": "LI",
+    "texto": "Seleccione red...",
+    "visible": false
+  },
+  {
+    "clase": "k-list-container k-popup k-group k-reset",
+    "id": "deptosAgua-list",
+    "role": null,
+    "tag": "DIV",
+    "texto": "Seleccione Departamento...",
+    "visible": false
+  },
+  {
+    "clase": "k-list k-reset",
+    "id": "deptosAgua_listbox",
+    "role": "listbox",
+    "tag": "UL",
+    "texto": "Seleccione Departamento...",
+    "visible": false
+  },
+  {
+    "clase": "k-item k-state-focused k-state-selected",
+    "id": "7561f373-764e-4bdc-853e-a813381878e2",
+    "role": "option",
+    "tag": "LI",
+    "texto": "Seleccione Departamento...",
+    "visible": false
+  },
+  {
+    "clase": "k-list-container k-popup k-group k-reset",
+    "id": "mpiosAgua-list",
+    "role": null,
+    "tag": "DIV",
+    "texto": "Seleccione Municipio...",
+    "visible": false
+  },
+  {
+    "clase": "k-list k-reset",
+    "id": "mpiosAgua_listbox",
+    "role": "listbox",
+    "tag": "UL",
+    "texto": "Seleccione Municipio...",
+    "visible": false
+  },
+  {
+    "clase": "k-item k-state-focused k-state-selected",
+    "id": "4a238792-dd67-4ae4-8c20-31686832277d",
+    "role": "option",
+    "tag": "LI",
+    "texto": "Seleccione Municipio...",
+    "visible": false
+  },
+  {
+    "clase": "k-list-container k-popup k-group k-reset",
+    "id": "corrienteAgua-list",
+    "role": null,
+    "tag": "DIV",
+    "texto": "Seleccione Corriente...",
+    "visible": false
+  },
+  {
+    "clase": "k-list k-reset",
+    "id": "corrienteAgua_listbox",
+    "role": "listbox",
+    "tag": "UL",
+    "texto": "Seleccione Corriente...",
+    "visible": false
+  },
+  {
+    "clase": "k-item k-state-focused k-state-selected",
+    "id": "1e537cae-8c92-42be-8fae-97e9abc33ae3",
+    "role": "option",
+    "tag": "LI",
+    "texto": "Seleccione Corriente...",
+    "visible": false
+  },
+  {
+    "clase": "k-list-container k-popup k-group k-reset",
+    "id": "puntoAgua-list",
+    "role": null,
+    "tag": "DIV",
+    "texto": "Seleccione punto...",
+    "visible": false
+  },
+  {
+    "clase": "k-list k-reset",
+    "id": "puntoAgua_listbox",
+    "role": "listbox",
+    "tag": "UL",
+    "texto": "Seleccione punto...",
+    "visible": false
+  },
+  {
+    "clase": "k-item k-state-focused",
+    "id": "e7f9cce4-d4cf-40c9-8449-5a7923d91707",
+    "role": "option",
+    "tag": "LI",
+    "texto": "Seleccione punto...",
+    "visible": false
+  },
+  {
+    "clase": "k-list-container k-popup k-group k-reset",
+    "id": "variableAgua-list",
+    "role": null,
+    "tag": "DIV",
+    "texto": "Seleccione variable...",
+    "visible": false
+  },
+  {
+    "clase": "k-list k-reset",
+    "id": "variableAgua_listbox",
+    "role": "listbox",
+    "tag": "UL",
+    "texto": "Seleccione variable...",
+    "visible": false
+  },
+  {
+    "clase": "k-item k-state-focused",
+    "id": "7cc577f4-aee6-466b-a0ac-f4518a4886f8",
+    "role": "option",
+    "tag": "LI",
+    "texto": "Seleccione variable...",
+    "visible": false
+  },
+  {
+    "clase": "k-list-container k-popup k-group k-reset",
+    "id": "tipoReporte-list",
+    "role": null,
+    "tag": "DIV",
+    "texto": "Seleccione ...",
+    "visible": false
+  },
+  {
+    "clase": "k-list k-reset",
+    "id": "tipoReporte_listbox",
+    "role": "listbox",
+    "tag": "UL",
+    "texto": "Seleccione ...",
+    "visible": false
+  },
+  {
+    "clase": "k-item k-state-focused k-state-selected",
+    "id": "72919209-135a-4dea-b921-11eba85041b4",
+    "role": "option",
+    "tag": "LI",
+    "texto": "Seleccione ...",
+    "visible": false
+  },
+  {
+    "clase": "k-list-container k-popup k-group k-reset",
+    "id": "nombreEstacion-list",
+    "role": null,
+    "tag": "DIV",
+    "texto": "selectSeleccione Nombre...",
+    "visible": false
+  },
+  {
+    "clase": "k-list k-reset",
+    "id": "nombreEstacion_listbox",
+    "role": "listbox",
+    "tag": "UL",
+    "texto": "Seleccione Nombre...",
+    "visible": false
+  },
+  {
+    "clase": "k-item k-state-focused k-state-selected",
+    "id": "cc1175e6-1ca8-431a-92bf-5c2c4927da1c",
+    "role": "option",
+    "tag": "LI",
+    "texto": "Seleccione Nombre...",
+    "visible": false
+  }
+]

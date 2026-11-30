@@ -1,0 +1,538 @@
+[
+  {
+    "deshabilitado": false,
+    "encontrados": [],
+    "id": "Parametro",
+    "nombre": "",
+    "opciones": [
+      {
+        "texto": "Seleccione Variable...",
+        "valor": "seleccione"
+      },
+      {
+        "texto": "Altura de la base de la nube",
+        "valor": "ALTURA"
+      },
+      {
+        "texto": "Ángulo de elevación de la nube",
+        "valor": "ANG ELEVACION"
+      },
+      {
+        "texto": "Brillo solar",
+        "valor": "BRILLO SOLAR"
+      },
+      {
+        "texto": "Caudal",
+        "valor": "CAUDAL"
+      },
+      {
+        "texto": "Clasificación de la nube",
+        "valor": "TIPO NUBOSIDAD"
+      },
+      {
+        "texto": "Concentración media de sedimentos",
+        "valor": "CM"
+      },
+      {
+        "texto": "Concentración superficial de sedimentos",
+        "valor": "CS"
+      },
+      {
+        "texto": "Dirección del viento",
+        "valor": "DIR VIENTO"
+      },
+      {
+        "texto": "Dirección nube convectiva",
+        "valor": "DIR NUBOSIDAD"
+      },
+      {
+        "texto": "Estado suelo",
+        "valor": "ESTADO SUELO"
+      },
+      {
+        "texto": "Evaporación",
+        "valor": "EVAPORACION"
+      },
+      {
+        "texto": "Fenómenos atmosféricos",
+        "valor": "FEN ATMOS"
+      },
+      {
+        "texto": "Humedad del suelo",
+        "valor": "HUM SUELO"
+      },
+      {
+        "texto": "Humedad relativa",
+        "valor": "HUM RELATIVA"
+      },
+      {
+        "texto": "Nivel",
+        "valor": "NIVEL"
+      },
+      {
+        "texto": "Nubosidad",
+        "valor": "NUBOSIDAD"
+      },
+      {
+        "texto": "Número de días con lluvia",
+        "valor": "DURACION"
+      },
+      {
+        "texto": "Precipitación",
+        "valor": "PRECIPITACION"
+      },
+      {
+        "texto": "Presión atmosférica",
+        "valor": "PRES ATMOS"
+      },
+      {
+        "texto": "Radiación ultravioleta",
+        "valor": "RAD UV"
+      },
+      {
+        "texto": "Radicación solar",
+        "valor": "RAD SOLAR"
+      },
+      {
+        "texto": "Temperatura",
+        "valor": "TEMPERATURA"
+      },
+      {
+        "texto": "Temperatura del suelo",
+        "valor": "TEMP SUELO"
+      },
+      {
+        "texto": "Tensión vapor",
+        "valor": "TENSION VAPOR"
+      },
+      {
+        "texto": "Transporte de sedimentos",
+        "valor": "TM"
+      },
+      {
+        "texto": "Velocidad del viento",
+        "valor": "VEL VIENTO"
+      }
+    ],
+    "valor": "PRECIPITACION"
+  },
+  {
+    "deshabilitado": false,
+    "encontrados": [],
+    "id": "FrecuenciaE",
+    "nombre": "",
+    "opciones": [
+      {
+        "texto": "Seleccione Frecuencia...",
+        "valor": "Seleccione Frecuencia..."
+      },
+      {
+        "texto": "Decadal",
+        "valor": "Decadal"
+      },
+      {
+        "texto": "Multianual",
+        "valor": "Multianual"
+      }
+    ],
+    "valor": "Seleccione Frecuencia..."
+  },
+  {
+    "deshabilitado": false,
+    "encontrados": [],
+    "id": "ParametroE",
+    "nombre": "",
+    "opciones": [
+      {
+        "texto": "Seleccione Variable...",
+        "valor": "Seleccione Variable..."
+      }
+    ],
+    "valor": "Seleccione Variable..."
+  },
+  {
+    "deshabilitado": false,
+    "encontrados": [],
+    "id": "deptos",
+    "nombre": "",
+    "opciones": [
+      {
+        "texto": "Seleccione Departamento...",
+        "valor": "seleccione"
+      }
+    ],
+    "valor": "seleccione"
+  },
+  {
+    "deshabilitado": false,
+    "encontrados": [],
+    "id": "municipio",
+    "nombre": "",
+    "opciones": [
+      {
+        "texto": "Seleccione Municipio...",
+        "valor": "seleccione"
+      }
+    ],
+    "valor": "seleccione"
+  },
+  {
+    "deshabilitado": false,
+    "encontrados": [],
+    "id": "Codigo",
+    "nombre": "",
+    "opciones": [
+      {
+        "texto": "Seleccione Código...",
+        "valor": "Seleccione Código..."
+      }
+    ],
+    "valor": "Seleccione Código..."
+  },
+  {
+    "deshabilitado": false,
+    "encontrados": [],
+    "id": "Estacion",
+    "nombre": "",
+    "opciones": [
+      {
+        "texto": "Seleccione Nombre...",
+        "valor": "Seleccione Nombre..."
+      }
+    ],
+    "valor": "Seleccione Nombre..."
+  },
+  {
+    "deshabilitado": false,
+    "encontrados": [],
+    "id": "deptos2",
+    "nombre": "",
+    "opciones": [
+      {
+        "texto": "Seleccione Departamento...",
+        "valor": "seleccione"
+      }
+    ],
+    "valor": "seleccione"
+  },
+  {
+    "deshabilitado": false,
+    "encontrados": [],
+    "id": "municipio2",
+    "nombre": "",
+    "opciones": [
+      {
+        "texto": "Seleccione Municipio...",
+        "valor": "seleccione"
+      }
+    ],
+    "valor": "seleccione"
+  },
+  {
+    "deshabilitado": false,
+    "encontrados": [],
+    "id": "nombreEstacion",
+    "nombre": "",
+    "opciones": [
+      {
+        "texto": "Seleccione Nombre...",
+        "valor": "Seleccione Nombre..."
+      }
+    ],
+    "valor": "Seleccione Nombre..."
+  },
+  {
+    "deshabilitado": false,
+    "encontrados": [],
+    "id": "tipoDocumento",
+    "nombre": "",
+    "opciones": [
+      {
+        "texto": "Seleccione ...",
+        "valor": "0"
+      },
+      {
+        "texto": "Perfiles Transversales",
+        "valor": "1"
+      },
+      {
+        "texto": "Curvas IDF",
+        "valor": "2"
+      },
+      {
+        "texto": "Red de isotopía",
+        "valor": "3"
+      },
+      {
+        "texto": "Radiación Global-Promedios",
+        "valor": "4"
+      }
+    ],
+    "valor": "0"
+  },
+  {
+    "deshabilitado": false,
+    "encontrados": [],
+    "id": "tipoEstacion",
+    "nombre": "",
+    "opciones": [
+      {
+        "texto": "Seleccione ...",
+        "valor": "0"
+      },
+      {
+        "texto": "Convencionales",
+        "valor": "1"
+      },
+      {
+        "texto": "Automáticas",
+        "valor": "2"
+      }
+    ],
+    "valor": "0"
+  },
+  {
+    "deshabilitado": false,
+    "encontrados": [],
+    "id": "tipoReporte",
+    "nombre": "",
+    "opciones": [
+      {
+        "texto": "Seleccione ...",
+        "valor": "Seleccione ..."
+      }
+    ],
+    "valor": "Seleccione ..."
+  },
+  {
+    "deshabilitado": false,
+    "encontrados": [],
+    "id": "deptos3",
+    "nombre": "",
+    "opciones": [
+      {
+        "texto": "Seleccione el Departamento...",
+        "valor": "seleccione"
+      },
+      {
+        "texto": "Antioquia",
+        "valor": "5"
+      },
+      {
+        "texto": "Atlantico",
+        "valor": "8"
+      },
+      {
+        "texto": "Bogotá",
+        "valor": "11"
+      },
+      {
+        "texto": "Bolívar",
+        "valor": "13"
+      },
+      {
+        "texto": "Boyacá",
+        "valor": "15"
+      },
+      {
+        "texto": "Caldas",
+        "valor": "17"
+      },
+      {
+        "texto": "Caquetá",
+        "valor": "18"
+      },
+      {
+        "texto": "Cauca",
+        "valor": "19"
+      },
+      {
+        "texto": "Cesar",
+        "valor": "20"
+      },
+      {
+        "texto": "Córdoba",
+        "valor": "23"
+      },
+      {
+        "texto": "Cundinamarca",
+        "valor": "25"
+      },
+      {
+        "texto": "Chocó",
+        "valor": "27"
+      },
+      {
+        "texto": "Huila",
+        "valor": "41"
+      },
+      {
+        "texto": "La Guajira",
+        "valor": "44"
+      },
+      {
+        "texto": "Magdalena",
+        "valor": "47"
+      },
+      {
+        "texto": "Meta",
+        "valor": "50"
+      },
+      {
+        "texto": "Nariño",
+        "valor": "52"
+      },
+      {
+        "texto": "Norte de Santander",
+        "valor": "54"
+      },
+      {
+        "texto": "Quindío",
+        "valor": "63"
+      },
+      {
+        "texto": "RIsaralda",
+        "valor": "66"
+      },
+      {
+        "texto": "Santander",
+        "valor": "68"
+      },
+      {
+        "texto": "Sucre",
+        "valor": "70"
+      },
+      {
+        "texto": "Tolima",
+        "valor": "73"
+      },
+      {
+        "texto": "Valle del Cauca",
+        "valor": "76"
+      },
+      {
+        "texto": "Arauca",
+        "valor": "81"
+      },
+      {
+        "texto": "Casanare",
+        "valor": "85"
+      },
+      {
+        "texto": "Putumayo",
+        "valor": "86"
+      },
+      {
+        "texto": "Archipiélago de San Andres, Providencia y Santa Catalina",
+        "valor": "88"
+      },
+      {
+        "texto": "Amazonas",
+        "valor": "91"
+      },
+      {
+        "texto": "Guainía",
+        "valor": "94"
+      },
+      {
+        "texto": "Guaviare",
+        "valor": "95"
+      },
+      {
+        "texto": "Vaupes",
+        "valor": "97"
+      },
+      {
+        "texto": "Vichada",
+        "valor": "99"
+      }
+    ],
+    "valor": "seleccione"
+  },
+  {
+    "deshabilitado": false,
+    "encontrados": [],
+    "id": "redAgua",
+    "nombre": "",
+    "opciones": [
+      {
+        "texto": "Seleccione red...",
+        "valor": "Seleccione red..."
+      },
+      {
+        "texto": "Todos",
+        "valor": "-1"
+      },
+      {
+        "texto": "Red de calidad del agua",
+        "valor": "1"
+      }
+    ],
+    "valor": "Seleccione red..."
+  },
+  {
+    "deshabilitado": false,
+    "encontrados": [],
+    "id": "deptosAgua",
+    "nombre": "",
+    "opciones": [
+      {
+        "texto": "Seleccione Departamento...",
+        "valor": "Seleccione Departamento..."
+      }
+    ],
+    "valor": "Seleccione Departamento..."
+  },
+  {
+    "deshabilitado": false,
+    "encontrados": [],
+    "id": "mpiosAgua",
+    "nombre": "",
+    "opciones": [
+      {
+        "texto": "Seleccione Municipio...",
+        "valor": "Seleccione Municipio..."
+      }
+    ],
+    "valor": "Seleccione Municipio..."
+  },
+  {
+    "deshabilitado": false,
+    "encontrados": [],
+    "id": "corrienteAgua",
+    "nombre": "",
+    "opciones": [
+      {
+        "texto": "Seleccione Corriente...",
+        "valor": "Seleccione Corriente..."
+      }
+    ],
+    "valor": "Seleccione Corriente..."
+  },
+  {
+    "deshabilitado": false,
+    "encontrados": [],
+    "id": "puntoAgua",
+    "nombre": "",
+    "opciones": [
+      {
+        "texto": "Seleccione punto...",
+        "valor": "Seleccione punto..."
+      }
+    ],
+    "valor": ""
+  },
+  {
+    "deshabilitado": false,
+    "encontrados": [],
+    "id": "variableAgua",
+    "nombre": "",
+    "opciones": [
+      {
+        "texto": "Seleccione variable...",
+        "valor": "Seleccione variable..."
+      }
+    ],
+    "valor": ""
+  }
+]

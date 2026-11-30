@@ -1,0 +1,1042 @@
+[
+  {
+    "tipo": "peticion",
+    "metodo": "GET",
+    "url": "https://atencionciudadano.ideam.gov.co/lib/ace/js/jquery.js",
+    "recurso": "Script",
+    "postData": ""
+  },
+  {
+    "tipo": "respuesta",
+    "url": "https://atencionciudadano.ideam.gov.co/lib/ace/js/jquery.js",
+    "estado": 200,
+    "mimeType": "application/javascript"
+  },
+  {
+    "tipo": "peticion",
+    "metodo": "GET",
+    "url": "https://atencionciudadano.ideam.gov.co/3.21compact/esri/tasks/QueryTask.js",
+    "recurso": "Script",
+    "postData": ""
+  },
+  {
+    "tipo": "peticion",
+    "metodo": "GET",
+    "url": "https://atencionciudadano.ideam.gov.co/3.21compact/esri/tasks/RelationshipQuery.js",
+    "recurso": "Script",
+    "postData": ""
+  },
+  {
+    "tipo": "respuesta",
+    "url": "https://atencionciudadano.ideam.gov.co/3.21compact/esri/tasks/RelationshipQuery.js",
+    "estado": 200,
+    "mimeType": "application/javascript"
+  },
+  {
+    "tipo": "respuesta",
+    "url": "https://atencionciudadano.ideam.gov.co/3.21compact/esri/tasks/QueryTask.js",
+    "estado": 200,
+    "mimeType": "application/javascript"
+  },
+  {
+    "tipo": "peticion",
+    "metodo": "GET",
+    "url": "https://atencionciudadano.ideam.gov.co/3.21compact/esri/tasks/FeatureSet.js",
+    "recurso": "Script",
+    "postData": ""
+  },
+  {
+    "tipo": "respuesta",
+    "url": "https://atencionciudadano.ideam.gov.co/3.21compact/esri/tasks/FeatureSet.js",
+    "estado": 200,
+    "mimeType": "application/javascript"
+  },
+  {
+    "tipo": "peticion",
+    "metodo": "GET",
+    "url": "https://atencionciudadano.ideam.gov.co/jimu.js/FeatureActionManager.js?wab_dv=2.5",
+    "recurso": "Script",
+    "postData": ""
+  },
+  {
+    "tipo": "respuesta",
+    "url": "https://atencionciudadano.ideam.gov.co/jimu.js/FeatureActionManager.js?wab_dv=2.5",
+    "estado": 200,
+    "mimeType": "application/javascript"
+  },
+  {
+    "tipo": "peticion",
+    "metodo": "GET",
+    "url": "https://atencionciudadano.ideam.gov.co/jimu.js/featureActions/main.js?wab_dv=2.5",
+    "recurso": "Script",
+    "postData": ""
+  },
+  {
+    "tipo": "peticion",
+    "metodo": "GET",
+    "url": "https://atencionciudadano.ideam.gov.co/3.21compact/esri/layers/FeatureLayer.js",
+    "recurso": "Script",
+    "postData": ""
+  },
+  {
+    "tipo": "peticion",
+    "metodo": "GET",
+    "url": "https://atencionciudadano.ideam.gov.co/jimu.js/Query.js?wab_dv=2.5",
+    "recurso": "Script",
+    "postData": ""
+  },
+  {
+    "tipo": "respuesta",
+    "url": "https://atencionciudadano.ideam.gov.co/jimu.js/featureActions/main.js?wab_dv=2.5",
+    "estado": 200,
+    "mimeType": "application/javascript"
+  },
+  {
+    "tipo": "peticion",
+    "metodo": "GET",
+    "url": "https://atencionciudadano.ideam.gov.co/jimu.js/featureActions/ZoomTo.js?wab_dv=2.5",
+    "recurso": "Script",
+    "postData": ""
+  },
+  {
+    "tipo": "peticion",
+    "metodo": "GET",
+    "url": "https://atencionciudadano.ideam.gov.co/jimu.js/featureActions/PanTo.js?wab_dv=2.5",
+    "recurso": "Script",
+    "postData": ""
+  },
+  {
+    "tipo": "peticion",
+    "metodo": "GET",
+    "url": "https://atencionciudadano.ideam.gov.co/jimu.js/featureActions/Flash.js?wab_dv=2.5",
+    "recurso": "Script",
+    "postData": ""
+  },
+  {
+    "tipo": "peticion",
+    "metodo": "GET",
+    "url": "https://atencionciudadano.ideam.gov.co/jimu.js/featureActions/ShowPopup.js?wab_dv=2.5",
+    "recurso": "Script",
+    "postData": ""
+  },
+  {
+    "tipo": "peticion",
+    "metodo": "GET",
+    "url": "https://atencionciudadano.ideam.gov.co/jimu.js/featureActions/ExportToCSV.js?wab_dv=2.5",
+    "recurso": "Script",
+    "postData": ""
+  },
+  {
+    "tipo": "peticion",
+    "metodo": "GET",
+    "url": "https://atencionciudadano.ideam.gov.co/jimu.js/featureActions/ExportToFeatureCollection.js?wab_dv=2.5",
+    "recurso": "Script",
+    "postData": ""
+  },
+  {
+    "tipo": "peticion",
+    "metodo": "GET",
+    "url": "https://atencionciudadano.ideam.gov.co/jimu.js/featureActions/ExportToGeoJSON.js?wab_dv=2.5",
+    "recurso": "Script",
+    "postData": ""
+  },
+  {
+    "tipo": "peticion",
+    "metodo": "GET",
+    "url": "https://atencionciudadano.ideam.gov.co/jimu.js/featureActions/ShowStatistics.js?wab_dv=2.5",
+    "recurso": "Script",
+    "postData": ""
+  },
+  {
+    "tipo": "peticion",
+    "metodo": "GET",
+    "url": "https://atencionciudadano.ideam.gov.co/jimu.js/featureActions/CreateLayer.js?wab_dv=2.5",
+    "recurso": "Script",
+    "postData": ""
+  },
+  {
+    "tipo": "peticion",
+    "metodo": "GET",
+    "url": "https://atencionciudadano.ideam.gov.co/jimu.js/featureActions/AddMarker.js?wab_dv=2.5",
+    "recurso": "Script",
+    "postData": ""
+  },
+  {
+    "tipo": "peticion",
+    "metodo": "GET",
+    "url": "https://atencionciudadano.ideam.gov.co/jimu.js/featureActions/RemoveMarker.js?wab_dv=2.5",
+    "recurso": "Script",
+    "postData": ""
+  },
+  {
+    "tipo": "peticion",
+    "metodo": "GET",
+    "url": "https://atencionciudadano.ideam.gov.co/jimu.js/featureActions/SaveToMyContent.js?wab_dv=2.5",
+    "recurso": "Script",
+    "postData": ""
+  },
+  {
+    "tipo": "respuesta",
+    "url": "https://atencionciudadano.ideam.gov.co/jimu.js/Query.js?wab_dv=2.5",
+    "estado": 200,
+    "mimeType": "application/javascript"
+  },
+  {
+    "tipo": "peticion",
+    "metodo": "GET",
+    "url": "https://atencionciudadano.ideam.gov.co/jimu.js/dijit/FeatureActionPopupMenu.js?wab_dv=2.5",
+    "recurso": "Script",
+    "postData": ""
+  },
+  {
+    "tipo": "respuesta",
+    "url": "https://atencionciudadano.ideam.gov.co/jimu.js/featureActions/ZoomTo.js?wab_dv=2.5",
+    "estado": 200,
+    "mimeType": "application/javascript"
+  },
+  {
+    "tipo": "peticion",
+    "metodo": "GET",
+    "url": "https://atencionciudadano.ideam.gov.co/jimu.js/BaseFeatureAction.js?wab_dv=2.5",
+    "recurso": "Script",
+    "postData": ""
+  },
+  {
+    "tipo": "respuesta",
+    "url": "https://atencionciudadano.ideam.gov.co/jimu.js/featureActions/PanTo.js?wab_dv=2.5",
+    "estado": 200,
+    "mimeType": "application/javascript"
+  },
+  {
+    "tipo": "respuesta",
+    "url": "https://atencionciudadano.ideam.gov.co/jimu.js/featureActions/Flash.js?wab_dv=2.5",
+    "estado": 200,
+    "mimeType": "application/javascript"
+  },
+  {
+    "tipo": "respuesta",
+    "url": "https://atencionciudadano.ideam.gov.co/jimu.js/featureActions/ShowPopup.js?wab_dv=2.5",
+    "estado": 200,
+    "mimeType": "application/javascript"
+  },
+  {
+    "tipo": "respuesta",
+    "url": "https://atencionciudadano.ideam.gov.co/jimu.js/featureActions/ExportToCSV.js?wab_dv=2.5",
+    "estado": 200,
+    "mimeType": "application/javascript"
+  },
+  {
+    "tipo": "respuesta",
+    "url": "https://atencionciudadano.ideam.gov.co/jimu.js/featureActions/ExportToFeatureCollection.js?wab_dv=2.5",
+    "estado": 200,
+    "mimeType": "application/javascript"
+  },
+  {
+    "tipo": "respuesta",
+    "url": "https://atencionciudadano.ideam.gov.co/jimu.js/featureActions/ExportToGeoJSON.js?wab_dv=2.5",
+    "estado": 200,
+    "mimeType": "application/javascript"
+  },
+  {
+    "tipo": "respuesta",
+    "url": "https://atencionciudadano.ideam.gov.co/jimu.js/featureActions/ShowStatistics.js?wab_dv=2.5",
+    "estado": 200,
+    "mimeType": "application/javascript"
+  },
+  {
+    "tipo": "respuesta",
+    "url": "https://atencionciudadano.ideam.gov.co/jimu.js/featureActions/AddMarker.js?wab_dv=2.5",
+    "estado": 200,
+    "mimeType": "application/javascript"
+  },
+  {
+    "tipo": "respuesta",
+    "url": "https://atencionciudadano.ideam.gov.co/jimu.js/featureActions/CreateLayer.js?wab_dv=2.5",
+    "estado": 200,
+    "mimeType": "application/javascript"
+  },
+  {
+    "tipo": "respuesta",
+    "url": "https://atencionciudadano.ideam.gov.co/jimu.js/featureActions/RemoveMarker.js?wab_dv=2.5",
+    "estado": 200,
+    "mimeType": "application/javascript"
+  },
+  {
+    "tipo": "respuesta",
+    "url": "https://atencionciudadano.ideam.gov.co/jimu.js/featureActions/SaveToMyContent.js?wab_dv=2.5",
+    "estado": 200,
+    "mimeType": "application/javascript"
+  },
+  {
+    "tipo": "respuesta",
+    "url": "https://atencionciudadano.ideam.gov.co/jimu.js/dijit/FeatureActionPopupMenu.js?wab_dv=2.5",
+    "estado": 200,
+    "mimeType": "application/javascript"
+  },
+  {
+    "tipo": "peticion",
+    "metodo": "GET",
+    "url": "https://atencionciudadano.ideam.gov.co/jimu.js/dijit/FeatureActionPopupMenuItem.js?wab_dv=2.5",
+    "recurso": "Script",
+    "postData": ""
+  },
+  {
+    "tipo": "respuesta",
+    "url": "https://atencionciudadano.ideam.gov.co/jimu.js/BaseFeatureAction.js?wab_dv=2.5",
+    "estado": 200,
+    "mimeType": "application/javascript"
+  },
+  {
+    "tipo": "respuesta",
+    "url": "https://atencionciudadano.ideam.gov.co/jimu.js/dijit/FeatureActionPopupMenuItem.js?wab_dv=2.5",
+    "estado": 200,
+    "mimeType": "application/javascript"
+  },
+  {
+    "tipo": "respuesta",
+    "url": "https://atencionciudadano.ideam.gov.co/3.21compact/esri/layers/FeatureLayer.js",
+    "estado": 200,
+    "mimeType": "application/javascript"
+  },
+  {
+    "tipo": "peticion",
+    "metodo": "GET",
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer?f=json",
+    "recurso": "XHR",
+    "postData": ""
+  },
+  {
+    "tipo": "respuesta",
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer?f=json",
+    "estado": 200,
+    "mimeType": "application/json"
+  },
+  {
+    "tipo": "peticion",
+    "metodo": "GET",
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tilemap/5/8/0/8/8",
+    "recurso": "XHR",
+    "postData": ""
+  },
+  {
+    "tipo": "peticion",
+    "metodo": "GET",
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tilemap/5/16/0/8/8",
+    "recurso": "XHR",
+    "postData": ""
+  },
+  {
+    "tipo": "peticion",
+    "metodo": "GET",
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tilemap/5/8/8/8/8",
+    "recurso": "XHR",
+    "postData": ""
+  },
+  {
+    "tipo": "peticion",
+    "metodo": "GET",
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tilemap/5/16/8/8/8",
+    "recurso": "XHR",
+    "postData": ""
+  },
+  {
+    "tipo": "peticion",
+    "metodo": "GET",
+    "url": "https://dhime.ideam.gov.co/server/rest/services/Cartografia_Basica/Departamentos/MapServer?f=json",
+    "recurso": "XHR",
+    "postData": ""
+  },
+  {
+    "tipo": "peticion",
+    "metodo": "GET",
+    "url": "https://dhime.ideam.gov.co/server/rest/services/Cartografia_Basica/Municipios/MapServer?f=json",
+    "recurso": "XHR",
+    "postData": ""
+  },
+  {
+    "tipo": "peticion",
+    "metodo": "GET",
+    "url": "https://dhime.ideam.gov.co/server/rest/services/CNE/Estaciones/MapServer/0?f=json",
+    "recurso": "XHR",
+    "postData": ""
+  },
+  {
+    "tipo": "respuesta",
+    "url": "https://dhime.ideam.gov.co/server/rest/services/Cartografia_Basica/Departamentos/MapServer?f=json",
+    "estado": 200,
+    "mimeType": "application/json"
+  },
+  {
+    "tipo": "respuesta",
+    "url": "https://dhime.ideam.gov.co/server/rest/services/Cartografia_Basica/Municipios/MapServer?f=json",
+    "estado": 200,
+    "mimeType": "application/json"
+  },
+  {
+    "tipo": "respuesta",
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tilemap/5/8/0/8/8",
+    "estado": 200,
+    "mimeType": "application/json"
+  },
+  {
+    "tipo": "peticion",
+    "metodo": "GET",
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/5/14/6",
+    "recurso": "Image",
+    "postData": ""
+  },
+  {
+    "tipo": "peticion",
+    "metodo": "GET",
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/5/15/6",
+    "recurso": "Image",
+    "postData": ""
+  },
+  {
+    "tipo": "peticion",
+    "metodo": "GET",
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/5/14/7",
+    "recurso": "Image",
+    "postData": ""
+  },
+  {
+    "tipo": "peticion",
+    "metodo": "GET",
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/5/15/7",
+    "recurso": "Image",
+    "postData": ""
+  },
+  {
+    "tipo": "respuesta",
+    "url": "https://dhime.ideam.gov.co/server/rest/services/CNE/Estaciones/MapServer/0?f=json",
+    "estado": 200,
+    "mimeType": "application/json"
+  },
+  {
+    "tipo": "respuesta",
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tilemap/5/16/0/8/8",
+    "estado": 200,
+    "mimeType": "application/json"
+  },
+  {
+    "tipo": "peticion",
+    "metodo": "GET",
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/5/16/6",
+    "recurso": "Image",
+    "postData": ""
+  },
+  {
+    "tipo": "peticion",
+    "metodo": "GET",
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/5/16/7",
+    "recurso": "Image",
+    "postData": ""
+  },
+  {
+    "tipo": "respuesta",
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tilemap/5/16/8/8/8",
+    "estado": 200,
+    "mimeType": "application/json"
+  },
+  {
+    "tipo": "peticion",
+    "metodo": "GET",
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/5/16/8",
+    "recurso": "Image",
+    "postData": ""
+  },
+  {
+    "tipo": "peticion",
+    "metodo": "GET",
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/5/16/9",
+    "recurso": "Image",
+    "postData": ""
+  },
+  {
+    "tipo": "peticion",
+    "metodo": "GET",
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/5/16/10",
+    "recurso": "Image",
+    "postData": ""
+  },
+  {
+    "tipo": "peticion",
+    "metodo": "GET",
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/5/16/11",
+    "recurso": "Image",
+    "postData": ""
+  },
+  {
+    "tipo": "peticion",
+    "metodo": "GET",
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/5/16/12",
+    "recurso": "Image",
+    "postData": ""
+  },
+  {
+    "tipo": "respuesta",
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tilemap/5/8/8/8/8",
+    "estado": 200,
+    "mimeType": "application/json"
+  },
+  {
+    "tipo": "peticion",
+    "metodo": "GET",
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/5/14/8",
+    "recurso": "Image",
+    "postData": ""
+  },
+  {
+    "tipo": "peticion",
+    "metodo": "GET",
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/5/15/8",
+    "recurso": "Image",
+    "postData": ""
+  },
+  {
+    "tipo": "peticion",
+    "metodo": "GET",
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/5/14/9",
+    "recurso": "Image",
+    "postData": ""
+  },
+  {
+    "tipo": "peticion",
+    "metodo": "GET",
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/5/15/9",
+    "recurso": "Image",
+    "postData": ""
+  },
+  {
+    "tipo": "peticion",
+    "metodo": "GET",
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/5/14/10",
+    "recurso": "Image",
+    "postData": ""
+  },
+  {
+    "tipo": "peticion",
+    "metodo": "GET",
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/5/15/10",
+    "recurso": "Image",
+    "postData": ""
+  },
+  {
+    "tipo": "peticion",
+    "metodo": "GET",
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/5/14/11",
+    "recurso": "Image",
+    "postData": ""
+  },
+  {
+    "tipo": "peticion",
+    "metodo": "GET",
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/5/15/11",
+    "recurso": "Image",
+    "postData": ""
+  },
+  {
+    "tipo": "peticion",
+    "metodo": "GET",
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/5/14/12",
+    "recurso": "Image",
+    "postData": ""
+  },
+  {
+    "tipo": "peticion",
+    "metodo": "GET",
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/5/15/12",
+    "recurso": "Image",
+    "postData": ""
+  },
+  {
+    "tipo": "peticion",
+    "metodo": "GET",
+    "url": "https://atencionciudadano.ideam.gov.co/src/clusterfeaturelayer.js?wab_dv=2.5",
+    "recurso": "Script",
+    "postData": ""
+  },
+  {
+    "tipo": "respuesta",
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/5/14/6",
+    "estado": 200,
+    "mimeType": "image/jpeg"
+  },
+  {
+    "tipo": "respuesta",
+    "url": "https://atencionciudadano.ideam.gov.co/src/clusterfeaturelayer.js?wab_dv=2.5",
+    "estado": 200,
+    "mimeType": "application/javascript"
+  },
+  {
+    "tipo": "respuesta",
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/5/16/7",
+    "estado": 200,
+    "mimeType": "image/jpeg"
+  },
+  {
+    "tipo": "peticion",
+    "metodo": "GET",
+    "url": "https://modulopersonalizado.ideam.gov.co/DhimeServicePortal/api/TerminosCondiciones/Consultar",
+    "recurso": "XHR",
+    "postData": ""
+  },
+  {
+    "tipo": "respuesta",
+    "url": "https://modulopersonalizado.ideam.gov.co/DhimeServicePortal/api/TerminosCondiciones/Consultar",
+    "estado": 200,
+    "mimeType": "application/json"
+  },
+  {
+    "tipo": "respuesta",
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/5/16/8",
+    "estado": 200,
+    "mimeType": "image/jpeg"
+  },
+  {
+    "tipo": "respuesta",
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/5/16/10",
+    "estado": 200,
+    "mimeType": "image/jpeg"
+  },
+  {
+    "tipo": "respuesta",
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/5/15/9",
+    "estado": 200,
+    "mimeType": "image/jpeg"
+  },
+  {
+    "tipo": "respuesta",
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/5/15/6",
+    "estado": 200,
+    "mimeType": "image/jpeg"
+  },
+  {
+    "tipo": "respuesta",
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/5/15/8",
+    "estado": 200,
+    "mimeType": "image/jpeg"
+  },
+  {
+    "tipo": "respuesta",
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/5/16/9",
+    "estado": 200,
+    "mimeType": "image/jpeg"
+  },
+  {
+    "tipo": "respuesta",
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/5/15/7",
+    "estado": 200,
+    "mimeType": "image/jpeg"
+  },
+  {
+    "tipo": "respuesta",
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/5/15/10",
+    "estado": 200,
+    "mimeType": "image/jpeg"
+  },
+  {
+    "tipo": "respuesta",
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/5/14/7",
+    "estado": 200,
+    "mimeType": "image/jpeg"
+  },
+  {
+    "tipo": "respuesta",
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/5/16/6",
+    "estado": 200,
+    "mimeType": "image/jpeg"
+  },
+  {
+    "tipo": "respuesta",
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/5/15/11",
+    "estado": 200,
+    "mimeType": "image/jpeg"
+  },
+  {
+    "tipo": "respuesta",
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/5/16/11",
+    "estado": 200,
+    "mimeType": "image/jpeg"
+  },
+  {
+    "tipo": "respuesta",
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/5/14/9",
+    "estado": 200,
+    "mimeType": "image/jpeg"
+  },
+  {
+    "tipo": "respuesta",
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/5/15/12",
+    "estado": 200,
+    "mimeType": "image/jpeg"
+  },
+  {
+    "tipo": "respuesta",
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/5/14/8",
+    "estado": 200,
+    "mimeType": "image/jpeg"
+  },
+  {
+    "tipo": "respuesta",
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/5/16/12",
+    "estado": 200,
+    "mimeType": "image/jpeg"
+  },
+  {
+    "tipo": "respuesta",
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/5/14/11",
+    "estado": 200,
+    "mimeType": "image/jpeg"
+  },
+  {
+    "tipo": "respuesta",
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/5/14/12",
+    "estado": 200,
+    "mimeType": "image/jpeg"
+  },
+  {
+    "tipo": "respuesta",
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/5/14/10",
+    "estado": 200,
+    "mimeType": "image/jpeg"
+  },
+  {
+    "tipo": "peticion",
+    "metodo": "GET",
+    "url": "https://dhime.ideam.gov.co/server/rest/services/CNE/Estaciones/MapServer/0?f=json",
+    "recurso": "XHR",
+    "postData": ""
+  },
+  {
+    "tipo": "respuesta",
+    "url": "https://dhime.ideam.gov.co/server/rest/services/CNE/Estaciones/MapServer/0?f=json",
+    "estado": 200,
+    "mimeType": "application/json"
+  },
+  {
+    "tipo": "peticion",
+    "metodo": "GET",
+    "url": "https://dhime.ideam.gov.co/server/rest/services/CNE/Estaciones/MapServer/0/query?f=json&returnIdsOnly=true&where=1%3D1&returnGeometry=true&spatialRel=esriSpatialRelIntersects&outFields=*&outSR=102100",
+    "recurso": "XHR",
+    "postData": ""
+  },
+  {
+    "tipo": "peticion",
+    "metodo": "GET",
+    "url": "https://atencionciudadano.ideam.gov.co/jimu.js/loaderplugins/jquery-loader.js?wab_dv=2.5",
+    "recurso": "Script",
+    "postData": ""
+  },
+  {
+    "tipo": "peticion",
+    "metodo": "GET",
+    "url": "https://atencionciudadano.ideam.gov.co/lib/jquery-ui.min.js?wab_dv=2.5",
+    "recurso": "Script",
+    "postData": ""
+  },
+  {
+    "tipo": "respuesta",
+    "url": "https://dhime.ideam.gov.co/server/rest/services/CNE/Estaciones/MapServer/0/query?f=json&returnIdsOnly=true&where=1%3D1&returnGeometry=true&spatialRel=esriSpatialRelIntersects&outFields=*&outSR=102100",
+    "estado": 200,
+    "mimeType": "application/json"
+  },
+  {
+    "tipo": "peticion",
+    "metodo": "POST",
+    "url": "https://dhime.ideam.gov.co/server/rest/services/CNE/Estaciones/MapServer/0/query",
+    "recurso": "XHR",
+    "postData": "f=json&returnGeometry=true&spatialRel=esriSpatialRelIntersects&objectIds=73374%2C75806%2C73790%2C74979%2C93094%2C75810%2C156296%2C156297%2C156298%2C156696%2C156299%2C156300%2C156301%2C156302%2C156303%2C156304%2C156305%2C156306%2C156307%2C156308%2C156309%2C156310%2C156320%2C156697%2C156311%2C156312%2C156313%2C156314%2C156315%2C156316%2C156317%2C156318%2C156319%2C156330%2C156321%2C156322%2C156323%2C156324%2C156325%2C156326%2C156327%2C156328%2C156329%2C156698%2C156699%2C156331%2C156332%2C156333%2C156334%2C156335%2C156336%2C156337%2C156338%2C156339%2C156340%2C156341%2C156342%2C156343%2C156344%2C156345%2C156346%2C156347%2C156348%2C156349%2C156350%2C156351%2C156352%2C156353%2C156354%2C156355%2C156356%2C156357%2C156358%2C156359%2C156360%2C156361%2C156362%2C156363%2C156364%2C156365%2C156366%2C156367%2C156368%2C156369%2C156370%2C156371%2C156372%2C156373%2C156374%2C156375%2C156376%2C156377%2C156700%2C156378%2C156379%2C156380%2C156701%2C156702%2C156703%2C156704%2C156705%2C156706%2C156707%2C156708%2C156709%2C156710%2C156711%2C156712%2C156381%2C156382%2C156383%2C156384%2C156385%2C156386%2C156387%2C156388%2C156389%2C156390%2C156391%2C156392%2C156393%2C156394%2C156395%2C156396%2C156397%2C156398%2C156399%2C156400%2C156401%2C156402%2C156403%2C156404%2C156405%2C156406%2C156407%2C156408%2C156409%2C156410%2C156411%2C156412%2C156413%2C156414%2C156415%2C156416%2C156417%2C156418%2C156419%2C156420%2C156421%2C156422%2C156423%2C156424%2C156489%2C156425%2C156426%2C156427%2C156428%2C156429%2C156430%2C156431%2C156432%2C156433%2C156434%2C156435%2C156436%2C156437%2C156713%2C156714%2C156715%2C156716%2C156717%2C156718%2C156719%2C156438%2C156439%2C156440%2C156441%2C156442%2C156443%2C156444%2C156445%2C156446%2C156447%2C156448%2C156449%2C156450%2C156451%2C156452%2C156453%2C156454%2C156455%2C156456%2C156457%2C156458%2C156459%2C156490%2C156460%2C156461%2C156462%2C156463%2C156464%2C156465%2C156466%2C156467%2C156468%2C156469%2C156470%2C156471%2C156472%2C156473%2C156474%2C156475%2C156476%2C156477%2C156478%2C156479%2C156480%2C156481%2C156723%2C156482%2C156483%2C156720%2C156484%2C156721%2C156485%2C156486%2C156487%2C156722%2C156488%2C156491%2C156492%2C156493%2C156494%2C156495%2C156496%2C156497%2C156498%2C156499%2C156500%2C156501%2C156502%2C156503%2C156724%2C156725%2C156726%2C156727%2C156728%2C156729%2C156730%2C156731%2C156732%2C156733%2C156734%2C156504%2C156505%2C156506%2C156507%2C156508%2C156509%2C156510%2C156511%2C156512%2C156513%2C156514%2C156515%2C156516%2C156517%2C156518%2C156519%2C156520%2C156521%2C156522%2C156523%2C156524%2C156525%2C156526%2C156527%2C156735%2C156736%2C156737%2C156738%2C156739%2C156740%2C156741%2C156742%2C156743%2C156744%2C156745%2C156747%2C156528%2C156529%2C156530%2C156531%2C156532%2C156533%2C156534%2C156535%2C156536%2C156537%2C156746%2C156538%2C156539%2C156540%2C156541%2C156542%2C156543%2C156544%2C156545%2C156546%2C156547%2C156548%2C156549%2C156550%2C156551%2C156552%2C156553%2C156554%2C156555%2C156556%2C156557%2C156558%2C156559%2C156560%2C156561%2C156562%2C156563%2C156564%2C156565%2C156566%2C156567%2C156568%2C156569%2C156570%2C156571%2C156572%2C156573%2C156748%2C156749%2C156750%2C156751%2C156752%2C156753%2C156754%2C156755%2C156756%2C156757%2C156758%2C156574%2C156575%2C156576%2C156577%2C156578%2C156579%2C156580%2C156581%2C156582%2C156583%2C156584%2C156585%2C156586%2C156759%2C156760%2C156587%2C156588%2C156761%2C156589%2C156590%2C156591%2C156762%2C156592%2C156763%2C156593%2C156764%2C156594%2C156765%2C156595%2C156596%2C156597%2C156598%2C156599%2C156600%2C156601%2C156602%2C156603%2C156604%2C156605%2C156606%2C156766%2C156767%2C156768%2C156769%2C156770%2C156771%2C156772%2C156773%2C156774%2C156775%2C156776%2C156777%2C156778%2C156607%2C156608%2C156609%2C156610%2C156611%2C156612%2C156613%2C156614%2C156615%2C156616%2C156617%2C156618%2C156619%2C156620%2C156621%2C156622%2C156623%2C156624%2C156625%2C156626%2C156627%2C156628%2C156629%2C156630%2C156631%2C156644%2C156632%2C156633%2C156634%2C156635%2C156636%2C156637%2C156638%2C156639%2C156640%2C156641%2C156642%2C156643%2C156645%2C156646%2C156647%2C156648%2C156649%2C156650%2C156651%2C156652%2C156653%2C156654%2C156655%2C156656%2C156657%2C156658%2C156659%2C156660%2C156661%2C156662%2C156663%2C156664%2C156665%2C156666%2C156667%2C156668%2C156669%2C156670%2C156671%2C156672%2C156673%2C156674%2C156675%2C156676%2C156677%2C156678%2C156679%2C156680%2C156681%2C157186%2C156779%2C156780%2C156781%2C156782%2C156783%2C156784%2C156785%2C156786%2C156787%2C156788%2C156789%2C156790%2C156791%2C156682%2C156683%2C156684%2C156685%2C156686%2C156687%2C156688%2C156689%2C156690%2C156691%2C157104%2C156692%2C156693%2C156694%2C156695%2C157096%2C157097%2C157098%2C157099%2C157100%2C157101%2C157102%2C157103%2C157105%2C157106%2C157107%2C157108%2C157109%2C157110%2C157111%2C157112%2C157113%2C157114%2C157115%2C157116%2C157117%2C157118%2C157119%2C157120%2C157121%2C157122%2C157123%2C157124%2C157125%2C157126%2C157127%2C157128%2C157129%2C157130%2C156792%2C156793%2C156794%2C157131%2C157132%2C157133%2C157134%2C157135%2C157136%2C157137%2C157138%2C156795%2C157139%2C157140%2C157141%2C157142%2C157143%2C157144%2C157145%2C157146%2C157147%2C157148%2C157149%2C157150%2C157151%2C157152%2C157153%2C157187%2C156796%2C156797%2C156798%2C156799%2C156800%2C156801%2C156802%2C156803%2C156804%2C156805%2C156806%2C157513%2C157154%2C157155%2C157156%2C157157%2C157158%2C157159%2C157160%2C157161%2C157172%2C157188%2C157162%2C157163%2C157164%2C157165%2C157166%2C157167%2C157168%2C157169%2C157170%2C157171%2C157173%2C157174%2C157175%2C157176%2C157177%2C157178%2C157179%2C157180%2C157181%2C157182%2C157183%2C157184%2C157185%2C157189%2C157190%2C157191%2C157192%2C157193%2C157194%2C157195%2C157196%2C157197%2C157198%2C157199%2C157200%2C157201%2C157202%2C157203%2C157204%2C157205%2C157206%2C157207%2C157208%2C157209%2C157210%2C157211%2C157212%2C157213%2C157214%2C157215%2C157216%2C157217%2C157218%2C157219%2C157220%2C157221%2C157222%2C157223%2C157224%2C157225%2C157226%2C156807%2C156808%2C156809%2C156810%2C156811%2C156812%2C156813%2C156814%2C156815%2C156816%2C156817%2C156818%2C156819%2C156820%2C157227%2C157228%2C157229%2C157230%2C157231%2C157232%2C157233%2C157234%2C157235%2C157236%2C157237%2C157238%2C157239%2C157240%2C157241%2C157242%2C157243%2C157244%2C157245%2C157246%2C157247%2C157248%2C157249%2C157250%2C157251%2C157252%2C157253%2C157266%2C157254%2C157255%2C157256%2C157257%2C157258%2C157259%2C157260%2C157261%2C157262%2C157263%2C157264%2C157265%2C156821%2C156822%2C156823%2C156824%2C156825%2C156826%2C156827%2C156828%2C156829%2C156830%2C156831%2C156832%2C156833%2C156834%2C157267%2C157268%2C157269%2C157270%2C157271%2C157272%2C157273%2C157274%2C157275%2C157276%2C157277%2C157278%2C157279%2C157280%2C157281%2C157282%2C157283%2C157284%2C157285%2C157286%2C157287%2C157288%2C157289%2C157290%2C157291%2C157292%2C157293%2C157294%2C157295%2C157296%2C157297%2C157298%2C157299%2C157300%2C157301%2C157302%2C157303%2C156835%2C156836%2C157304%2C157305%2C157306%2C157307%2C157308%2C157309%2C156837%2C157310%2C157311%2C156838%2C157312%2C156839%2C157313%2C157314%2C157315%2C157316%2C157317%2C157318%2C157319%2C157320%2C157321%2C157322%2C157323%2C157336%2C156840%2C156841%2C156842%2C156843%2C156844%2C156845%2C156846%2C156847%2C156848%2C156849%2C156850%2C156851%2C157324%2C157325%2C157326%2C157327%2C157328%2C157329%2C157330%2C157331%2C157332%2C157333%2C157334%2C157335%2C157000%2C157337%2C157338%2C157339%2C157340%2C157341%2C157342%2C157343%2C157344%2C157345%2C157346%2C157347%2C157348%2C157349%2C156852%2C156853%2C156854%2C156855%2C156856%2C156857%2C156858%2C156859%2C156860%2C156861%2C156862%2C156863%2C156864%2C159075%2C157350%2C157351%2C157352%2C157353%2C157354%2C157355%2C157356%2C157357%2C157358%2C157359%2C157360%2C157361%2C157362%2C157363%2C157364%2C157365%2C157366%2C157367%2C157368%2C157369%2C157370%2C157371%2C157372%2C157373%2C157374%2C157375%2C157376%2C157377%2C157378%2C157379%2C157380%2C157381%2C157382%2C157383%2C157384%2C157385%2C157386%2C157387%2C157388%2C156865%2C156866%2C156867%2C156868%2C157389%2C157390%2C157391%2C157392%2C157393%2C157394%2C157395%2C157396%2C157397%2C157398%2C157399%2C157400%2C157401%2C157410%2C157402%2C157403%2C156869%2C157404%2C157405%2C157406%2C157407%2C157408%2C156870%2C157409%2C157411%2C157412%2C157413%2C157414%2C157415%2C157416%2C157417%2C157418%2C157419%2C157420%2C157421%2C156871%2C156872%2C156873%2C156874%2C156875%2C156876%2C156877%2C156878%2C156879%2C156880%2C156881%2C157422%2C157423%2C157424%2C157425%2C157426%2C157427%2C157428%2C157429%2C157430%2C157431%2C157432%2C157433%2C157434%2C157435%2C157436%2C157437%2C157438%2C157439%2C157440%2C157441%2C157442%2C157443%2C157444%2C156882%2C156883%2C156884%2C156885%2C156886%2C156887%2C156888%2C156889%2C156890%2C156891%2C156892%2C157445%2C157446%2C157447%2C157448%2C157449%2C157450%2C157451%2C157452%2C157453%2C157454%2C157455%2C157456%2C157457%2C157458%2C157459%2C157460%2C157461%2C157462%2C157463%2C157464%2C157465%2C157466%2C157467%2C157468%2C157469%2C157470%2C157471%2C157472%2C157473%2C157474%2C157475%2C157476%2C157477%2C157478%2C157479%2C157480%2C157481%2C157482%2C156893%2C156894%2C156895%2C156896%2C156897%2C156898&outFields=*&outSR=102100"
+  },
+  {
+    "tipo": "peticion",
+    "metodo": "POST",
+    "url": "https://dhime.ideam.gov.co/server/rest/services/CNE/Estaciones/MapServer/0/query",
+    "recurso": "XHR",
+    "postData": "f=json&returnGeometry=true&spatialRel=esriSpatialRelIntersects&objectIds=156899%2C156900%2C156901%2C156902%2C156903%2C156904%2C156905%2C157483%2C157484%2C157485%2C157486%2C157487%2C157488%2C157489%2C157490%2C157491%2C157492%2C157493%2C157494%2C157495%2C157496%2C157497%2C157498%2C157499%2C157500%2C157501%2C157502%2C157503%2C157504%2C157505%2C157506%2C156906%2C156907%2C156908%2C157507%2C156909%2C157508%2C156910%2C157509%2C157510%2C156911%2C157511%2C156912%2C157512%2C156913%2C156914%2C156915%2C156916%2C156917%2C156918%2C156919%2C156920%2C156921%2C156922%2C156923%2C156924%2C156925%2C156926%2C159089%2C157514%2C157515%2C157516%2C157517%2C157518%2C157519%2C157520%2C157521%2C157522%2C157523%2C157524%2C157525%2C157526%2C157527%2C157528%2C157529%2C157530%2C157531%2C157532%2C157533%2C157534%2C157535%2C157536%2C157537%2C157538%2C157539%2C157540%2C157541%2C157542%2C157543%2C157544%2C157545%2C157546%2C157547%2C157548%2C157549%2C157550%2C157551%2C157552%2C157553%2C157554%2C157555%2C157556%2C157557%2C157558%2C157559%2C157560%2C157561%2C157562%2C157563%2C157564%2C157565%2C157566%2C157567%2C157568%2C157569%2C157570%2C157571%2C157572%2C157573%2C157574%2C157575%2C157576%2C157577%2C156927%2C157578%2C157579%2C157580%2C157581%2C157582%2C157583%2C157584%2C157585%2C157586%2C157587%2C157588%2C157589%2C157590%2C156928%2C156929%2C156930%2C156931%2C156932%2C156933%2C156934%2C156935%2C156936%2C156937%2C156938%2C156939%2C156940%2C156941%2C157591%2C157592%2C157593%2C157594%2C157595%2C157596%2C157597%2C157598%2C157599%2C157600%2C157601%2C157602%2C157603%2C157604%2C157605%2C157606%2C157607%2C157608%2C157609%2C157610%2C157611%2C157612%2C157613%2C157614%2C157615%2C157616%2C157617%2C157618%2C157619%2C157620%2C157621%2C157622%2C157623%2C157624%2C157625%2C157626%2C157627%2C157628%2C157629%2C156942%2C156943%2C156944%2C156945%2C156946%2C156947%2C156948%2C156949%2C156950%2C156951%2C156952%2C156953%2C156954%2C159248%2C157630%2C157631%2C157632%2C157633%2C157634%2C157635%2C157636%2C157637%2C157638%2C157639%2C157640%2C157641%2C157642%2C157643%2C157644%2C157645%2C157646%2C157647%2C157648%2C157649%2C157650%2C157651%2C157652%2C157653%2C157654%2C157655%2C157656%2C157657%2C157658%2C157659%2C157660%2C157661%2C157662%2C157663%2C157664%2C157665%2C157666%2C157667%2C157668%2C156955%2C156956%2C156957%2C156958%2C156959%2C156960%2C156961%2C156962%2C156963%2C156964%2C156965%2C156966%2C157719%2C157669%2C157670%2C157671%2C157672%2C157673%2C157674%2C157675%2C157676%2C157677%2C157678%2C157679%2C157680%2C157681%2C157682%2C157683%2C157684%2C157685%2C157686%2C157687%2C157688%2C157689%2C157690%2C157691%2C157692%2C157693%2C157694%2C156967%2C156968%2C156969%2C156970%2C156971%2C156972%2C156973%2C156974%2C156975%2C156976%2C156977%2C156978%2C156979%2C157695%2C157696%2C157697%2C157698%2C157699%2C157700%2C157701%2C157702%2C157703%2C157704%2C157705%2C157706%2C157720%2C157707%2C157708%2C157709%2C157710%2C157711%2C157712%2C157713%2C157714%2C157715%2C157716%2C157717%2C157718%2C157721%2C157722%2C157723%2C157724%2C157725%2C157726%2C157727%2C157728%2C157729%2C157730%2C157731%2C157732%2C157733%2C156980%2C156981%2C156982%2C156983%2C156984%2C156985%2C156986%2C157734%2C157735%2C157736%2C157737%2C157738%2C157739%2C157740%2C157741%2C157742%2C157743%2C157744%2C157745%2C157746%2C157747%2C157748%2C157749%2C157750%2C157751%2C157752%2C157753%2C157754%2C157755%2C157756%2C156987%2C156988%2C156989%2C156990%2C156991%2C156992%2C156993%2C156994%2C156995%2C156996%2C156997%2C156998%2C156999%2C157757%2C157758%2C157759%2C157760%2C157761%2C157762%2C157763%2C157764%2C157765%2C157766%2C157767%2C157768%2C157769%2C157770%2C157771%2C157772%2C157773%2C157774%2C157775%2C157776%2C157777%2C157778%2C157779%2C157780%2C157781%2C157782%2C157783%2C157784%2C157785%2C157786%2C157787%2C157788%2C157789%2C157790%2C157791%2C157792%2C157793%2C157794%2C157795%2C157796%2C157797%2C157798%2C157799%2C157800%2C157801%2C157802%2C157803%2C157804%2C157805%2C157806%2C157807%2C157808%2C157001%2C157002%2C157003%2C157004%2C157005%2C157006%2C157007%2C157008%2C157009%2C157010%2C157011%2C157012%2C157013%2C157014%2C157809%2C157810%2C157811%2C157812%2C157813%2C157814%2C157815%2C157816%2C157817%2C157818%2C157819%2C157820%2C157821%2C157822%2C157823%2C157824%2C157825%2C157826%2C157827%2C157828%2C157829%2C157830%2C157831%2C157832%2C157833%2C157834%2C157835%2C157836%2C157837%2C157838%2C157839%2C157840%2C157841%2C157842%2C157843%2C157844%2C157845%2C157846%2C157847%2C157848%2C157849%2C157850%2C157851%2C157852%2C157853%2C157854%2C157855%2C157856%2C157857%2C157858%2C157859%2C157860%2C157861%2C157862%2C157863%2C157864%2C157865%2C157866%2C157867%2C157868%2C157869%2C157870%2C157015%2C157016%2C157017%2C157018%2C157019%2C157020%2C157021%2C157022%2C157023%2C157024%2C157025%2C157026%2C157871%2C157872%2C157873%2C157874%2C157875%2C157876%2C157877%2C157878%2C157879%2C157880%2C157881%2C157882%2C157883%2C157884%2C157885%2C157886%2C157887%2C157888%2C157889%2C157890%2C157891%2C157892%2C157893%2C157894%2C157895%2C157896%2C157897%2C157027%2C157028%2C157029%2C157030%2C157031%2C157032%2C157033%2C157034%2C157035%2C157036%2C157037%2C157038%2C157039%2C157898%2C157899%2C157900%2C157901%2C157902%2C157903%2C157904%2C157905%2C157906%2C157907%2C157908%2C157909%2C157910%2C157911%2C157912%2C157913%2C157914%2C157915%2C157916%2C157917%2C157918%2C157919%2C157920%2C157921%2C157922%2C159290%2C157923%2C157924%2C157925%2C157926%2C157927%2C157928%2C157929%2C157930%2C157931%2C157932%2C157933%2C157934%2C157935%2C157936%2C157937%2C157938%2C157939%2C157940%2C157941%2C157942%2C157943%2C157944%2C157945%2C157946%2C157947%2C157948%2C157949%2C157040%2C157041%2C157042%2C157043%2C157044%2C157045%2C157046%2C157047%2C157048%2C157049%2C157050%2C157051%2C159933%2C157950%2C157951%2C157952%2C157953%2C157954%2C157955%2C157956%2C157957%2C157958%2C157959%2C157960%2C157961%2C157962%2C157963%2C157964%2C157965%2C157966%2C157967%2C157968%2C157969%2C157970%2C157971%2C157972%2C157973%2C157974%2C157975%2C157976%2C157052%2C157053%2C157054%2C157055%2C157056%2C157057%2C157058%2C157977%2C157978%2C157979%2C157980%2C157981%2C157982%2C157983%2C157984%2C157985%2C157986%2C157987%2C157988%2C157989%2C157990%2C157991%2C157992%2C157993%2C157994%2C157995%2C157996%2C157997%2C157998%2C157999%2C158000%2C158001%2C158002%2C158003%2C158004%2C158005%2C158006%2C158007%2C158008%2C157059%2C157060%2C158009%2C158010%2C157061%2C158011%2C158012%2C157062%2C157063%2C158013%2C158014%2C158015%2C158016%2C158017%2C158018%2C158019%2C158020%2C158021%2C158022%2C158023%2C158024%2C158025%2C158061%2C157064%2C157065%2C157066%2C157067%2C157068%2C157069%2C157070%2C157071%2C157072%2C157073%2C157074%2C157075%2C158088%2C158026%2C158027%2C158028%2C158029%2C158030%2C158031%2C158032%2C158033%2C158034%2C158035%2C158062%2C158036%2C158037%2C158038%2C158039%2C158040%2C158041%2C158042%2C158043%2C158044%2C158045%2C158046%2C158047%2C160508%2C158048%2C158049%2C158050%2C158051%2C158052%2C158053%2C158054%2C158055%2C158056%2C158057%2C158058%2C158059%2C158060%2C158063%2C158064%2C158065%2C158066%2C158067%2C158068%2C158069%2C158070%2C158071%2C158072%2C158073%2C158074%2C158075%2C158076%2C158077%2C158078%2C158079%2C158080%2C158081%2C158082%2C158083%2C158084%2C158085%2C158086%2C158087%2C157076%2C157077%2C157078%2C157079%2C157080%2C157081%2C157082%2C157083%2C157084%2C157085%2C157086%2C158141%2C158089%2C158090%2C158091%2C158092%2C158093%2C158094%2C158095%2C158096%2C158097%2C158098%2C158099%2C158100%2C158101%2C158102%2C158103%2C158104%2C158105%2C158106%2C158107%2C158108%2C158109%2C158110%2C158111%2C158112%2C158113%2C158114%2C158115%2C158116%2C158117%2C158118%2C158119%2C158120%2C158121%2C158122%2C158123%2C158124%2C158125%2C158126%2C158127%2C158128%2C158129%2C158130%2C158131%2C158132%2C158133%2C158134%2C158135%2C158136%2C158137%2C158138%2C158139%2C158140%2C157087%2C157088%2C157089%2C157090%2C157091%2C157092%2C157093%2C157094%2C157095%2C158296%2C158297%2C158298%2C158299%2C158142%2C158143%2C158144%2C158145%2C158146%2C158147%2C158148%2C158149%2C158150%2C158151%2C158152%2C158153%2C158154%2C158155%2C158156%2C158157%2C158158%2C158159%2C158160%2C158161%2C158162%2C158163%2C158164%2C158165%2C158166%2C158167%2C158168%2C158169%2C158170%2C158171%2C158172%2C158173%2C158174%2C158175%2C158176%2C158177%2C158178%2C158179%2C158180%2C158181%2C158182%2C158183%2C158184%2C158185%2C158186%2C158187%2C158188%2C158189%2C158190%2C158191%2C158192%2C158193%2C158194%2C158195%2C158196%2C158197%2C158198%2C158199%2C158200%2C158201%2C158202%2C158203%2C158204%2C158205%2C158206%2C158207%2C158208%2C158209%2C158210%2C158211%2C158212%2C158213%2C158214%2C158215%2C158216%2C158300%2C158217%2C158218%2C158219%2C158220%2C158221%2C158222%2C158223%2C158224%2C158225%2C158226%2C158227%2C158228%2C158229%2C161514%2C158301%2C158302%2C158303%2C158304%2C158305%2C158306%2C158307%2C158308%2C158309%2C158310%2C158311%2C158312%2C158313%2C158230%2C158231%2C158232%2C158233%2C158234%2C158235%2C158236%2C158237%2C158238%2C158239%2C158240%2C158241%2C158242%2C158243%2C158244%2C158245%2C158246%2C158247%2C158248%2C158249%2C158250%2C158251%2C158252%2C158253%2C158254%2C158255%2C158256%2C158257%2C158258%2C158259%2C158260%2C158261%2C158262&outFields=*&outSR=102100"
+  },
+  {
+    "tipo": "peticion",
+    "metodo": "POST",
+    "url": "https://dhime.ideam.gov.co/server/rest/services/CNE/Estaciones/MapServer/0/query",
+    "recurso": "XHR",
+    "postData": "f=json&returnGeometry=true&spatialRel=esriSpatialRelIntersects&objectIds=158263%2C158289%2C158314%2C158315%2C158316%2C158317%2C158318%2C158319%2C158320%2C158321%2C158322%2C158323%2C158324%2C158325%2C158264%2C158265%2C158266%2C158267%2C158268%2C158269%2C158270%2C158271%2C158272%2C158273%2C158274%2C158275%2C158276%2C158277%2C158278%2C158279%2C158280%2C158281%2C158282%2C158283%2C158284%2C158285%2C158286%2C158287%2C158288%2C158290%2C158291%2C158292%2C158293%2C158294%2C158295%2C158696%2C158697%2C158698%2C158699%2C158700%2C158701%2C158702%2C158703%2C158704%2C158326%2C158705%2C158706%2C158707%2C158708%2C158709%2C158710%2C158711%2C158712%2C158713%2C158714%2C158715%2C158716%2C158717%2C158718%2C158719%2C158720%2C158721%2C158722%2C158723%2C158724%2C158725%2C158726%2C158727%2C158728%2C158729%2C158327%2C158328%2C158329%2C158330%2C158331%2C158332%2C158333%2C158334%2C158335%2C158336%2C158337%2C158338%2C158339%2C158730%2C158731%2C158732%2C158733%2C158734%2C158735%2C158736%2C158737%2C158738%2C158739%2C158740%2C158741%2C158754%2C158742%2C158743%2C158744%2C158745%2C158746%2C158747%2C158748%2C158749%2C158750%2C158751%2C158752%2C158753%2C158755%2C158756%2C158757%2C158758%2C158759%2C158760%2C158761%2C158762%2C158763%2C158764%2C158765%2C158766%2C158767%2C158768%2C158769%2C158770%2C158771%2C158772%2C158773%2C158774%2C158775%2C158776%2C158777%2C158778%2C158779%2C158780%2C158340%2C158341%2C158342%2C158343%2C158344%2C158345%2C158346%2C158347%2C158348%2C158349%2C158350%2C158351%2C158845%2C158781%2C158782%2C158783%2C158784%2C158785%2C158786%2C158787%2C158788%2C158789%2C158790%2C158791%2C158792%2C158793%2C158794%2C158795%2C158796%2C158797%2C158798%2C158799%2C158800%2C158801%2C158802%2C158803%2C158804%2C158805%2C158806%2C158807%2C158808%2C158809%2C158810%2C158811%2C158812%2C158813%2C158814%2C158815%2C158816%2C158817%2C158818%2C158819%2C158820%2C158821%2C158822%2C158823%2C158824%2C158825%2C158826%2C158827%2C158828%2C158829%2C158830%2C158831%2C158846%2C158352%2C158353%2C158354%2C158355%2C158356%2C158357%2C158358%2C158359%2C158360%2C158361%2C158362%2C158363%2C158364%2C158365%2C158832%2C158833%2C158834%2C158835%2C158836%2C158837%2C158838%2C158839%2C158840%2C158841%2C158842%2C158843%2C158844%2C158847%2C158848%2C158849%2C158850%2C158851%2C158852%2C158853%2C158854%2C158855%2C158856%2C158857%2C158858%2C158859%2C158860%2C158861%2C158862%2C158863%2C158864%2C158865%2C158866%2C158867%2C158868%2C158869%2C158870%2C158871%2C158872%2C158873%2C158874%2C158875%2C158876%2C158877%2C158878%2C158879%2C158880%2C158881%2C158882%2C161638%2C158883%2C158884%2C158885%2C158886%2C158887%2C158888%2C158889%2C158890%2C158891%2C158892%2C158893%2C158894%2C158895%2C158366%2C158367%2C158368%2C158369%2C158370%2C158371%2C158372%2C158373%2C158374%2C158375%2C158376%2C158377%2C158947%2C158896%2C158897%2C158898%2C158899%2C158900%2C158901%2C158902%2C158903%2C158904%2C158905%2C158906%2C158907%2C158908%2C158909%2C158910%2C158911%2C158912%2C158913%2C158914%2C158915%2C158916%2C158917%2C158918%2C158919%2C158920%2C158921%2C158933%2C158922%2C158923%2C158924%2C158925%2C158926%2C158927%2C158928%2C158929%2C158930%2C158931%2C158932%2C158934%2C158935%2C158936%2C158937%2C158938%2C158939%2C158940%2C158941%2C158942%2C158943%2C158944%2C158945%2C158946%2C158378%2C158379%2C158380%2C158381%2C158382%2C158383%2C158384%2C158385%2C158386%2C158387%2C158388%2C158389%2C158948%2C158949%2C158950%2C158951%2C158952%2C158953%2C158954%2C158955%2C158956%2C158957%2C158958%2C158959%2C158960%2C158961%2C158962%2C158963%2C158964%2C158965%2C158966%2C158967%2C158968%2C158969%2C158970%2C158971%2C158972%2C158973%2C158974%2C158975%2C158976%2C158977%2C158978%2C158979%2C158980%2C158981%2C158982%2C158983%2C158984%2C158985%2C158986%2C158390%2C158987%2C158988%2C158989%2C158990%2C158991%2C158992%2C158993%2C158391%2C158994%2C158995%2C158392%2C158393%2C158394%2C158395%2C158396%2C158397%2C158398%2C158399%2C158400%2C158401%2C158402%2C158403%2C158404%2C158996%2C158997%2C158998%2C158999%2C159000%2C159001%2C159002%2C159003%2C159004%2C159005%2C159006%2C159007%2C159008%2C159009%2C159010%2C159011%2C159012%2C159013%2C159014%2C159015%2C159016%2C159017%2C159018%2C159019%2C159020%2C159021%2C159022%2C159023%2C159024%2C159025%2C159026%2C159027%2C159028%2C159029%2C159030%2C159031%2C159032%2C159033%2C159034%2C159035%2C159036%2C159037%2C159038%2C159039%2C159040%2C159041%2C159042%2C159043%2C159044%2C159045%2C159046%2C159047%2C159048%2C159049%2C159050%2C159051%2C159052%2C159053%2C159054%2C159055%2C159056%2C159057%2C159058%2C159059%2C159060%2C159061%2C159062%2C159063%2C158405%2C158406%2C158407%2C158408%2C158409%2C158410%2C158411%2C158412%2C158413%2C158414%2C158415%2C158416%2C159064%2C159065%2C159066%2C159067%2C159068%2C159069%2C159070%2C159071%2C159072%2C159073%2C159074%2C159076%2C159077%2C159078%2C159079%2C159080%2C159081%2C159082%2C159083%2C159084%2C159085%2C159086%2C159087%2C159088%2C159090%2C159091%2C159092%2C159093%2C159094%2C159095%2C159096%2C159097%2C159098%2C159099%2C159112%2C159100%2C159101%2C159102%2C159103%2C159104%2C159105%2C159106%2C159107%2C159108%2C159109%2C159110%2C159111%2C159113%2C159114%2C159115%2C159116%2C159117%2C159118%2C159119%2C159120%2C159121%2C159122%2C159123%2C159124%2C159125%2C159126%2C159127%2C159128%2C159129%2C159130%2C159131%2C159132%2C159133%2C159134%2C159135%2C159136%2C159137%2C159138%2C159164%2C158417%2C158418%2C158419%2C158420%2C158421%2C158422%2C158423%2C158424%2C158425%2C158426%2C158427%2C158428%2C158429%2C159139%2C159140%2C159141%2C159142%2C159143%2C159144%2C159145%2C159146%2C159147%2C159148%2C159149%2C159150%2C159231%2C159151%2C159152%2C159153%2C159154%2C159155%2C159156%2C159157%2C159158%2C159159%2C159160%2C159161%2C159162%2C159163%2C159165%2C159166%2C159167%2C159168%2C159169%2C159170%2C159171%2C159172%2C159173%2C159174%2C159175%2C159176%2C159177%2C159178%2C159179%2C159180%2C159181%2C159182%2C159183%2C159184%2C159185%2C159186%2C159187%2C159188%2C159189%2C159190%2C159191%2C159192%2C159193%2C159194%2C159195%2C159196%2C159197%2C159198%2C159199%2C159200%2C159201%2C159247%2C158430%2C158431%2C158432%2C158433%2C158434%2C158435%2C158436%2C158437%2C158438%2C159202%2C159203%2C159204%2C159205%2C159206%2C159207%2C159208%2C159209%2C159210%2C159211%2C159212%2C159213%2C159214%2C159215%2C159216%2C159217%2C159218%2C159219%2C159220%2C159221%2C159222%2C159223%2C159224%2C159225%2C159226%2C159227%2C159228%2C159229%2C159230%2C159232%2C159233%2C159234%2C159235%2C159236%2C159237%2C159238%2C159239%2C159240%2C159241%2C159242%2C159243%2C159244%2C159245%2C159246%2C159249%2C159250%2C159251%2C159252%2C159253%2C159254%2C159255%2C159256%2C159257%2C159258%2C159259%2C159260%2C159261%2C159262%2C159263%2C159264%2C159265%2C159266%2C159267%2C159268%2C159269%2C159270%2C159271%2C159272%2C159273%2C159274%2C159275%2C159276%2C159277%2C159278%2C159279%2C159280%2C159281%2C159282%2C159283%2C159284%2C159285%2C159286%2C159287%2C159288%2C159289%2C159291%2C159292%2C159293%2C159294%2C159295%2C159296%2C159297%2C159298%2C159299%2C159300%2C159301%2C159302%2C159303%2C159304%2C159305%2C159306%2C159307%2C159308%2C159309%2C159310%2C159311%2C159312%2C159313%2C159314%2C159315%2C159316%2C159317%2C159318%2C159319%2C159320%2C159321%2C159322%2C159323%2C159324%2C159325%2C159326%2C159327%2C159328%2C159329%2C159330%2C159331%2C159332%2C159333%2C159334%2C159335%2C159336%2C159337%2C159338%2C159339%2C159340%2C159518%2C159341%2C159342%2C159343%2C159344%2C159345%2C159346%2C159347%2C159348%2C159349%2C159350%2C159351%2C159352%2C159353%2C158451%2C158452%2C158453%2C158454%2C158455%2C158456%2C158457%2C158458%2C158459%2C158460%2C158461%2C158462%2C158463%2C159354%2C159355%2C159356%2C159357%2C159358%2C159359%2C159360%2C159361%2C159362%2C159363%2C159364%2C159365%2C159366%2C159367%2C159368%2C159369%2C159370%2C159371%2C159372%2C159373%2C159374%2C159375%2C159376%2C159377%2C159378%2C159379%2C159380%2C158464%2C158465%2C158466%2C158467%2C158468%2C158469%2C158470%2C158471%2C158472%2C158473%2C158474%2C158475%2C158476%2C158477%2C159381%2C159382%2C159383%2C159384%2C159385%2C159386%2C159387%2C159388%2C159389%2C159390%2C159391%2C159392%2C159393%2C159394%2C159395%2C159396%2C159397%2C159398%2C159399%2C159400%2C159401%2C159402%2C159403%2C159404%2C159405%2C159406%2C159407%2C159408%2C159409%2C159410%2C159411%2C159412%2C159413%2C159414%2C159415%2C159416%2C159417%2C159418%2C159419%2C159420%2C158491%2C159421%2C159422%2C159423%2C159424%2C159425%2C159426%2C159427%2C159428%2C159429%2C159430%2C159431%2C159432%2C159433%2C159434%2C159435%2C159436%2C159437%2C159438%2C159439%2C159440%2C159441%2C159442%2C159443%2C159444%2C159445%2C159446%2C159447%2C159448%2C159449%2C159450%2C159451%2C159452%2C159453%2C159454%2C159455%2C159456%2C159457%2C159458%2C159459%2C159460%2C159461%2C159462%2C159463%2C159464%2C159465%2C159466%2C159467%2C159468%2C159469%2C159470%2C158478%2C158479%2C158480%2C158481%2C158482%2C158483%2C158484%2C158485%2C158486%2C158487%2C158488%2C158489%2C158490%2C159471%2C159472%2C159473%2C159474%2C159475%2C159476%2C159477%2C159478%2C159479%2C159480%2C159519%2C159481%2C159482%2C159483%2C159484%2C159485%2C159486%2C159487%2C159488%2C159489%2C159490%2C159491%2C159492%2C159493%2C159494%2C159495%2C159496&outFields=*&outSR=102100"
+  },
+  {
+    "tipo": "peticion",
+    "metodo": "POST",
+    "url": "https://dhime.ideam.gov.co/server/rest/services/CNE/Estaciones/MapServer/0/query",
+    "recurso": "XHR",
+    "postData": "f=json&returnGeometry=true&spatialRel=esriSpatialRelIntersects&objectIds=159497%2C159498%2C159499%2C159500%2C159501%2C159502%2C159503%2C159504%2C159505%2C159506%2C159507%2C159508%2C159509%2C159510%2C159511%2C159512%2C159513%2C159514%2C159515%2C159516%2C158439%2C158440%2C158441%2C158442%2C158443%2C158444%2C158445%2C158446%2C158447%2C158448%2C158449%2C158450%2C159517%2C158492%2C158493%2C158494%2C158495%2C158496%2C158497%2C158498%2C158499%2C158500%2C158501%2C158502%2C158503%2C158504%2C158505%2C159520%2C159521%2C159522%2C159523%2C159524%2C159525%2C159526%2C159527%2C159528%2C159529%2C159530%2C159531%2C159532%2C159533%2C159549%2C159534%2C159535%2C159536%2C159537%2C159538%2C159539%2C159540%2C159541%2C159542%2C159543%2C159544%2C159545%2C159546%2C159547%2C159548%2C159550%2C159551%2C159552%2C159553%2C159554%2C159555%2C159556%2C159557%2C159558%2C159559%2C159560%2C159561%2C159562%2C159563%2C159564%2C159565%2C159566%2C159567%2C159568%2C159569%2C159570%2C159571%2C159572%2C159573%2C159574%2C159575%2C159576%2C159577%2C158506%2C158507%2C158508%2C158509%2C158510%2C158511%2C158512%2C158513%2C158514%2C158515%2C158516%2C158517%2C159578%2C159579%2C159580%2C159581%2C159582%2C159583%2C159584%2C159585%2C159586%2C159587%2C159588%2C159589%2C159590%2C159591%2C159592%2C159593%2C159594%2C159595%2C159596%2C159597%2C159598%2C159599%2C159600%2C159601%2C159602%2C159603%2C158518%2C159604%2C159605%2C159606%2C159607%2C159608%2C159609%2C159610%2C159611%2C159612%2C159613%2C159614%2C159615%2C159616%2C159617%2C159671%2C158519%2C158520%2C158521%2C158522%2C158523%2C158524%2C158525%2C158526%2C158527%2C158528%2C158529%2C158530%2C159727%2C159618%2C159619%2C159620%2C159621%2C159622%2C159623%2C159624%2C159625%2C159626%2C159627%2C159628%2C159629%2C159630%2C159631%2C159632%2C159633%2C159634%2C159635%2C159636%2C159637%2C159638%2C159639%2C159640%2C159641%2C159642%2C158531%2C158532%2C158533%2C158534%2C158535%2C158536%2C158537%2C158538%2C158539%2C158540%2C158541%2C158542%2C158543%2C158544%2C159643%2C159644%2C159645%2C159646%2C159647%2C159648%2C159649%2C159650%2C159651%2C159652%2C159653%2C159654%2C159655%2C159656%2C159657%2C159658%2C159659%2C159660%2C159661%2C159662%2C159663%2C159664%2C159665%2C159666%2C159667%2C159668%2C159669%2C159670%2C159672%2C159673%2C159674%2C159675%2C159676%2C159677%2C159678%2C159679%2C159680%2C159681%2C159682%2C159683%2C159684%2C159685%2C159686%2C159687%2C159688%2C159689%2C159690%2C159691%2C159692%2C159693%2C159694%2C159695%2C159696%2C159697%2C159698%2C159699%2C158545%2C158546%2C158547%2C158548%2C158549%2C158550%2C158551%2C158552%2C158553%2C158554%2C158555%2C158556%2C158557%2C158558%2C159700%2C159701%2C159702%2C159703%2C159704%2C159705%2C159706%2C159707%2C159708%2C159709%2C159710%2C159711%2C159712%2C159713%2C159714%2C159715%2C159716%2C159717%2C159718%2C159719%2C159720%2C159721%2C159722%2C159723%2C159724%2C159725%2C159726%2C159728%2C159729%2C159730%2C159731%2C159732%2C159733%2C159734%2C159735%2C159736%2C159737%2C159738%2C159739%2C159740%2C159741%2C159861%2C158559%2C158560%2C158561%2C158562%2C158563%2C158564%2C158565%2C158566%2C158567%2C158568%2C158569%2C158570%2C158571%2C159742%2C159743%2C159744%2C159745%2C159746%2C159747%2C159748%2C159749%2C159750%2C159751%2C159752%2C159753%2C159754%2C159755%2C159756%2C159757%2C159758%2C159759%2C159760%2C159761%2C159762%2C159763%2C159764%2C159765%2C159766%2C159767%2C159768%2C158572%2C158573%2C158574%2C158575%2C158576%2C158577%2C158578%2C158579%2C158580%2C158581%2C158582%2C158583%2C158584%2C159769%2C159770%2C159771%2C159772%2C159773%2C159774%2C159775%2C159776%2C159777%2C159778%2C159779%2C159780%2C159781%2C159782%2C159783%2C159784%2C159785%2C159786%2C159787%2C159788%2C159789%2C159790%2C159791%2C159792%2C159793%2C159794%2C159795%2C159796%2C159797%2C159798%2C159799%2C159800%2C159801%2C159802%2C159803%2C159804%2C159805%2C159806%2C159807%2C159808%2C159809%2C159810%2C159811%2C159812%2C159813%2C159814%2C159815%2C159816%2C159817%2C159818%2C159819%2C159820%2C158585%2C158586%2C158587%2C158588%2C158589%2C158590%2C158591%2C158592%2C158593%2C158594%2C158595%2C158596%2C158597%2C158598%2C159821%2C159822%2C159823%2C159824%2C159825%2C159826%2C159827%2C159828%2C159829%2C159830%2C159831%2C159832%2C159833%2C159834%2C159835%2C159836%2C159837%2C159838%2C159839%2C159840%2C159841%2C159842%2C159843%2C159844%2C159845%2C159846%2C159847%2C158599%2C158600%2C158601%2C158602%2C158603%2C158604%2C158605%2C158606%2C158607%2C158608%2C158609%2C158610%2C158611%2C159932%2C159848%2C159849%2C159850%2C159851%2C159852%2C159853%2C159854%2C159855%2C159856%2C159857%2C159858%2C159859%2C159860%2C159862%2C159863%2C159864%2C159865%2C159866%2C159867%2C159868%2C159869%2C159870%2C159871%2C159872%2C159873%2C159874%2C159875%2C159876%2C159877%2C159878%2C159879%2C159880%2C159881%2C159882%2C159883%2C159884%2C159885%2C159886%2C159887%2C159888%2C159889%2C159890%2C159891%2C159892%2C159893%2C159894%2C159895%2C159896%2C159897%2C159898%2C159899%2C159900%2C159901%2C159902%2C159903%2C158612%2C158613%2C158614%2C158615%2C158616%2C158617%2C158618%2C158619%2C158620%2C159904%2C159905%2C159906%2C159907%2C159908%2C159909%2C159910%2C159911%2C159912%2C159913%2C159914%2C159915%2C159916%2C159917%2C159918%2C159919%2C159920%2C159921%2C159922%2C159923%2C159924%2C159925%2C159926%2C159927%2C159928%2C159929%2C159930%2C159931%2C159934%2C159935%2C159936%2C159937%2C159938%2C159939%2C159940%2C159941%2C159942%2C159943%2C159944%2C159945%2C159946%2C159947%2C159948%2C159949%2C159950%2C159951%2C159952%2C159953%2C159954%2C159955%2C159956%2C159957%2C159958%2C159959%2C158621%2C158622%2C159960%2C159961%2C159962%2C159963%2C159964%2C159965%2C159966%2C159967%2C159968%2C159969%2C159970%2C159971%2C159972%2C159973%2C158623%2C158624%2C158625%2C158626%2C158627%2C158628%2C158629%2C158630%2C158631%2C158632%2C158633%2C158634%2C158635%2C159974%2C159975%2C159976%2C159977%2C159978%2C159979%2C159980%2C159981%2C159982%2C159983%2C159984%2C159985%2C159986%2C159987%2C159988%2C159989%2C159990%2C159991%2C159992%2C159993%2C159994%2C159995%2C159996%2C159997%2C159998%2C158636%2C158637%2C158638%2C158639%2C158640%2C158641%2C158642%2C158643%2C158644%2C158645%2C158646%2C158647%2C158648%2C158649%2C159999%2C160000%2C160001%2C160002%2C160003%2C160004%2C160005%2C160006%2C160007%2C160008%2C160009%2C160010%2C160011%2C160012%2C160013%2C160014%2C160015%2C160016%2C160017%2C160018%2C160019%2C160020%2C160021%2C160022%2C160023%2C160024%2C160025%2C160026%2C160027%2C160028%2C160029%2C160030%2C160031%2C160032%2C160033%2C160034%2C160035%2C160036%2C160037%2C160038%2C160051%2C158650%2C158651%2C158652%2C158653%2C158654%2C158655%2C158656%2C158657%2C158658%2C158659%2C158660%2C158661%2C158662%2C158663%2C160039%2C160040%2C160041%2C160042%2C160043%2C160044%2C160045%2C160046%2C160047%2C160048%2C160049%2C160050%2C160052%2C160053%2C160054%2C160055%2C160056%2C160057%2C160058%2C160059%2C160060%2C160061%2C160062%2C160063%2C160064%2C160065%2C160066%2C160067%2C160068%2C160069%2C160070%2C160071%2C160072%2C160073%2C160074%2C160075%2C160076%2C160077%2C160078%2C160079%2C160080%2C160081%2C160082%2C160083%2C160084%2C160085%2C160086%2C160087%2C160088%2C160089%2C160090%2C160091%2C160092%2C160093%2C160094%2C158664%2C158665%2C158666%2C158667%2C158668%2C158669%2C158670%2C158671%2C158672%2C158673%2C158674%2C158675%2C158676%2C161639%2C160095%2C160096%2C160097%2C160098%2C160099%2C160100%2C160101%2C160102%2C160103%2C160104%2C160105%2C160106%2C160107%2C158677%2C158678%2C158679%2C158680%2C158681%2C158682%2C158683%2C158684%2C158685%2C158686%2C158687%2C158688%2C158689%2C160108%2C160109%2C160110%2C160111%2C160112%2C160113%2C160114%2C160115%2C160116%2C160117%2C160118%2C160119%2C160120%2C160121%2C160122%2C160123%2C160124%2C160125%2C160126%2C160127%2C160128%2C160129%2C160130%2C160131%2C160132%2C160133%2C160134%2C160135%2C160136%2C160137%2C160138%2C160139%2C160140%2C160141%2C160142%2C160143%2C160144%2C160145%2C160146%2C160147%2C160148%2C160149%2C158690%2C158691%2C158692%2C158693%2C158694%2C158695%2C160296%2C160297%2C160298%2C160299%2C160300%2C160301%2C160302%2C160303%2C160150%2C160151%2C160152%2C160153%2C160154%2C160155%2C160156%2C160157%2C160158%2C160159%2C160160%2C160161%2C160162%2C160163%2C160164%2C160165%2C160166%2C160167%2C160168%2C160169%2C160170%2C160171%2C160172%2C160173%2C160174%2C160175%2C160176%2C160177%2C160178%2C160179%2C160180%2C160181%2C160182%2C160183%2C160184%2C160185%2C160186%2C160187%2C160188%2C160189%2C160190%2C160191%2C160192%2C160193%2C160194%2C160195%2C160196%2C160197%2C160198%2C160199%2C160200%2C160201%2C160202%2C160203%2C160204%2C160205%2C160206%2C160207%2C160208%2C160209%2C160210%2C160211%2C160212%2C160213%2C160214%2C160228%2C160304%2C160305%2C160306%2C160307%2C160308%2C160309%2C160310%2C160311%2C160312%2C160313%2C160314%2C160315%2C160316%2C160215%2C160216%2C160217%2C160218%2C160219%2C160220%2C160221%2C160222%2C160223%2C160224%2C160225%2C160226%2C160227%2C160229%2C160230%2C160231%2C160232%2C160233%2C160234%2C160235%2C160236%2C160237%2C160238%2C160239%2C160240%2C160241%2C160242%2C160243%2C160244%2C160245%2C160246%2C160247%2C160248%2C160249%2C160250%2C160251%2C160252%2C160253%2C160254%2C160317%2C160318%2C160319%2C160320%2C160321%2C160322&outFields=*&outSR=102100"
+  },
+  {
+    "tipo": "peticion",
+    "metodo": "POST",
+    "url": "https://dhime.ideam.gov.co/server/rest/services/CNE/Estaciones/MapServer/0/query",
+    "recurso": "XHR",
+    "postData": "f=json&returnGeometry=true&spatialRel=esriSpatialRelIntersects&objectIds=160323%2C160324%2C160325%2C160326%2C160327%2C160328%2C160329%2C160330%2C160255%2C160256%2C160257%2C160258%2C160259%2C160260%2C160261%2C160262%2C160263%2C160264%2C160265%2C160266%2C160267%2C160268%2C160269%2C160270%2C160271%2C160272%2C160273%2C160274%2C160275%2C160276%2C160277%2C160278%2C160279%2C160280%2C160281%2C160331%2C160332%2C160333%2C160334%2C160335%2C160336%2C160337%2C160338%2C160339%2C160340%2C160341%2C160342%2C160343%2C160282%2C160283%2C160284%2C160285%2C160286%2C160287%2C160288%2C160289%2C160290%2C160291%2C160292%2C160293%2C160294%2C160295%2C160696%2C160697%2C160698%2C160699%2C160700%2C160701%2C160702%2C160703%2C160704%2C160705%2C160706%2C160707%2C160708%2C160344%2C160345%2C160346%2C160347%2C160348%2C160349%2C160350%2C160351%2C160352%2C160353%2C160354%2C160709%2C160710%2C160711%2C160712%2C160713%2C160714%2C160715%2C160716%2C160717%2C160718%2C160719%2C160720%2C160721%2C160722%2C160723%2C160724%2C160725%2C160726%2C160727%2C160728%2C160729%2C160730%2C160731%2C160732%2C160733%2C160734%2C160735%2C160736%2C160737%2C160738%2C160739%2C160740%2C160741%2C160742%2C160743%2C160744%2C161640%2C160745%2C160746%2C160747%2C160748%2C160749%2C160750%2C160751%2C160752%2C160753%2C160754%2C160755%2C160756%2C160757%2C160758%2C160759%2C160355%2C160760%2C160761%2C160762%2C160356%2C160357%2C160763%2C160764%2C160765%2C160766%2C160767%2C160768%2C160769%2C160770%2C160771%2C160772%2C160773%2C160774%2C160775%2C160776%2C160777%2C160358%2C160359%2C160360%2C160361%2C160362%2C160363%2C160364%2C160365%2C160366%2C160367%2C160368%2C160778%2C160779%2C160780%2C160781%2C160782%2C160783%2C160784%2C160785%2C160786%2C160787%2C160788%2C160789%2C160801%2C160790%2C160791%2C160792%2C160793%2C160794%2C160795%2C160796%2C160797%2C160798%2C160799%2C160800%2C160802%2C160803%2C160804%2C160805%2C160806%2C160807%2C160808%2C160809%2C160810%2C160811%2C160812%2C160813%2C160814%2C160815%2C160816%2C160817%2C160818%2C160819%2C160820%2C160821%2C160822%2C160823%2C160824%2C160825%2C160369%2C160370%2C160371%2C160372%2C160373%2C160374%2C160375%2C160376%2C160377%2C160378%2C160379%2C160380%2C160826%2C160827%2C160828%2C160829%2C160830%2C160831%2C160832%2C160833%2C160834%2C160835%2C160836%2C160837%2C160838%2C160839%2C160840%2C160841%2C160842%2C160843%2C160844%2C160845%2C160846%2C160847%2C160848%2C160849%2C160850%2C160851%2C160852%2C160853%2C160854%2C160855%2C160856%2C160857%2C160858%2C160859%2C160860%2C160861%2C160862%2C160863%2C160864%2C160865%2C160866%2C160867%2C160868%2C160869%2C160870%2C160871%2C160872%2C160873%2C160874%2C160875%2C160876%2C160877%2C160878%2C160879%2C160880%2C160881%2C160882%2C160883%2C160884%2C160885%2C160886%2C160887%2C160888%2C160381%2C160382%2C160383%2C160384%2C160385%2C160386%2C160387%2C160388%2C160389%2C160390%2C160391%2C160889%2C160890%2C160891%2C160892%2C160893%2C160894%2C160895%2C160896%2C160897%2C160898%2C160899%2C160900%2C160901%2C160902%2C160903%2C160904%2C160905%2C160906%2C160907%2C160908%2C160909%2C160910%2C160911%2C160987%2C160912%2C160913%2C160914%2C160915%2C160916%2C160917%2C160918%2C160919%2C160920%2C161641%2C160392%2C160393%2C160394%2C160395%2C160396%2C160397%2C160398%2C160399%2C160400%2C160401%2C160402%2C160403%2C160404%2C160921%2C160922%2C160923%2C160924%2C160925%2C160926%2C160927%2C160928%2C160929%2C160930%2C160931%2C160932%2C160933%2C160934%2C160935%2C160936%2C160937%2C160938%2C160939%2C160940%2C160941%2C160942%2C160943%2C160944%2C160945%2C160946%2C160947%2C160948%2C160949%2C160950%2C160951%2C160952%2C160953%2C160954%2C160955%2C160956%2C160957%2C160958%2C160959%2C160960%2C160961%2C160962%2C160405%2C160406%2C160407%2C160408%2C160409%2C160410%2C160411%2C160412%2C160413%2C160414%2C160415%2C160416%2C161002%2C160963%2C160964%2C160965%2C160966%2C160967%2C160968%2C160969%2C160970%2C160971%2C160972%2C160973%2C160974%2C160975%2C160976%2C160977%2C160978%2C160979%2C160980%2C160981%2C160982%2C160983%2C160984%2C160985%2C160986%2C160988%2C160989%2C160990%2C160991%2C160992%2C160993%2C160994%2C160995%2C160996%2C160997%2C160998%2C160999%2C161000%2C161001%2C161003%2C160417%2C160418%2C160419%2C160420%2C160421%2C160422%2C160423%2C160424%2C160425%2C160427%2C160428%2C160429%2C160430%2C161004%2C161005%2C161006%2C161007%2C161008%2C161009%2C161010%2C161011%2C161012%2C161013%2C161014%2C161015%2C161016%2C161017%2C161018%2C161019%2C161020%2C161021%2C161022%2C161023%2C161024%2C161025%2C161026%2C161027%2C161028%2C161029%2C161030%2C161085%2C161031%2C161032%2C161033%2C161034%2C161035%2C161036%2C161037%2C161038%2C161039%2C161040%2C161041%2C161042%2C161043%2C161044%2C160431%2C160432%2C160433%2C160434%2C160435%2C160436%2C160437%2C160438%2C160439%2C160440%2C160441%2C160442%2C160443%2C160444%2C161045%2C161046%2C161047%2C161048%2C161049%2C161050%2C161051%2C161052%2C161053%2C161054%2C161055%2C161056%2C161057%2C161058%2C161059%2C161060%2C161061%2C161062%2C161063%2C161064%2C161065%2C161066%2C161067%2C161068%2C161069%2C161070%2C161071%2C161072%2C161073%2C161074%2C161075%2C161076%2C161077%2C161078%2C161079%2C161080%2C161081%2C161082%2C161083%2C161084%2C161086%2C161087%2C161088%2C161089%2C161090%2C161091%2C161092%2C161093%2C161094%2C161095%2C161096%2C161097%2C161098%2C161099%2C160445%2C160446%2C160447%2C160448%2C160449%2C161100%2C161101%2C161102%2C161103%2C161104%2C161105%2C161106%2C161107%2C161108%2C161109%2C161110%2C161111%2C161112%2C161113%2C161114%2C161115%2C160450%2C160451%2C161116%2C161117%2C161118%2C161119%2C161120%2C161121%2C161122%2C161123%2C161124%2C161125%2C161126%2C161127%2C161128%2C161129%2C161130%2C161131%2C161132%2C161133%2C161134%2C161135%2C161136%2C161137%2C161138%2C161139%2C160452%2C160453%2C160454%2C160455%2C160456%2C160457%2C160458%2C160459%2C160460%2C160461%2C160462%2C160463%2C160464%2C161140%2C161141%2C161142%2C161143%2C161144%2C161145%2C161146%2C161147%2C161148%2C161149%2C161150%2C161151%2C161152%2C161153%2C161154%2C161155%2C161156%2C161157%2C161158%2C161159%2C161160%2C161161%2C161162%2C161163%2C161164%2C161165%2C161166%2C161167%2C161168%2C161169%2C161170%2C161171%2C161172%2C161173%2C161174%2C161175%2C161176%2C161177%2C161178%2C161179%2C161180%2C161181%2C161182%2C161183%2C161184%2C161185%2C161186%2C161187%2C161188%2C161189%2C161190%2C161191%2C161192%2C161193%2C161194%2C161195%2C161196%2C161197%2C161198%2C161199%2C161200%2C161201%2C161202%2C161203%2C161204%2C161205%2C160465%2C160466%2C160467%2C160468%2C160469%2C160470%2C160471%2C160472%2C160473%2C160474%2C160475%2C160476%2C160477%2C160478%2C160479%2C161206%2C161207%2C161208%2C161209%2C161210%2C161211%2C161212%2C161213%2C161214%2C161215%2C161216%2C161217%2C161218%2C161219%2C161220%2C161221%2C161222%2C161223%2C161224%2C161225%2C161226%2C161227%2C161228%2C161229%2C161230%2C161231%2C161232%2C161233%2C161234%2C161235%2C161236%2C161237%2C161238%2C161239%2C161240%2C161241%2C161242%2C161243%2C161244%2C161245%2C161246%2C161247%2C161248%2C161249%2C160480%2C161250%2C161251%2C161252%2C161253%2C161254%2C161255%2C161256%2C161257%2C161258%2C161259%2C161260%2C161261%2C161262%2C161263%2C161264%2C161265%2C161266%2C161267%2C161268%2C161269%2C161270%2C161271%2C161272%2C161273%2C161274%2C161287%2C160481%2C160482%2C160483%2C160484%2C160485%2C160486%2C160487%2C160488%2C160489%2C160490%2C160491%2C160492%2C160493%2C160494%2C161275%2C161276%2C161277%2C161278%2C161279%2C161280%2C161281%2C161282%2C161283%2C161284%2C161285%2C161286%2C161288%2C161289%2C161290%2C161291%2C161292%2C161293%2C161294%2C161295%2C161296%2C161297%2C161298%2C161299%2C161300%2C161301%2C161302%2C161303%2C161304%2C161305%2C161306%2C161307%2C161308%2C161309%2C161310%2C161311%2C161312%2C161313%2C161314%2C161315%2C160495%2C160496%2C160497%2C160498%2C160499%2C160500%2C160501%2C160502%2C160503%2C160504%2C160505%2C160506%2C160507%2C161316%2C161317%2C161318%2C161319%2C161320%2C161321%2C161322%2C161323%2C161324%2C161325%2C161326%2C161327%2C161328%2C161329%2C161330%2C161331%2C161332%2C161333%2C161334%2C161335%2C161336%2C161337%2C161338%2C161339%2C161340%2C161341%2C161342%2C161343%2C161344%2C161345%2C161346%2C161347%2C161348%2C161349%2C161350%2C161351%2C161352%2C161353%2C161354%2C161355%2C161356%2C161357%2C161358%2C161359%2C161360%2C161361%2C161362%2C161363%2C161364%2C161365%2C161366%2C161367%2C161368%2C161369%2C161370%2C161371%2C161372%2C160509%2C160510%2C160511%2C160512%2C160513%2C160514%2C160515%2C160516%2C160517%2C160518%2C160519%2C160520%2C160521%2C160522%2C161373%2C161374%2C161375%2C161376%2C161377%2C161378%2C161379%2C161380%2C161381%2C161382%2C161383%2C161384%2C161385%2C161386%2C161387%2C161388%2C161389%2C161390%2C161391%2C161392%2C161393%2C161394%2C161395%2C161396%2C161397%2C161398%2C161399%2C161400%2C161401%2C161402%2C161403%2C161404%2C161405%2C161406%2C161407%2C161408%2C161409%2C161410%2C161411%2C161412%2C161413%2C161414%2C161415%2C160523%2C160524%2C160525%2C160526%2C160527%2C160528%2C160529%2C160530%2C160531%2C160532%2C160533%2C160534%2C160535%2C160536%2C160537%2C161416%2C161417%2C161418%2C161419%2C161420%2C161421%2C161422%2C161423%2C161424%2C161425%2C161426%2C161427%2C161428%2C161429%2C161430%2C161431%2C161432%2C161433%2C161434%2C161435%2C161436%2C161437%2C161438&outFields=*&outSR=102100"
+  },
+  {
+    "tipo": "peticion",
+    "metodo": "POST",
+    "url": "https://dhime.ideam.gov.co/server/rest/services/CNE/Estaciones/MapServer/0/query",
+    "recurso": "XHR",
+    "postData": "f=json&returnGeometry=true&spatialRel=esriSpatialRelIntersects&objectIds=161439%2C161440%2C161441%2C161442%2C161443%2C161444%2C161445%2C161446%2C161447%2C161448%2C161449%2C161450%2C161451%2C161452%2C161453%2C161454%2C161455%2C161456%2C161457%2C161458%2C161459%2C161460%2C161461%2C161462%2C161463%2C161464%2C161465%2C161466%2C161467%2C161468%2C161469%2C161470%2C161471%2C161472%2C161473%2C161474%2C161475%2C161476%2C161477%2C161478%2C161479%2C161480%2C161481%2C161482%2C161483%2C161484%2C161485%2C161486%2C161487%2C161488%2C161489%2C161490%2C161491%2C161492%2C161493%2C161494%2C161495%2C161496%2C161497%2C161498%2C161499%2C160538%2C160539%2C160540%2C160541%2C160542%2C160543%2C160544%2C160545%2C160546%2C160547%2C160548%2C160549%2C160550%2C160551%2C160552%2C161500%2C161501%2C161502%2C161503%2C161504%2C161505%2C161506%2C161507%2C161508%2C161509%2C161510%2C161511%2C161512%2C161513%2C161515%2C161516%2C161517%2C161518%2C161519%2C161520%2C161521%2C161522%2C161523%2C161524%2C161525%2C161526%2C161527%2C161528%2C161529%2C161530%2C161531%2C161532%2C161533%2C161534%2C161535%2C161536%2C161537%2C161538%2C161539%2C161540%2C161541%2C161542%2C161543%2C160553%2C160554%2C160555%2C160556%2C160557%2C160558%2C160559%2C160560%2C160561%2C160562%2C160563%2C160564%2C161544%2C161545%2C161546%2C161547%2C161548%2C161549%2C161550%2C161551%2C161552%2C161553%2C161554%2C161555%2C161556%2C161557%2C161558%2C161559%2C161560%2C161561%2C161562%2C161563%2C161564%2C161565%2C161566%2C161567%2C160565%2C161568%2C160566%2C161569%2C161570%2C161571%2C161572%2C161573%2C161574%2C161575%2C161576%2C161577%2C161578%2C161579%2C161580%2C161581%2C161582%2C161583%2C160567%2C160568%2C160569%2C160570%2C160571%2C160572%2C160573%2C160574%2C160575%2C160576%2C160577%2C160578%2C160579%2C160580%2C161584%2C161585%2C161586%2C161587%2C161588%2C161589%2C161590%2C161591%2C161592%2C161593%2C161594%2C161595%2C161596%2C161597%2C161598%2C161599%2C161600%2C161601%2C161602%2C161603%2C161604%2C161605%2C161606%2C161607%2C161608%2C161609%2C161610%2C161611%2C161612%2C161613%2C161614%2C161615%2C161616%2C161617%2C161618%2C161619%2C161620%2C161621%2C161622%2C161623%2C160581%2C160582%2C160583%2C160584%2C160585%2C160586%2C160587%2C160588%2C160589%2C160590%2C160591%2C161624%2C161625%2C161626%2C161627%2C161628%2C161629%2C161630%2C161631%2C161632%2C161633%2C161634%2C161635%2C161636%2C161637%2C161642%2C161643%2C161644%2C161645%2C161646%2C161647%2C161648%2C161649%2C161650%2C161651%2C161652%2C161653%2C161654%2C161655%2C161656%2C161657%2C161658%2C161659%2C161660%2C161661%2C161662%2C161663%2C161664%2C161665%2C161666%2C161667%2C160592%2C160593%2C160594%2C160595%2C160596%2C160597%2C160598%2C160599%2C160600%2C160601%2C160602%2C160603%2C161668%2C161669%2C161670%2C161671%2C161672%2C161673%2C161674%2C161675%2C161676%2C161677%2C161678%2C161679%2C161680%2C161681%2C161682%2C161683%2C161684%2C161685%2C161686%2C161687%2C161688%2C161689%2C161690%2C161691%2C161692%2C161693%2C161694%2C161695%2C161696%2C161697%2C161698%2C161699%2C161700%2C161701%2C161702%2C161703%2C161704%2C161705%2C161706%2C161707%2C161708%2C160604%2C161709%2C161710%2C161711%2C161712%2C161713%2C161714%2C161715%2C161716%2C161717%2C161718%2C161719%2C161720%2C161721%2C161722%2C161723%2C161724%2C161725%2C161726%2C161727%2C161728%2C161729%2C161730%2C161731%2C161732%2C161733%2C161734%2C161735%2C161736%2C161737%2C161738%2C161739%2C161740%2C161741%2C161742%2C160605%2C160606%2C160607%2C160608%2C160609%2C160610%2C160611%2C160612%2C160613%2C160614%2C160615%2C160616%2C160617%2C160618%2C161743%2C161744%2C161745%2C161746%2C161747%2C161748%2C161749%2C161750%2C161751%2C161752%2C161753%2C161754%2C161755%2C161756%2C161772%2C161757%2C161758%2C161759%2C161760%2C161761%2C161762%2C161763%2C161764%2C161765%2C161766%2C161767%2C161768%2C161769%2C161770%2C161771%2C161773%2C161774%2C161775%2C161776%2C161777%2C161778%2C161779%2C161780%2C161781%2C161782%2C161783%2C161784%2C161785%2C161786%2C161787%2C161788%2C161789%2C161790%2C161791%2C161792%2C161793%2C161794%2C161795%2C161796%2C161797%2C161798%2C161799%2C161800%2C161801%2C161802%2C161803%2C161804%2C161805%2C161806%2C161807%2C161808%2C161809%2C161810%2C161811%2C161812%2C161813%2C161814%2C160619%2C160620%2C160621%2C160622%2C160623%2C160624%2C160625%2C160626%2C160627%2C160628%2C160629%2C160630%2C160631%2C160632%2C160633%2C161815%2C161816%2C161817%2C161818%2C161819%2C161820%2C161821%2C161822%2C161823%2C161824%2C161825%2C161826%2C161827%2C161828%2C161829%2C161830%2C161831%2C161832%2C161833%2C161834%2C161835%2C161836%2C161837%2C161838%2C161839%2C161869%2C161840%2C161841%2C161842%2C161843%2C161844%2C161845%2C161846%2C161847%2C161848%2C161849%2C161850%2C161851%2C161852%2C161853%2C161870%2C161854%2C161855%2C161856%2C161857%2C161858%2C161859%2C161860%2C161861%2C161862%2C161863%2C161864%2C161865%2C161866%2C161867%2C161868%2C161871%2C161872%2C161873%2C161874%2C161875%2C161876%2C161877%2C161878%2C161879%2C161880%2C161881%2C161882%2C161883%2C161895%2C160634%2C160635%2C160636%2C160637%2C160638%2C160639%2C160640%2C160641%2C160642%2C160643%2C160644%2C160645%2C160646%2C161884%2C161885%2C161886%2C161887%2C161888%2C161889%2C161890%2C161891%2C161892%2C161893%2C161894%2C161896%2C161897%2C161898%2C161899%2C161900%2C161901%2C161902%2C161903%2C161904%2C161905%2C161906%2C161907%2C161908%2C161909%2C160647%2C160648%2C160649%2C160650%2C160651%2C160652%2C160653%2C160654%2C160655%2C160656%2C160657%2C160658%2C160659%2C160660%2C160661%2C161910%2C161911%2C161912%2C161913%2C161914%2C161915%2C161916%2C161917%2C161918%2C161919%2C161920%2C161921%2C161922%2C161923%2C161924%2C161925%2C161926%2C161927%2C161928%2C161929%2C161930%2C161931%2C161932%2C161933%2C161934%2C161935%2C161936%2C161937%2C161938%2C161939%2C161940%2C161941%2C161942%2C161943%2C161944%2C161945%2C161946%2C161947%2C161948%2C161949%2C161959%2C160663%2C161950%2C161951%2C161952%2C161953%2C161954%2C161955%2C161956%2C161957%2C161958%2C161960%2C161961%2C161962%2C161963%2C161964%2C161965%2C161966%2C161967%2C161968%2C161969%2C161970%2C161971%2C160662%2C161972%2C161973%2C161974%2C161975%2C161976%2C161977%2C161978%2C161979%2C161980%2C161981%2C161982%2C161983%2C160664%2C160665%2C160666%2C160667%2C160668%2C160669%2C160670%2C160671%2C160672%2C160673%2C160674%2C160675%2C160676%2C160677%2C161984%2C161985%2C161986%2C161987%2C161988%2C161989%2C161990%2C161991%2C161992%2C161993%2C161994%2C161995%2C161996%2C161997%2C161998%2C161999%2C162000%2C162001%2C162002%2C162003%2C162004%2C162005%2C162006%2C162007%2C162008%2C162009%2C162010%2C162011%2C162012%2C162013%2C162014%2C162015%2C162016%2C162017%2C162018%2C162019%2C162020%2C162021%2C162022%2C162023%2C162024%2C162025%2C162026%2C162027%2C162028%2C162029%2C162030%2C162031%2C162032%2C162033%2C162034%2C162035%2C162036%2C162037%2C162038%2C162039%2C162040%2C160678%2C160679%2C160680%2C160681%2C160682%2C160683%2C160684%2C160685%2C160686%2C160687%2C160688%2C160689%2C160690%2C162101%2C162041%2C162042%2C162043%2C162044%2C162045%2C162046%2C162047%2C162048%2C162049%2C162050%2C162051%2C162052%2C162053%2C162054%2C162055%2C162056%2C162057%2C162058%2C162059%2C162060%2C162061%2C162062%2C162063%2C162064%2C162065%2C162066%2C162067%2C162068%2C162069%2C162070%2C162071%2C162072%2C162073%2C162074%2C162075%2C162076%2C162077%2C160691%2C160692%2C160693%2C160694%2C160695%2C162296%2C162297%2C162298%2C162299%2C162300%2C162301%2C162302%2C162078%2C162079%2C162080%2C162081%2C162082%2C162083%2C162084%2C162085%2C162086%2C162087%2C162102%2C162088%2C162089%2C162090%2C162091%2C162092%2C162093%2C162094%2C162095%2C162096%2C162097%2C162098%2C162099%2C162100%2C162103%2C162104%2C162105%2C162106%2C162107%2C162108%2C162109%2C162110%2C162111%2C162112%2C162113%2C162114%2C162115%2C162116%2C162117%2C162118%2C162119%2C162120%2C162121%2C162122%2C162123%2C162303%2C162124%2C162125%2C162126%2C162127%2C162128%2C162129%2C162130%2C162131%2C162132%2C162133%2C162134%2C162135%2C162136%2C162137%2C162138%2C162139%2C162140%2C162141%2C162142%2C162143%2C162144%2C162145%2C162146%2C162147%2C162148%2C162149%2C162150%2C162151%2C162152%2C162153%2C162154%2C162304%2C162305%2C162306%2C162307%2C162308%2C162309%2C162310%2C162311%2C162312%2C162313%2C162314%2C162155%2C162156%2C162157%2C162158%2C162159%2C162160%2C162161%2C162162%2C162163%2C162164%2C162165%2C162166%2C162167%2C162168%2C162169%2C162170%2C162171%2C162172%2C162173%2C162174%2C162175%2C162176%2C162177%2C162178%2C162179%2C162180%2C162315%2C162316%2C162317%2C162318%2C162319%2C162320%2C162321%2C162322%2C162323%2C162324%2C162181%2C162182%2C162183%2C162184%2C162185%2C162186%2C162187%2C162188%2C162189%2C162190%2C162191%2C162192%2C162193%2C162194%2C162195%2C162196%2C162197%2C162198%2C162199%2C162200%2C162201%2C162202%2C162203%2C162204%2C162205%2C162206%2C162207%2C162208%2C162209%2C162210%2C162211%2C162212%2C162213%2C162214%2C162215%2C162216%2C162217%2C162218%2C162219%2C162220%2C162221%2C162222%2C162223%2C162224%2C162225%2C162226%2C162227%2C162228%2C162241%2C162229%2C162230%2C162231%2C162232%2C162233%2C162234%2C162235%2C162236%2C162237%2C162238%2C162239%2C162240%2C162242%2C162243%2C162244%2C162245%2C162246%2C162247%2C162248%2C162249%2C162250%2C162251%2C162252%2C162253%2C162254%2C162255&outFields=*&outSR=102100"
+  },
+  {
+    "tipo": "peticion",
+    "metodo": "POST",
+    "url": "https://dhime.ideam.gov.co/server/rest/services/CNE/Estaciones/MapServer/0/query",
+    "recurso": "XHR",
+    "postData": "f=json&returnGeometry=true&spatialRel=esriSpatialRelIntersects&objectIds=162256%2C162257%2C162258%2C162259%2C162260%2C162261%2C162262%2C162263%2C162264%2C162265%2C162266%2C162267%2C162268%2C162269%2C162270%2C162271%2C162272%2C162273%2C162274%2C162275%2C162276%2C162277%2C162278%2C162325%2C162326%2C162327%2C162328%2C162329%2C162330%2C162331%2C162332%2C162333%2C162334%2C162335%2C162336%2C162337%2C162338%2C162279%2C162280%2C162281%2C162282%2C162283%2C162284%2C162285%2C162286%2C162287%2C162288%2C162289%2C162290%2C162291%2C162292%2C162293%2C162294%2C162295%2C162696%2C162697%2C162698%2C162699%2C162700%2C162701%2C162702%2C162703%2C162704%2C162705%2C162706%2C162707%2C162708%2C162709%2C162710%2C162711%2C162712%2C162713%2C162714%2C162715%2C162716%2C162717%2C162718%2C162719%2C162720%2C162721%2C162722%2C162723%2C162724%2C162725%2C162726%2C162727%2C162728%2C162729%2C162730%2C162731%2C162732%2C162733%2C162734%2C162735%2C162736%2C162737%2C162738%2C162739%2C162740%2C162741%2C162742%2C162743%2C162744%2C162745%2C162746%2C162747%2C162339%2C162340%2C162341%2C162342%2C162343%2C162344%2C162345%2C162346%2C162347%2C162348%2C162349%2C162350%2C162748%2C162749%2C162750%2C162751%2C162752%2C162753%2C162754%2C162755%2C162756%2C162757%2C162758%2C162759%2C162760%2C162761%2C162762%2C162763%2C162764%2C162765%2C162766%2C162767%2C162768%2C162769%2C162770%2C162771%2C162772%2C162773%2C162774%2C162775%2C162776%2C162777%2C162778%2C162779%2C162780%2C162781%2C162782%2C162783%2C162784%2C162785%2C162786%2C162787%2C162788%2C162351%2C162789%2C162790%2C162791%2C162792%2C162793%2C162794%2C162795%2C162796%2C162797%2C162798%2C162799%2C162800%2C162352%2C162353%2C162354%2C162355%2C162356%2C162357%2C162358%2C162359%2C162360%2C162361%2C162362%2C162363%2C162364%2C162801%2C162802%2C162803%2C162804%2C162805%2C162806%2C162807%2C162808%2C162809%2C162810%2C164135%2C162811%2C162812%2C162813%2C162814%2C162815%2C162816%2C162817%2C162818%2C162819%2C162820%2C162821%2C162822%2C162823%2C162824%2C162825%2C162826%2C162827%2C162828%2C162829%2C162830%2C162831%2C162832%2C162833%2C162834%2C162835%2C162836%2C162837%2C162838%2C162839%2C162840%2C162841%2C162842%2C162843%2C162844%2C162845%2C162846%2C162847%2C162848%2C162849%2C162365%2C162366%2C162367%2C162368%2C162369%2C162370%2C162371%2C162372%2C162373%2C162374%2C162375%2C162376%2C162377%2C162378%2C162850%2C162851%2C162852%2C162853%2C162854%2C162855%2C162856%2C162857%2C162858%2C162859%2C162860%2C162861%2C162862%2C162863%2C162864%2C162865%2C162866%2C162867%2C162868%2C162869%2C162870%2C162871%2C162872%2C162873%2C162874%2C162875%2C162876%2C162891%2C162877%2C162878%2C162879%2C162880%2C162881%2C162882%2C162883%2C162884%2C162885%2C162886%2C162887%2C162888%2C162889%2C162890%2C162892%2C162893%2C162894%2C162895%2C162896%2C162897%2C162898%2C162899%2C162900%2C162901%2C162902%2C162903%2C162904%2C162905%2C162906%2C162907%2C162908%2C162909%2C162910%2C162911%2C162912%2C162913%2C162914%2C162915%2C162916%2C162917%2C162918%2C162919%2C162379%2C162380%2C162381%2C162382%2C162383%2C162384%2C162385%2C162386%2C162387%2C162388%2C162389%2C162390%2C162391%2C162392%2C162920%2C162921%2C162922%2C162923%2C162924%2C162925%2C162926%2C162927%2C162928%2C162929%2C162930%2C162931%2C162932%2C162933%2C162934%2C162935%2C162936%2C162937%2C162938%2C162939%2C162940%2C162941%2C162942%2C162943%2C162944%2C162945%2C162393%2C162394%2C162395%2C162396%2C162397%2C162398%2C162399%2C162400%2C162401%2C162402%2C162403%2C162404%2C162405%2C162946%2C162947%2C162948%2C162949%2C162950%2C162951%2C162952%2C162953%2C162954%2C162955%2C162956%2C162957%2C162958%2C162996%2C162959%2C162960%2C162961%2C162962%2C162963%2C162964%2C162965%2C162966%2C162967%2C162968%2C162969%2C162970%2C162971%2C162972%2C162973%2C162974%2C162975%2C162976%2C162977%2C162978%2C162979%2C162980%2C162981%2C162982%2C162995%2C162983%2C162984%2C162985%2C162986%2C162987%2C162988%2C162989%2C162990%2C162991%2C162992%2C162993%2C162994%2C162997%2C162998%2C162999%2C163000%2C163001%2C163002%2C163003%2C163004%2C163005%2C163006%2C163007%2C163008%2C163009%2C163010%2C163011%2C163012%2C163013%2C163014%2C163015%2C163016%2C163017%2C163018%2C163019%2C163020%2C163021%2C163022%2C163023%2C163024%2C163025%2C163026%2C163027%2C163028%2C163029%2C163030%2C163031%2C163032%2C163033%2C163034%2C163035%2C163036%2C163037%2C162406%2C162407%2C162408%2C162409%2C162410%2C162411%2C162412%2C162413%2C162414%2C162415%2C162416%2C162417%2C163038%2C163039%2C163040%2C163041%2C163042%2C163043%2C163044%2C163045%2C163046%2C163047%2C163048%2C163049%2C163050%2C163051%2C163052%2C163053%2C163054%2C163055%2C163056%2C163057%2C163058%2C163059%2C163060%2C163061%2C163062%2C163063%2C163064%2C163065%2C163066%2C163067%2C163068%2C163069%2C163070%2C163071%2C163072%2C163073%2C163074%2C163075%2C163076%2C163077%2C163078%2C163079%2C162418%2C162419%2C162420%2C162421%2C162422%2C162423%2C162424%2C162425%2C162426%2C162427%2C162428%2C162429%2C163080%2C163081%2C163082%2C163083%2C163084%2C163085%2C163086%2C163087%2C163088%2C163089%2C163090%2C163091%2C163092%2C163093%2C163094%2C163095%2C163096%2C163097%2C163098%2C163099%2C163100%2C163101%2C163102%2C163103%2C163104%2C163105%2C163106%2C163107%2C163108%2C163109%2C163110%2C163111%2C163112%2C163113%2C163114%2C163115%2C163116%2C162430%2C162431%2C162432%2C162433%2C162434%2C162435%2C162436%2C162437%2C162438%2C163117%2C163118%2C163119%2C163120%2C163121%2C163122%2C163123%2C163124%2C163125%2C163126%2C163127%2C163128%2C163129%2C163130%2C163131%2C163132%2C163133%2C163134%2C163135%2C163136%2C163137%2C163138%2C163139%2C163140%2C163141%2C163142%2C163143%2C163144%2C163145%2C162439%2C163146%2C163147%2C163148%2C163149%2C163150%2C163151%2C163152%2C162440%2C163153%2C163154%2C163155%2C163156%2C163157%2C163158%2C163159%2C163160%2C163161%2C163162%2C163163%2C163164%2C163165%2C162441%2C162442%2C162443%2C162444%2C162445%2C162446%2C162447%2C162448%2C162449%2C162450%2C162451%2C163166%2C163167%2C163168%2C163169%2C163170%2C163171%2C163172%2C163173%2C163174%2C163175%2C163176%2C163177%2C163178%2C163179%2C163180%2C163181%2C163182%2C163183%2C163184%2C163185%2C163186%2C163187%2C163188%2C163189%2C163190%2C163191%2C163192%2C163193%2C163194%2C163195%2C163196%2C163197%2C163198%2C163199%2C163200%2C163201%2C163202%2C163203%2C163204%2C163205%2C163206%2C163207%2C163208%2C163209%2C163210%2C163211%2C163212%2C163213%2C163214%2C163215%2C162452%2C162453%2C162454%2C162455%2C162456%2C162457%2C162458%2C162459%2C162460%2C162461%2C162462%2C162463%2C162464%2C163216%2C163217%2C163218%2C163219%2C163220%2C163221%2C163222%2C163223%2C163224%2C163225%2C163226%2C163227%2C163228%2C163229%2C163230%2C163231%2C163232%2C163233%2C163234%2C163235%2C163236%2C163237%2C163238%2C163239%2C163240%2C163241%2C163242%2C163243%2C163244%2C163245%2C163246%2C163247%2C163248%2C163249%2C163250%2C163251%2C163252%2C163253%2C163254%2C163267%2C163255%2C163256%2C163257%2C163258%2C163259%2C163260%2C163261%2C163262%2C163263%2C163264%2C163265%2C163266%2C163268%2C163269%2C163270%2C163271%2C163272%2C163273%2C163274%2C163275%2C163276%2C163277%2C163278%2C163279%2C163280%2C162465%2C162466%2C162467%2C162468%2C162469%2C162470%2C162471%2C162472%2C162473%2C162474%2C162475%2C162476%2C163281%2C163282%2C163283%2C163284%2C163285%2C163286%2C163287%2C163288%2C163289%2C163290%2C163291%2C163292%2C163293%2C163294%2C163295%2C163296%2C163297%2C163298%2C163299%2C163300%2C163301%2C163302%2C163303%2C163304%2C163305%2C163306%2C163307%2C163308%2C163309%2C163310%2C163311%2C163312%2C163313%2C163314%2C163315%2C163316%2C163317%2C163318%2C163319%2C163320%2C163321%2C163322%2C163323%2C163324%2C163325%2C163326%2C163327%2C163328%2C163329%2C163330%2C163344%2C162477%2C162478%2C162479%2C162480%2C162481%2C162482%2C162483%2C162484%2C162485%2C162486%2C162487%2C162488%2C162489%2C163331%2C163332%2C163333%2C163334%2C163335%2C163336%2C163337%2C163338%2C163339%2C163340%2C163341%2C163342%2C163343%2C163345%2C163346%2C163347%2C163348%2C163349%2C163350%2C163351%2C163352%2C163353%2C163354%2C163355%2C163356%2C163357%2C163358%2C163359%2C163360%2C163361%2C163362%2C163363%2C163364%2C163365%2C163366%2C163367%2C163368%2C163369%2C163370%2C163371%2C163372%2C163373%2C163374%2C163375%2C163376%2C163377%2C163378%2C163379%2C163380%2C163381%2C163382%2C163383%2C163384%2C163385%2C163386%2C163387%2C163388%2C163389%2C163390%2C163391%2C163392%2C163393%2C163394%2C163395%2C163420%2C163396%2C163397%2C163398%2C163399%2C163400%2C163401%2C163402%2C163403%2C163404%2C163405%2C163406%2C163407%2C163421%2C163408%2C163409%2C163410%2C163411%2C163412%2C163413%2C163414%2C163415%2C163416%2C163417%2C163418%2C163419%2C162490%2C162491%2C162492%2C162493%2C162494%2C162495%2C162496%2C162497%2C162498%2C162499%2C162500%2C162501%2C163422%2C163423%2C163424%2C163425%2C163426%2C163427%2C163428%2C163429%2C163430%2C163431%2C163432%2C163433%2C163434%2C163435%2C163436%2C163437%2C163438%2C163439%2C163440%2C163441%2C163442%2C163443%2C163444%2C163445%2C163446%2C163447%2C163448%2C163449%2C163450%2C163451%2C163452%2C163453%2C163454%2C163455%2C163456%2C163457%2C163458%2C163459%2C163460%2C163461%2C163462%2C163463%2C163464%2C163465%2C163466%2C163467%2C163468%2C163469%2C162502%2C163470%2C163471%2C163472%2C163473%2C163474%2C163475&outFields=*&outSR=102100"
+  },
+  {
+    "tipo": "peticion",
+    "metodo": "POST",
+    "url": "https://dhime.ideam.gov.co/server/rest/services/CNE/Estaciones/MapServer/0/query",
+    "recurso": "XHR",
+    "postData": "f=json&returnGeometry=true&spatialRel=esriSpatialRelIntersects&objectIds=163476%2C163477%2C163478%2C163479%2C163480%2C163481%2C163482%2C163483%2C163484%2C163485%2C163486%2C163487%2C163488%2C163489%2C163490%2C163491%2C163492%2C163493%2C163494%2C163495%2C163496%2C163497%2C163498%2C163499%2C163500%2C163512%2C162503%2C162504%2C162505%2C162506%2C162507%2C162508%2C162509%2C162510%2C162511%2C162512%2C162513%2C163556%2C163501%2C163502%2C163503%2C163504%2C163505%2C163506%2C163507%2C163508%2C163509%2C163510%2C163511%2C163513%2C163514%2C163515%2C163516%2C163517%2C163518%2C163519%2C163520%2C163521%2C163522%2C163523%2C163524%2C163525%2C163526%2C163527%2C163528%2C163529%2C163530%2C163531%2C163532%2C163533%2C163534%2C163545%2C163535%2C163536%2C163537%2C163538%2C163539%2C163540%2C163541%2C163542%2C163543%2C163544%2C163546%2C163547%2C163548%2C163549%2C163550%2C163551%2C163552%2C163553%2C163554%2C163555%2C162514%2C162515%2C162516%2C162517%2C162518%2C162519%2C162520%2C162521%2C162522%2C162523%2C162524%2C163557%2C163558%2C163559%2C163560%2C163561%2C163562%2C163563%2C163564%2C163565%2C163566%2C163567%2C163568%2C163569%2C163570%2C163571%2C163572%2C163573%2C163574%2C163575%2C163576%2C163577%2C163578%2C163579%2C163580%2C163581%2C163582%2C163583%2C163584%2C163585%2C163586%2C163587%2C163588%2C163589%2C163590%2C163591%2C163592%2C163593%2C163594%2C163595%2C163596%2C163597%2C163598%2C163599%2C163600%2C163601%2C163602%2C163603%2C163604%2C163605%2C163606%2C163607%2C163608%2C163609%2C163610%2C163611%2C163612%2C163613%2C163614%2C163615%2C163616%2C163617%2C162525%2C163618%2C163619%2C163620%2C163621%2C163622%2C163623%2C163624%2C163625%2C163626%2C163627%2C163628%2C163660%2C162526%2C162527%2C162528%2C162529%2C162530%2C162531%2C162532%2C162533%2C162534%2C163629%2C163630%2C163631%2C163632%2C163633%2C163634%2C163635%2C163636%2C163637%2C163638%2C163639%2C163640%2C163641%2C163642%2C163643%2C163644%2C163645%2C163646%2C163647%2C163648%2C163698%2C163649%2C163650%2C163651%2C163652%2C163653%2C163654%2C163655%2C163656%2C163657%2C163658%2C163659%2C163661%2C163662%2C163663%2C163664%2C163665%2C163666%2C163667%2C163668%2C163669%2C163670%2C163671%2C163672%2C163673%2C163674%2C163675%2C163676%2C163677%2C163678%2C163679%2C163697%2C163680%2C163681%2C163682%2C163683%2C163684%2C163685%2C163686%2C163687%2C163688%2C163689%2C163690%2C163691%2C163692%2C163693%2C163694%2C163695%2C163696%2C163699%2C163700%2C163701%2C163702%2C163703%2C163704%2C163705%2C163706%2C163707%2C163708%2C163709%2C162535%2C162536%2C162537%2C162538%2C162539%2C162540%2C162541%2C162542%2C162543%2C162544%2C163710%2C163711%2C163712%2C163713%2C163714%2C163715%2C163716%2C163717%2C163718%2C163719%2C163720%2C163721%2C163722%2C163723%2C163724%2C163725%2C163726%2C163727%2C163728%2C163740%2C163729%2C163730%2C163731%2C163732%2C163733%2C163734%2C163735%2C163736%2C163737%2C163738%2C163739%2C163741%2C163742%2C163743%2C163744%2C163745%2C163746%2C163747%2C163748%2C163749%2C163750%2C163751%2C163752%2C163753%2C163754%2C163755%2C163756%2C163757%2C163758%2C163759%2C163760%2C163761%2C163762%2C163763%2C163764%2C163765%2C163766%2C163767%2C163768%2C163769%2C163770%2C162545%2C162546%2C162547%2C162548%2C163771%2C163772%2C163773%2C163774%2C163775%2C163776%2C163777%2C163778%2C163779%2C163780%2C163781%2C163782%2C163783%2C163784%2C163785%2C163786%2C163787%2C163788%2C163789%2C163790%2C163791%2C163792%2C163793%2C163794%2C163795%2C163796%2C163809%2C163797%2C163798%2C163799%2C163800%2C163801%2C163802%2C163803%2C163804%2C163805%2C163806%2C163807%2C163808%2C163810%2C163811%2C163812%2C163813%2C163814%2C163815%2C163816%2C163817%2C163818%2C163819%2C163838%2C163820%2C163821%2C163822%2C163823%2C163824%2C163825%2C162549%2C163826%2C162550%2C162551%2C163827%2C163828%2C163829%2C163830%2C163831%2C163832%2C163833%2C163834%2C163835%2C163836%2C163837%2C162552%2C162553%2C162554%2C162555%2C162556%2C162557%2C162558%2C162559%2C162560%2C162561%2C162562%2C162563%2C162564%2C163839%2C163840%2C163841%2C163842%2C163843%2C163844%2C163845%2C163846%2C163847%2C163848%2C163849%2C163850%2C163851%2C163852%2C163853%2C163854%2C163855%2C163856%2C163857%2C163858%2C163859%2C163860%2C163861%2C163862%2C163863%2C163864%2C163865%2C163866%2C163867%2C163868%2C163869%2C163870%2C163871%2C163872%2C163873%2C163874%2C163875%2C163876%2C163877%2C162565%2C162566%2C162567%2C162568%2C162569%2C162570%2C162571%2C162572%2C162573%2C162574%2C162575%2C162576%2C163878%2C163879%2C163880%2C163881%2C163882%2C163883%2C163884%2C163885%2C163886%2C163887%2C163888%2C163889%2C163890%2C163891%2C163892%2C163893%2C163894%2C163895%2C163896%2C163897%2C163898%2C163899%2C163900%2C163901%2C163902%2C163903%2C163904%2C163905%2C163906%2C163907%2C163908%2C163909%2C163910%2C163911%2C163912%2C163913%2C163914%2C163915%2C163916%2C163917%2C163918%2C163919%2C163920%2C163921%2C163922%2C163923%2C163924%2C163925%2C163926%2C163927%2C163928%2C163929%2C163930%2C163931%2C163932%2C163933%2C163934%2C163935%2C163936%2C163937%2C163938%2C163939%2C163940%2C163941%2C163942%2C162577%2C162578%2C162579%2C162580%2C162581%2C162582%2C162583%2C162584%2C162585%2C162586%2C162587%2C163943%2C163944%2C163945%2C163946%2C163947%2C163948%2C163949%2C163950%2C163951%2C163952%2C163953%2C163954%2C163955%2C163956%2C163957%2C163958%2C163959%2C163960%2C163961%2C163962%2C163963%2C163964%2C163965%2C163966%2C163967%2C163968%2C163969%2C163970%2C163971%2C163972%2C163973%2C163974%2C163975%2C163976%2C163977%2C163978%2C163979%2C163980%2C163981%2C163982%2C163983%2C163984%2C163985%2C163986%2C163987%2C163988%2C163989%2C163990%2C163991%2C163992%2C163993%2C163994%2C163995%2C163996%2C163997%2C163998%2C163999%2C164000%2C164001%2C164002%2C164003%2C164004%2C164005%2C164006%2C164007%2C164008%2C164009%2C164010%2C164011%2C164012%2C164013%2C164014%2C164015%2C164016%2C164017%2C164018%2C164019%2C164020%2C164021%2C164022%2C164023%2C164024%2C164025%2C164026%2C162588%2C162589%2C162590%2C162591%2C162592%2C162593%2C162594%2C162595%2C162596%2C162597%2C162598%2C162599%2C162600%2C164027%2C164028%2C164029%2C164030%2C164031%2C164032%2C164033%2C164034%2C164035%2C164036%2C164037%2C164038%2C164039%2C164040%2C164041%2C164042%2C164043%2C164044%2C164045%2C164046%2C164047%2C164048%2C164049%2C164061%2C164050%2C164051%2C164052%2C164053%2C164054%2C164055%2C164056%2C164057%2C164058%2C164059%2C164060%2C164062%2C164063%2C164064%2C164065%2C164066%2C164067%2C164068%2C164069%2C164070%2C162601%2C162602%2C162603%2C162604%2C162605%2C162606%2C162607%2C162608%2C162609%2C162610%2C162611%2C162612%2C164071%2C164072%2C164073%2C164074%2C164075%2C164076%2C164077%2C164078%2C164079%2C164080%2C164081%2C164082%2C164083%2C164084%2C164085%2C164086%2C164087%2C164088%2C164089%2C164090%2C164091%2C164092%2C164093%2C164094%2C162613%2C162614%2C162615%2C162616%2C162617%2C162618%2C162619%2C162620%2C162621%2C162622%2C162623%2C162624%2C162625%2C164095%2C164096%2C164097%2C164098%2C164099%2C164100%2C164101%2C164102%2C164103%2C164104%2C164105%2C164106%2C164107%2C162626%2C162627%2C162628%2C162629%2C162630%2C162631%2C162632%2C162633%2C162634%2C162635%2C162636%2C162637%2C164134%2C164108%2C164109%2C164110%2C164111%2C164112%2C164113%2C164114%2C164115%2C164116%2C164117%2C164118%2C164119%2C164120%2C164121%2C164122%2C164123%2C164124%2C164125%2C164126%2C164127%2C164128%2C164129%2C164130%2C164131%2C164132%2C164133%2C162639%2C162640%2C162641%2C162642%2C162643%2C162644%2C162645%2C162646%2C162647%2C162648%2C164136%2C164137%2C164138%2C164139%2C164140%2C164141%2C164142%2C164143%2C164144%2C164145%2C164146%2C164157%2C164147%2C164148%2C164149%2C164150%2C164151%2C164152%2C164153%2C164154%2C164155%2C164156%2C164158%2C164159%2C164160%2C164161%2C164162%2C164163%2C164164%2C164165%2C164166%2C164167%2C164168%2C164169%2C164170%2C162661%2C162649%2C162650%2C162651%2C162652%2C162653%2C162654%2C162655%2C162656%2C162657%2C162658%2C162659%2C162660%2C164171%2C164172%2C164173%2C164174%2C164175%2C164176%2C164177%2C164178%2C164179%2C164180%2C164181%2C164182%2C164183%2C164184%2C164185%2C164186%2C164187%2C164188%2C164189%2C164190%2C164191%2C164192%2C164193%2C164194%2C164195%2C164196%2C164197%2C164198%2C164199%2C164200%2C162662%2C162663%2C162664%2C162665%2C162666%2C162667%2C162668%2C162669%2C162670%2C162671%2C162672%2C164201%2C164202%2C164203%2C164204%2C164205%2C164206%2C164207%2C164208%2C164209%2C164210%2C164211%2C164212%2C164213%2C164214%2C164215%2C164216%2C164217%2C164218%2C164219%2C164220%2C164221%2C164222%2C164223%2C164224%2C164225%2C164226%2C164227%2C164228%2C164229%2C164230%2C164231%2C164232%2C164233%2C164234%2C164235%2C164236%2C164237%2C164238%2C164239%2C164240%2C164241%2C164242%2C164243%2C164244%2C164245%2C164246%2C164247%2C164248%2C164249%2C164250%2C164251%2C164252%2C162673%2C162674%2C162675%2C162676%2C162677%2C162678%2C162679%2C162680%2C162681%2C162682%2C162683%2C162684%2C162685%2C164253%2C164254%2C164255%2C164256%2C164257%2C164258%2C164259%2C164260%2C164261%2C164262%2C164263%2C164264%2C164265%2C164266%2C164267%2C164268%2C164269%2C164270%2C164271%2C164272%2C164273%2C164274%2C164275%2C164276%2C164277%2C164278%2C164279%2C164280%2C164281%2C164282%2C164283%2C164284%2C164285%2C164286%2C164287%2C164288%2C164289%2C164290%2C164316%2C164291%2C164292&outFields=*&outSR=102100"
+  },
+  {
+    "tipo": "peticion",
+    "metodo": "POST",
+    "url": "https://dhime.ideam.gov.co/server/rest/services/CNE/Estaciones/MapServer/0/query",
+    "recurso": "XHR",
+    "postData": "f=json&returnGeometry=true&spatialRel=esriSpatialRelIntersects&objectIds=164293%2C164294%2C164295%2C164296%2C164297%2C164298%2C164299%2C164300%2C164301%2C164302%2C164315%2C162686%2C164303%2C164304%2C164305%2C164306%2C164307%2C164308%2C164309%2C164310%2C164311%2C164312%2C164313%2C164314%2C164317%2C164318%2C164319%2C164320%2C164321%2C164322%2C164323%2C164324%2C164325%2C164326%2C164327%2C164328%2C162687%2C162688%2C162689%2C162690%2C162691%2C162692%2C162693%2C162694%2C162695%2C164696%2C164697%2C164329%2C164330%2C164331%2C164332%2C164333%2C164334%2C164335%2C164336%2C164337%2C164338%2C164339%2C164340%2C164341%2C164342%2C164343%2C164344%2C164345%2C164346%2C164347%2C164348%2C164349%2C164350%2C164351%2C164352%2C164353%2C164354%2C164355%2C164356%2C164357%2C164358%2C164359%2C164360%2C164361%2C164362%2C164363%2C164364%2C164365%2C164366%2C164367%2C164368%2C164369%2C164370%2C164371%2C164372%2C164373%2C164374%2C164375%2C164386%2C164698%2C164699%2C164700%2C164701%2C164702%2C164703%2C164704%2C164705%2C164706%2C164707%2C164708%2C164424%2C164376%2C164377%2C164378%2C164379%2C164380%2C164381%2C164382%2C164383%2C164384%2C164385%2C164387%2C164388%2C164389%2C164390%2C164391%2C164392%2C164393%2C164394%2C164395%2C164396%2C164397%2C164410%2C164399%2C164400%2C164401%2C164402%2C164403%2C164404%2C164405%2C164406%2C164407%2C164408%2C164409%2C164585%2C164411%2C164412%2C164413%2C164414%2C164415%2C164416%2C164417%2C164418%2C164419%2C164420%2C164421%2C164422%2C164423%2C164709%2C164710%2C164711%2C164712%2C164713%2C164714%2C164715%2C164716%2C164717%2C164718%2C164719%2C164425%2C164426%2C164427%2C164428%2C164429%2C164430%2C164431%2C164432%2C164433%2C164434%2C164435%2C164436%2C164437%2C164438%2C164439%2C164440%2C164441%2C164442%2C164443%2C164444%2C164445%2C164446%2C164447%2C164448%2C164449%2C164450%2C164451%2C164720%2C164721%2C164722%2C164723%2C164724%2C164725%2C164726%2C164727%2C164728%2C164729%2C164730%2C164731%2C164732%2C164452%2C164453%2C164454%2C164455%2C164456%2C164457%2C164458%2C164459%2C164460%2C164461%2C164462%2C164463%2C164464%2C164465%2C164466%2C164467%2C164468%2C164469%2C164470%2C164471%2C164472%2C164473%2C164474%2C164475%2C164476%2C164477%2C164478%2C164479%2C164480%2C164481%2C164482%2C164483%2C164484%2C164485%2C164486%2C164487%2C164733%2C164734%2C164735%2C164736%2C164737%2C164738%2C164739%2C164488%2C164489%2C164490%2C164491%2C164492%2C164493%2C164740%2C164741%2C164742%2C164743%2C164744%2C164745%2C164746%2C164747%2C164748%2C164749%2C164750%2C164751%2C164752%2C164494%2C164495%2C164496%2C164497%2C164498%2C164499%2C164500%2C164501%2C164502%2C164503%2C164504%2C164505%2C164506%2C164507%2C164508%2C164509%2C164510%2C164511%2C164512%2C164513%2C164514%2C164515%2C164516%2C164517%2C164518%2C164519%2C164520%2C164521%2C164522%2C164523%2C164524%2C164525%2C164526%2C164527%2C164528%2C164529%2C164530%2C164531%2C164532%2C164533%2C164534%2C164535%2C164536%2C164537%2C164538%2C164539%2C164540%2C164541%2C164542%2C164543%2C164544%2C164545%2C164546%2C164547%2C164548%2C164549%2C164550%2C164551%2C164552%2C164553%2C164554%2C164555%2C164556%2C164557%2C164558%2C164559%2C164753%2C164754%2C164755%2C164756%2C164757%2C164758%2C164759%2C164760%2C164761%2C164762%2C164763%2C164764%2C164560%2C164561%2C164562%2C164563%2C164564%2C164565%2C164566%2C164567%2C164568%2C164569%2C164570%2C164571%2C164572%2C164586%2C164573%2C164574%2C164575%2C164576%2C164577%2C164578%2C164579%2C164580%2C164581%2C164582%2C164583%2C164584%2C164587%2C164588%2C164589%2C164590%2C164591%2C164592%2C164593%2C164594%2C164595%2C164596%2C164597%2C164598%2C164599%2C164600%2C164601%2C164602%2C164603%2C164604%2C164605%2C164606%2C164607%2C164608%2C164609%2C164610%2C164611%2C164612%2C164613%2C164765%2C164766%2C164767%2C164768%2C164769%2C164770%2C164771%2C164772%2C164773%2C164774%2C164775%2C164776%2C164777%2C164778%2C164614%2C164615%2C164616%2C164617%2C164618%2C164619%2C164620%2C164621%2C164622%2C164623%2C164624%2C164625%2C164626%2C164627%2C164628%2C164629%2C164630%2C164631%2C164632%2C164633%2C164634%2C164635%2C164636%2C164637%2C164650%2C164638%2C164639%2C164640%2C164641%2C164642%2C164643%2C164644%2C164645%2C164646%2C164647%2C164648%2C164649%2C164651%2C164652%2C164653%2C164654%2C164655%2C164656%2C164657%2C164658%2C164659%2C164660%2C164661%2C164662%2C164663%2C164664%2C164779%2C164780%2C164781%2C164782%2C164783%2C164784%2C164785%2C164786%2C164787%2C164788%2C164789%2C164665%2C164666%2C164667%2C164668%2C164669%2C164670%2C164671%2C164672%2C164673%2C164674%2C164675%2C164676%2C164677%2C164678%2C164679%2C164680%2C164681%2C164682%2C164683%2C164684%2C164685%2C164686%2C164687%2C164688%2C164689%2C164690%2C164691%2C164692%2C164693%2C164694%2C164695%2C165096%2C165097%2C165098%2C165099%2C165100%2C165101%2C165102%2C165103%2C165104%2C165105%2C165106%2C165107%2C165108%2C165109%2C165110%2C165111%2C165112%2C165113%2C165114%2C165115%2C165116%2C165117%2C165118%2C165119%2C165120%2C165121%2C165122%2C165123%2C165124%2C165125%2C165126%2C165127%2C165128%2C165129%2C165130%2C165131%2C165132%2C165133%2C165134%2C165135%2C165136%2C165137%2C165138%2C165139%2C165140%2C165141%2C165142%2C165143%2C165144%2C165145%2C165146%2C165147%2C165148%2C165149%2C165150%2C165151%2C165152%2C165153%2C165154%2C165155%2C164790%2C165156%2C165157%2C165158%2C165159%2C165160%2C165161%2C165162%2C165163%2C165164%2C164791%2C164792%2C164793%2C164794%2C164795%2C164796%2C164797%2C164798%2C164799%2C164800%2C165165%2C165166%2C165167%2C165168%2C165169%2C165170%2C165171%2C165172%2C165173%2C165174%2C165175%2C165176%2C165177%2C165178%2C165179%2C165180%2C165181%2C165182%2C165183%2C165250%2C165184%2C165185%2C165186%2C165187%2C165188%2C165189%2C165190%2C165191%2C165192%2C165193%2C164801%2C164802%2C164803%2C164804%2C164805%2C164806%2C164807%2C164808%2C165251%2C165194%2C165195%2C165196%2C165197%2C165198%2C165199%2C165200%2C165201%2C165221%2C165202%2C165203%2C165204%2C165205%2C165206%2C165207%2C165208%2C165209%2C165210%2C165274%2C165211%2C165212%2C165213%2C165214%2C165215%2C165216%2C165217%2C165218%2C165219%2C165220%2C165222%2C165223%2C165224%2C165225%2C165226%2C165227%2C165228%2C165229%2C165230%2C164809%2C164810%2C164811%2C164812%2C164813%2C164814%2C164815%2C164816%2C164817%2C164818%2C164819%2C165231%2C165232%2C165233%2C165234%2C165235%2C165236%2C165237%2C165238%2C165239%2C165249%2C165240%2C165241%2C165242%2C165243%2C165244%2C165245%2C165246%2C165247%2C165248%2C165252%2C165253%2C165254%2C165255%2C165256%2C165257%2C165258%2C165259%2C165260%2C165261%2C165262%2C164820%2C164821%2C164822%2C164823%2C164824%2C164825%2C164826%2C164827%2C164828%2C164829%2C165263%2C165264%2C165265%2C165266%2C165267%2C165268%2C165269%2C165270%2C165271%2C165272%2C165273%2C165275%2C165276%2C165277%2C165278%2C165279%2C165280%2C165281%2C165282%2C165283%2C165442%2C165284%2C165285%2C165286%2C165287%2C165288%2C165289%2C165290%2C165291%2C165292%2C165293%2C165498%2C165294%2C165295%2C165296%2C165297%2C165298%2C165299%2C165300%2C165301%2C165302%2C165303%2C164830%2C164831%2C164832%2C164833%2C164834%2C164835%2C164836%2C164837%2C165304%2C165305%2C165306%2C165307%2C165308%2C165309%2C165310%2C165311%2C165312%2C165313%2C165314%2C165315%2C165316%2C165317%2C165318%2C165319%2C165320%2C165321%2C165331%2C165322%2C165323%2C165324%2C165325%2C165326%2C165327%2C165328%2C165329%2C165330%2C165332%2C165333%2C165334%2C165335%2C165336%2C165337%2C165338%2C165339%2C165340%2C165341%2C165342%2C165343%2C165344%2C165345%2C165346%2C165347%2C165348%2C165349%2C165350%2C165499%2C164838%2C164839%2C164840%2C164841%2C164842%2C164843%2C164844%2C164845%2C164846%2C164847%2C165351%2C165352%2C165353%2C165354%2C165355%2C165356%2C165357%2C165358%2C165359%2C165360%2C165361%2C165362%2C165363%2C165364%2C165365%2C165366%2C165367%2C165368%2C165369%2C165370%2C165371%2C165372%2C165373%2C165374%2C165375%2C165376%2C165377%2C165378%2C165379%2C165380%2C165381%2C165382%2C165383%2C165384%2C165385%2C165386%2C165387%2C165388%2C165389%2C165390%2C165391%2C165392%2C165393%2C165394%2C165395%2C165396%2C165397%2C165398%2C165399%2C165400%2C165401%2C165402%2C165403%2C165404%2C165405%2C165406%2C165407%2C165408%2C165409%2C165410%2C165411%2C165412%2C165413%2C165414%2C165415%2C165416%2C165417%2C165418%2C165419%2C165430%2C164848%2C164849%2C164850%2C164851%2C164852%2C164853%2C164854%2C164855%2C164856%2C164857%2C164858%2C165500%2C165420%2C165421%2C165422%2C165423%2C165424%2C165425%2C165426%2C165427%2C165428%2C165429%2C165431%2C165432%2C165433%2C165434%2C165435%2C165436%2C165437%2C165438%2C165439%2C165440%2C165441%2C165443%2C165444%2C165445%2C165446%2C165447%2C165448%2C165449%2C165450%2C165451%2C165452%2C165453%2C164859%2C164860%2C164861%2C164862%2C164863%2C164864%2C164865%2C164866%2C164867%2C164868%2C164869%2C165454%2C165455%2C165456%2C165457%2C165458%2C165459%2C165460%2C165461%2C165462%2C165463%2C165464%2C165465%2C165466%2C165467%2C165468%2C165469%2C165470%2C165471%2C165472%2C165473%2C165474%2C165475%2C165476%2C165477%2C165478%2C165479%2C165480%2C165481%2C165482%2C165483%2C165484%2C165485%2C165790%2C165486%2C165487%2C165488%2C165489%2C165490%2C165491%2C165492%2C165493%2C165494%2C165495%2C165496%2C165497%2C165501%2C165502%2C165503%2C165504%2C165505%2C165506%2C165507%2C165508&outFields=*&outSR=102100"
+  },
+  {
+    "tipo": "peticion",
+    "metodo": "POST",
+    "url": "https://dhime.ideam.gov.co/server/rest/services/CNE/Estaciones/MapServer/0/query",
+    "recurso": "XHR",
+    "postData": "f=json&returnGeometry=true&spatialRel=esriSpatialRelIntersects&objectIds=165509%2C165510%2C165511%2C164870%2C164871%2C164872%2C164873%2C164874%2C164875%2C164876%2C164877%2C164878%2C164879%2C164880%2C165512%2C165513%2C165514%2C165515%2C165516%2C165517%2C165518%2C165519%2C165520%2C165521%2C165522%2C165523%2C165524%2C165525%2C165526%2C165527%2C165528%2C165529%2C165530%2C165531%2C164881%2C165532%2C165533%2C165534%2C165535%2C165536%2C165537%2C165538%2C165539%2C165540%2C165541%2C165791%2C165542%2C165543%2C165544%2C165545%2C165546%2C165547%2C165548%2C165549%2C165550%2C165551%2C165552%2C165553%2C164882%2C164883%2C164884%2C164885%2C164886%2C164887%2C164888%2C164889%2C164890%2C164891%2C164892%2C165554%2C165555%2C165556%2C165557%2C165558%2C165559%2C165560%2C165561%2C165562%2C165563%2C165564%2C165565%2C165566%2C165567%2C165568%2C165569%2C165570%2C165571%2C165572%2C165573%2C165574%2C165575%2C165576%2C165577%2C165578%2C165579%2C165580%2C165581%2C165582%2C165583%2C165584%2C165585%2C165586%2C165587%2C165588%2C165589%2C165590%2C165591%2C165592%2C165593%2C165594%2C165595%2C164893%2C164894%2C164895%2C164896%2C164897%2C164898%2C164899%2C164900%2C164901%2C164902%2C164903%2C165596%2C165597%2C165598%2C165599%2C165600%2C165601%2C165602%2C165603%2C165604%2C165615%2C165605%2C165606%2C165607%2C165608%2C165609%2C165610%2C165611%2C165612%2C165613%2C165614%2C165616%2C165617%2C165618%2C165619%2C165620%2C165621%2C165622%2C165623%2C165624%2C165625%2C164904%2C164905%2C164906%2C164907%2C164908%2C164909%2C164910%2C164911%2C164912%2C164913%2C164914%2C165626%2C165627%2C165628%2C165629%2C165630%2C165631%2C165632%2C165633%2C165634%2C165653%2C165635%2C165636%2C165637%2C165638%2C165639%2C165640%2C165641%2C165642%2C165643%2C165644%2C165654%2C165645%2C165646%2C165647%2C165648%2C165649%2C165650%2C165651%2C165652%2C165655%2C165656%2C165657%2C165658%2C165659%2C165660%2C165661%2C165662%2C165663%2C165674%2C165664%2C165665%2C165666%2C165667%2C165668%2C165669%2C165670%2C165671%2C165672%2C165673%2C164915%2C164916%2C164917%2C164918%2C164919%2C164920%2C164921%2C164922%2C164923%2C164924%2C164925%2C165675%2C165676%2C165677%2C165678%2C165679%2C165680%2C165681%2C165682%2C165683%2C165684%2C165764%2C165685%2C165686%2C165687%2C165688%2C165689%2C165690%2C165691%2C165692%2C165693%2C165694%2C164926%2C164927%2C164928%2C164929%2C164930%2C164931%2C164932%2C164933%2C164934%2C164935%2C165695%2C165696%2C165697%2C165698%2C165699%2C165700%2C165701%2C165702%2C165703%2C165704%2C165705%2C165706%2C165707%2C165708%2C165709%2C165710%2C165711%2C165712%2C165713%2C165714%2C165715%2C165716%2C165717%2C165718%2C165765%2C165719%2C165720%2C165721%2C165722%2C165723%2C164936%2C164937%2C165724%2C165725%2C165726%2C165727%2C164938%2C165728%2C165729%2C165730%2C165731%2C165732%2C165733%2C165734%2C165735%2C165736%2C165737%2C165738%2C165739%2C165740%2C164939%2C164940%2C164941%2C164942%2C164943%2C164944%2C164945%2C164946%2C164947%2C164948%2C164949%2C164950%2C165741%2C165742%2C165743%2C165744%2C165745%2C165746%2C165747%2C165748%2C165749%2C165750%2C165751%2C165752%2C165753%2C165754%2C165755%2C165756%2C165757%2C165758%2C165759%2C165760%2C165761%2C165762%2C165763%2C165766%2C165767%2C165768%2C165769%2C165770%2C165771%2C165772%2C165773%2C165774%2C165775%2C165776%2C165777%2C164951%2C164952%2C164953%2C164954%2C164955%2C164956%2C164957%2C164958%2C164959%2C164960%2C164961%2C164962%2C165778%2C165779%2C165780%2C165781%2C165782%2C165783%2C165784%2C165785%2C165786%2C165787%2C165788%2C165789%2C165792%2C165793%2C165794%2C165795%2C165796%2C165797%2C165798%2C165799%2C165800%2C165801%2C165802%2C165803%2C165804%2C165805%2C165806%2C165807%2C165808%2C165809%2C165810%2C165811%2C165812%2C165813%2C165814%2C165815%2C165816%2C165817%2C165818%2C165819%2C165820%2C165821%2C165822%2C165823%2C165824%2C165825%2C165826%2C165827%2C165828%2C165829%2C165830%2C165831%2C165832%2C165833%2C165834%2C165835%2C165836%2C165837%2C165838%2C165839%2C165840%2C165850%2C164963%2C164964%2C164965%2C164966%2C164967%2C164968%2C164969%2C164970%2C164971%2C164972%2C165841%2C165842%2C165843%2C165844%2C165845%2C165846%2C165847%2C165848%2C165849%2C165851%2C165852%2C165853%2C165854%2C165855%2C165856%2C165857%2C165858%2C165859%2C165860%2C165861%2C165862%2C165863%2C165864%2C165865%2C165866%2C165867%2C165868%2C165869%2C165870%2C165871%2C165872%2C165873%2C165874%2C165875%2C166043%2C165876%2C165877%2C165878%2C165879%2C165880%2C165881%2C165882%2C165883%2C165884%2C165885%2C165886%2C166044%2C164973%2C164974%2C164975%2C164976%2C164977%2C164978%2C164979%2C164980%2C164981%2C164982%2C164983%2C164984%2C165887%2C165888%2C165889%2C165890%2C165891%2C165892%2C165893%2C165894%2C165895%2C165896%2C165897%2C165898%2C165899%2C165900%2C165901%2C165902%2C165903%2C165904%2C165905%2C165906%2C165907%2C165908%2C165909%2C165910%2C165911%2C165912%2C165913%2C165914%2C165915%2C165916%2C165917%2C165918%2C165919%2C165920%2C165921%2C165922%2C165923%2C165924%2C165925%2C165926%2C165927%2C165928%2C165929%2C165930%2C165931%2C165932%2C165933%2C165934%2C165935%2C165936%2C165937%2C165938%2C165939%2C165940%2C165941%2C165942%2C165943%2C165944%2C165945%2C165946%2C164985%2C164986%2C164987%2C164988%2C164989%2C164990%2C164991%2C164992%2C164993%2C164994%2C164995%2C164996%2C165947%2C165948%2C165949%2C165950%2C165951%2C165952%2C165953%2C165954%2C165955%2C165956%2C165957%2C165958%2C165959%2C165960%2C165961%2C165962%2C165963%2C165964%2C165965%2C165966%2C165967%2C165968%2C165969%2C165970%2C165971%2C165972%2C165973%2C165974%2C165975%2C165976%2C165977%2C165978%2C165979%2C165980%2C165981%2C165982%2C165983%2C165984%2C165985%2C165986%2C165987%2C165988%2C165989%2C165990%2C165991%2C165992%2C165993%2C165994%2C165995%2C165996%2C165997%2C165998%2C165999%2C166000%2C166001%2C166002%2C166003%2C166004%2C166005%2C166006%2C166007%2C166008%2C166009%2C166010%2C166011%2C166012%2C166013%2C166014%2C166015%2C166016%2C166017%2C166018%2C166019%2C166020%2C166021%2C166022%2C166023%2C166024%2C166025%2C166026%2C166027%2C166028%2C166029%2C166030%2C164997%2C164998%2C164999%2C165000%2C165001%2C165002%2C165003%2C165004%2C165005%2C165006%2C165007%2C165008%2C166031%2C166032%2C166033%2C166034%2C166035%2C166036%2C166037%2C166038%2C166039%2C166040%2C166041%2C166042%2C166045%2C166046%2C166047%2C166048%2C166049%2C166050%2C166051%2C166052%2C166053%2C166054%2C166055%2C166056%2C166057%2C166058%2C166059%2C166060%2C166061%2C166062%2C166063%2C166064%2C166065%2C166066%2C166067%2C166068%2C166069%2C166070%2C166071%2C166072%2C166073%2C166074%2C166075%2C165009%2C165010%2C165011%2C165012%2C165013%2C165014%2C165015%2C165016%2C165017%2C166096%2C166076%2C166077%2C166078%2C166079%2C166080%2C166081%2C166082%2C166083%2C166084%2C166085%2C166086%2C166087%2C166088%2C166089%2C166090%2C166091%2C166092%2C166093%2C166094%2C166095%2C165018%2C165019%2C165020%2C165021%2C165022%2C165023%2C165024%2C165025%2C165026%2C166097%2C166098%2C166099%2C166100%2C166101%2C166102%2C166103%2C166104%2C166105%2C166106%2C166107%2C166108%2C166109%2C166110%2C166111%2C166112%2C166113%2C166114%2C166115%2C166116%2C166117%2C166118%2C166119%2C166120%2C166121%2C166122%2C166123%2C166124%2C166125%2C166126%2C166127%2C166128%2C166129%2C166130%2C166131%2C166132%2C166133%2C166134%2C166135%2C166136%2C166137%2C166138%2C166139%2C166140%2C166141%2C166142%2C166143%2C166144%2C166145%2C165027%2C165028%2C165029%2C165030%2C165031%2C165032%2C165033%2C165034%2C165035%2C165036%2C165037%2C166146%2C166147%2C166148%2C166149%2C166150%2C166151%2C166152%2C166153%2C166154%2C166163%2C166155%2C166156%2C166157%2C166158%2C166159%2C166160%2C166161%2C166162%2C166164%2C166165%2C166166%2C166167%2C166168%2C166169%2C166170%2C166171%2C166172%2C166173%2C166174%2C166175%2C166176%2C166177%2C166178%2C166179%2C166180%2C166181%2C166182%2C166183%2C166184%2C166185%2C166186%2C166187%2C166188%2C166189%2C166190%2C166191%2C166192%2C166193%2C166194%2C166195%2C165038%2C165039%2C165040%2C165041%2C165042%2C165043%2C165044%2C165045%2C165046%2C165047%2C165048%2C166196%2C166197%2C166198%2C166199%2C166200%2C166201%2C166202%2C166203%2C166204%2C166205%2C166206%2C166207%2C166208%2C166209%2C166210%2C166211%2C166212%2C166213%2C166214%2C166215%2C166216%2C166217%2C166218%2C166219%2C165049%2C165050%2C165051%2C165052%2C165053%2C165054%2C165055%2C166220%2C166221%2C166222%2C166223%2C166224%2C166225%2C166226%2C166227%2C166228%2C166229%2C166230%2C166231%2C166232%2C166233%2C166234%2C166235%2C166236%2C166237%2C166238%2C166239%2C166240%2C166241%2C166242%2C166243%2C164398%2C162638%2C160426&outFields=*&outSR=102100"
+  },
+  {
+    "tipo": "respuesta",
+    "url": "https://atencionciudadano.ideam.gov.co/jimu.js/loaderplugins/jquery-loader.js?wab_dv=2.5",
+    "estado": 200,
+    "mimeType": "application/javascript"
+  },
+  {
+    "tipo": "peticion",
+    "metodo": "GET",
+    "url": "https://atencionciudadano.ideam.gov.co/lib/jquery-1.10.2.min.js?wab_dv=2.5",
+    "recurso": "Script",
+    "postData": ""
+  },
+  {
+    "tipo": "respuesta",
+    "url": "https://atencionciudadano.ideam.gov.co/lib/jquery-ui.min.js?wab_dv=2.5",
+    "estado": 200,
+    "mimeType": "application/javascript"
+  },
+  {
+    "tipo": "respuesta",
+    "url": "https://atencionciudadano.ideam.gov.co/lib/jquery-1.10.2.min.js?wab_dv=2.5",
+    "estado": 200,
+    "mimeType": "application/javascript"
+  },
+  {
+    "tipo": "respuesta",
+    "url": "https://dhime.ideam.gov.co/server/rest/services/CNE/Estaciones/MapServer/0/query",
+    "estado": 200,
+    "mimeType": "application/json"
+  },
+  {
+    "tipo": "respuesta",
+    "url": "https://dhime.ideam.gov.co/server/rest/services/CNE/Estaciones/MapServer/0/query",
+    "estado": 200,
+    "mimeType": "application/json"
+  },
+  {
+    "tipo": "respuesta",
+    "url": "https://dhime.ideam.gov.co/server/rest/services/CNE/Estaciones/MapServer/0/query",
+    "estado": 200,
+    "mimeType": "application/json"
+  },
+  {
+    "tipo": "respuesta",
+    "url": "https://dhime.ideam.gov.co/server/rest/services/CNE/Estaciones/MapServer/0/query",
+    "estado": 200,
+    "mimeType": "application/json"
+  },
+  {
+    "tipo": "peticion",
+    "metodo": "GET",
+    "url": "https://dhime.ideam.gov.co/server/rest/services/CNE/Estaciones/MapServer/0/query?f=json&returnIdsOnly=true&where=1%3D1&returnGeometry=true&spatialRel=esriSpatialRelIntersects&outFields=*&outSR=102100",
+    "recurso": "XHR",
+    "postData": ""
+  },
+  {
+    "tipo": "peticion",
+    "metodo": "OPTIONS",
+    "url": "https://modulopersonalizado.ideam.gov.co/DhimeServicePortal/api/PortalDescargas/obtenerVariables",
+    "recurso": "Other",
+    "postData": ""
+  },
+  {
+    "tipo": "peticion",
+    "metodo": "GET",
+    "url": "https://modulopersonalizado.ideam.gov.co/DhimeServicePortal/api/PortalDescargas/obtenerVariables",
+    "recurso": "XHR",
+    "postData": ""
+  },
+  {
+    "tipo": "respuesta",
+    "url": "https://modulopersonalizado.ideam.gov.co/DhimeServicePortal/api/PortalDescargas/obtenerVariables",
+    "estado": 200,
+    "mimeType": ""
+  },
+  {
+    "tipo": "peticion",
+    "metodo": "GET",
+    "url": "https://dhime.ideam.gov.co/server/rest/services/CNE/Estaciones/MapServer/0/query?f=json&where=1%3D1&returnGeometry=false&spatialRel=esriSpatialRelIntersects&outFields=iddepartamento&returnDistinctValues=true&orderByFields=iddepartamento%20ASC&outSR=102100",
+    "recurso": "XHR",
+    "postData": ""
+  },
+  {
+    "tipo": "peticion",
+    "metodo": "GET",
+    "url": "https://dhime.ideam.gov.co/server/rest/services/CNE/Estaciones/MapServer/0/query?f=json&where=%201%3D1%20&returnGeometry=false&spatialRel=esriSpatialRelIntersects&outFields=idmunicipio&returnDistinctValues=true&orderByFields=idmunicipio%20ASC&outSR=102100",
+    "recurso": "XHR",
+    "postData": ""
+  },
+  {
+    "tipo": "peticion",
+    "metodo": "GET",
+    "url": "https://dhime.ideam.gov.co/server/rest/services/CNE/Estaciones/MapServer/0/query?f=json&where=1%3D1&returnGeometry=false&spatialRel=esriSpatialRelIntersects&outFields=idestadoestaciontm&returnDistinctValues=true&orderByFields=idestadoestaciontm%20ASC&outSR=102100",
+    "recurso": "XHR",
+    "postData": ""
+  },
+  {
+    "tipo": "respuesta",
+    "url": "https://modulopersonalizado.ideam.gov.co/DhimeServicePortal/api/PortalDescargas/obtenerVariables",
+    "estado": 200,
+    "mimeType": "application/json"
+  },
+  {
+    "tipo": "respuesta",
+    "url": "https://dhime.ideam.gov.co/server/rest/services/CNE/Estaciones/MapServer/0/query",
+    "estado": 200,
+    "mimeType": "application/json"
+  },
+  {
+    "tipo": "respuesta",
+    "url": "https://dhime.ideam.gov.co/server/rest/services/CNE/Estaciones/MapServer/0/query",
+    "estado": 200,
+    "mimeType": "application/json"
+  },
+  {
+    "tipo": "respuesta",
+    "url": "https://dhime.ideam.gov.co/server/rest/services/CNE/Estaciones/MapServer/0/query",
+    "estado": 200,
+    "mimeType": "application/json"
+  },
+  {
+    "tipo": "respuesta",
+    "url": "https://dhime.ideam.gov.co/server/rest/services/CNE/Estaciones/MapServer/0/query",
+    "estado": 200,
+    "mimeType": "application/json"
+  },
+  {
+    "tipo": "respuesta",
+    "url": "https://dhime.ideam.gov.co/server/rest/services/CNE/Estaciones/MapServer/0/query?f=json&returnIdsOnly=true&where=1%3D1&returnGeometry=true&spatialRel=esriSpatialRelIntersects&outFields=*&outSR=102100",
+    "estado": 200,
+    "mimeType": "application/json"
+  },
+  {
+    "tipo": "respuesta",
+    "url": "https://dhime.ideam.gov.co/server/rest/services/CNE/Estaciones/MapServer/0/query?f=json&where=1%3D1&returnGeometry=false&spatialRel=esriSpatialRelIntersects&outFields=iddepartamento&returnDistinctValues=true&orderByFields=iddepartamento%20ASC&outSR=102100",
+    "estado": 200,
+    "mimeType": "application/json"
+  },
+  {
+    "tipo": "respuesta",
+    "url": "https://dhime.ideam.gov.co/server/rest/services/CNE/Estaciones/MapServer/0/query",
+    "estado": 200,
+    "mimeType": "application/json"
+  },
+  {
+    "tipo": "respuesta",
+    "url": "https://dhime.ideam.gov.co/server/rest/services/CNE/Estaciones/MapServer/0/query?f=json&where=%201%3D1%20&returnGeometry=false&spatialRel=esriSpatialRelIntersects&outFields=idmunicipio&returnDistinctValues=true&orderByFields=idmunicipio%20ASC&outSR=102100",
+    "estado": 200,
+    "mimeType": "application/json"
+  },
+  {
+    "tipo": "peticion",
+    "metodo": "GET",
+    "url": "https://dhime.ideam.gov.co/server/rest/services/CNE/Estaciones/MapServer/0/query?f=json&where=%201%3D1%20&returnGeometry=false&spatialRel=esriSpatialRelIntersects&outFields=nombre%2Cidestacion%2Ciddepartamento&returnDistinctValues=true&orderByFields=nombre%20ASC&outSR=102100",
+    "recurso": "XHR",
+    "postData": ""
+  },
+  {
+    "tipo": "respuesta",
+    "url": "https://dhime.ideam.gov.co/server/rest/services/CNE/Estaciones/MapServer/0/query",
+    "estado": 200,
+    "mimeType": "application/json"
+  },
+  {
+    "tipo": "respuesta",
+    "url": "https://dhime.ideam.gov.co/server/rest/services/CNE/Estaciones/MapServer/0/query?f=json&where=1%3D1&returnGeometry=false&spatialRel=esriSpatialRelIntersects&outFields=idestadoestaciontm&returnDistinctValues=true&orderByFields=idestadoestaciontm%20ASC&outSR=102100",
+    "estado": 200,
+    "mimeType": "application/json"
+  },
+  {
+    "tipo": "respuesta",
+    "url": "https://dhime.ideam.gov.co/server/rest/services/CNE/Estaciones/MapServer/0/query?f=json&where=%201%3D1%20&returnGeometry=false&spatialRel=esriSpatialRelIntersects&outFields=nombre%2Cidestacion%2Ciddepartamento&returnDistinctValues=true&orderByFields=nombre%20ASC&outSR=102100",
+    "estado": 200,
+    "mimeType": "application/json"
+  },
+  {
+    "tipo": "peticion",
+    "metodo": "GET",
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer?f=json",
+    "recurso": "XHR",
+    "postData": ""
+  },
+  {
+    "tipo": "respuesta",
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer?f=json",
+    "estado": 200,
+    "mimeType": "application/json"
+  },
+  {
+    "tipo": "peticion",
+    "metodo": "GET",
+    "url": "https://dhime.ideam.gov.co/server/rest/services/CNE/Estaciones/MapServer/5/query?f=json&where=idparametro%20%3D%20%27PRECIPITACION%27&returnGeometry=false&spatialRel=esriSpatialRelIntersects&outFields=*&orderByFields=descripcion%20ASC",
+    "recurso": "XHR",
+    "postData": ""
+  },
+  {
+    "tipo": "respuesta",
+    "url": "https://dhime.ideam.gov.co/server/rest/services/CNE/Estaciones/MapServer/5/query?f=json&where=idparametro%20%3D%20%27PRECIPITACION%27&returnGeometry=false&spatialRel=esriSpatialRelIntersects&outFields=*&orderByFields=descripcion%20ASC",
+    "estado": 200,
+    "mimeType": "application/json"
+  },
+  {
+    "tipo": "peticion",
+    "metodo": "GET",
+    "url": "https://modulopersonalizado.ideam.gov.co/DhimeServicePortal/api/GestionDatos/ConsultarInformacionSeriesTiempoGD?idparametro=PRECIPITACION",
+    "recurso": "XHR",
+    "postData": ""
+  },
+  {
+    "tipo": "peticion",
+    "metodo": "OPTIONS",
+    "url": "https://modulopersonalizado.ideam.gov.co/DhimeServicePortal/api/GestionDatos/ConsultarInformacionSeriesTiempoGD?idparametro=PRECIPITACION",
+    "recurso": "Other",
+    "postData": ""
+  },
+  {
+    "tipo": "respuesta",
+    "url": "https://modulopersonalizado.ideam.gov.co/DhimeServicePortal/api/GestionDatos/ConsultarInformacionSeriesTiempoGD?idparametro=PRECIPITACION",
+    "estado": 200,
+    "mimeType": ""
+  },
+  {
+    "tipo": "respuesta",
+    "url": "https://modulopersonalizado.ideam.gov.co/DhimeServicePortal/api/GestionDatos/ConsultarInformacionSeriesTiempoGD?idparametro=PRECIPITACION",
+    "estado": 200,
+    "mimeType": "application/json"
+  }
+]

@@ -1,0 +1,72 @@
+=== PROMPT ===
+
+Eres un experto en productos agrícolas de los mercados de Colombia. Te muestro 10 recortes en alta
+resolución de una foto de un puesto o bodega. Un primer análisis propuso un producto para cada recorte, pero puede
+estar equivocado entre productos parecidos. Tu tarea es VERIFICAR cada recorte comparando lo que ves con las fichas.
+
+Las imágenes vienen en orden: la primera es el Recorte 1, la segunda el Recorte 2, y así sucesivamente.
+
+- Recorte 1: se detectó como "habichuela". Candidatos: habichuela, fríjol verde, arveja verde.
+- Recorte 2: se detectó como "plátano". Candidatos: plátano, banano.
+- Recorte 3: se detectó como "calabacín". Candidatos: calabacín, pepino cohombro, aguacate.
+- Recorte 4: se detectó como "remolacha". Candidatos: remolacha, cebolla cabezona roja, papa sabanera.
+- Recorte 5: se detectó como "pepino de rellenar". Candidatos: pepino de rellenar, pepino cohombro, pimentón.
+- Recorte 6: se detectó como "tomate". Candidatos: tomate, tomate de árbol, manzana, pimentón, uchuva.
+- Recorte 7: se detectó como "ají". Candidatos: ají, pimentón.
+- Recorte 8: se detectó como "papa criolla". Candidatos: papa criolla, uchuva, papa pastusa, huevo.
+- Recorte 9: se detectó como "habichuela". Candidatos: habichuela, fríjol verde, arveja verde.
+- Recorte 10: se detectó como "zanahoria". Candidatos: zanahoria, arracacha.
+
+## FICHAS DE LOS CANDIDATOS
+- HABICHUELA (verdura): vainas verdes delgadas y largas. CLAVE: vainas delgadas, lisas y redondeadas, sin granos marcados. No confundir: fríjol verde → el fríjol verde tiene vainas más anchas y abultadas por los granos; arveja verde → la arveja tiene vainas más cortas, gruesas y curvas.
+- FRÍJOL VERDE (legumbre): vainas verdes o amarillentas, a veces moteadas. CLAVE: vainas anchas y abultadas por los granos de adentro. No confundir: habichuela → la habichuela es delgada, lisa y sin granos marcados.
+- ARVEJA VERDE (legumbre): vainas cortas y curvas, verde claro, o granos verdes redondos sueltos. CLAVE: vaina corta, gruesa y curva. No confundir: habichuela → la habichuela es larga y delgada.
+- PLÁTANO (fruta): grande, de 20 a 30 cm, grueso y con aristas. CLAVE: verde (plátano verde) o amarillo con manchas negras (plátano maduro); más grueso y anguloso que el banano. No confundir: banano → el banano es más pequeño, delgado y curvo.
+- BANANO (fruta): alargado y curvo, de 15 a 20 cm, amarillo o verde. CLAVE: curvo, de cáscara lisa, en manos o racimos. No confundir: plátano → el plátano es más grande, grueso y anguloso; curuba → la curuba es recta, de extremos redondeados y piel aterciopelada.
+- CALABACÍN (verdura): alargado, de 15 a 25 cm, verde oscuro con pintas claras, o amarillo. CLAVE: piel lisa y un tallo grueso en un extremo. No confundir: pepino cohombro → el pepino es más uniforme, sin tallo grueso.
+- PEPINO COHOMBRO (verdura): alargado y cilíndrico, de 15 a 25 cm, verde oscuro. CLAVE: piel lisa y firme, verde oscura, a veces con rayas claras. No confundir: curuba → la curuba es más corta, verde clara y aterciopelada; calabacín → el calabacín tiene pintas claras y un tallo grueso en un extremo; pepino de rellenar → el pepino de rellenar es corto, verde claro y con espinitas blandas.
+- AGUACATE (fruta): ovalado o en forma de pera, verde oscuro a casi negro. CLAVE: piel gruesa: rugosa (hass) o lisa y opaca (papelillo). No confundir: mango → el mango tiene piel lisa y brillante, y colores amarillo o rojo; berenjena → la berenjena es morada brillante con cáliz verde.
+- REMOLACHA (verdura): redonda, de 6 a 10 cm, morada o roja muy oscura. CLAVE: piel opaca, a veces con raíz delgada o tallos rojizos. No confundir: cebolla cabezona roja → la cebolla tiene capas de piel de papel.
+- CEBOLLA CABEZONA ROJA (verdura): bulbo redondo, morado o rojo. CLAVE: cubierta de capas de piel seca como papel, morada. No confundir: remolacha → la remolacha es de piel opaca, sin capas de papel, con raíz o tallos rojizos.
+- PAPA SABANERA (tubérculo): ovalada, mediana, morada oscura. CLAVE: piel morada oscura con ojos. No confundir: papa pastusa → la papa pastusa es crema con manchas rosadas.
+- PEPINO DE RELLENAR (verdura): pequeño y ovalado, de 5 a 10 cm, verde claro. CLAVE: verde claro, hueco por dentro, con espinitas blandas en la piel. No confundir: pepino cohombro → el pepino cohombro es largo, verde oscuro y liso.
+- PIMENTÓN (verdura): en forma de campana o irregular, con 3 o 4 lóbulos, rojo, verde o amarillo. CLAVE: brillante, con lóbulos y un tallo verde grueso. No confundir: tomate → el tomate es redondo y liso, sin lóbulos.
+- TOMATE (verdura): redondo u ovalado, de 5 a 8 cm, rojo, naranja o verde. CLAVE: piel delgada, lisa y brillante, con una estrella verde (cáliz) arriba. No confundir: tomate de árbol → el tomate de árbol tiene forma de huevo con punta y un palito largo; manzana → la manzana tiene piel cerosa y un hundimiento con palito, sin estrella verde; pimentón → el pimentón es más irregular, con lóbulos, y hueco.
+- TOMATE DE ÁRBOL (fruta): en forma de huevo con punta, de 5 a 8 cm, rojo, naranja o amarillo, a veces con rayas oscuras finas. CLAVE: forma de huevo alargado, piel lisa y brillante y un palito largo. No confundir: lulo → el lulo es redondo y de piel opaca con pelusa; mango → el mango es más grande y no tiene el palito largo; tomate → el tomate es redondo, con una estrella verde (cáliz) arriba.
+- MANZANA (fruta): redonda, de 6 a 8 cm, roja, verde o amarilla, a veces con rayas. CLAVE: piel lisa, brillante y cerosa, con un hundimiento arriba donde sale el palito. No confundir: durazno → el durazno tiene piel aterciopelada (opaca) y un surco lateral; pera → la pera es angosta arriba y ancha abajo, en forma de gota; tomate → el tomate tiene una estrella verde (cáliz) arriba y piel más delgada.
+- UCHUVA (fruta): bolita de 1,5 a 2 cm, naranja brillante. CLAVE: muchas veces dentro de un capacho (cubierta delgada como papel, beige o café). No confundir: tomate → el tomate cherry es rojo y no tiene capacho; papa criolla → la papa criolla es amarilla opaca, con tierra y ojos.
+- AJÍ (verdura): pequeño y alargado, rojo, verde o amarillo. CLAVE: pequeño, puntiagudo y brillante. No confundir: pimentón → el pimentón es mucho más grande y tiene lóbulos.
+- PAPA CRIOLLA (tubérculo): pequeña y redonda, de 2 a 4 cm, amarilla intensa. CLAVE: pequeña, amarilla, con piel muy delgada y a veces con tierra. No confundir: uchuva → la uchuva es naranja brillante, lisa y suele tener capacho; papa pastusa → la papa pastusa es más grande y no es amarilla intensa.
+- PAPA PASTUSA (tubérculo): ovalada, de 6 a 12 cm, crema o amarilla con manchas rosadas o rojizas. CLAVE: piel con ojos (hundimientos), a menudo con tierra. No confundir: papa criolla → la papa criolla es pequeña y amarilla intensa; papa sabanera → la papa sabanera tiene piel morada oscura.
+- HUEVO (granja): óvalos blancos o café rojizos, todos de tamaño parecido. CLAVE: forma de óvalo perfecto, cáscara lisa y mate, normalmente en cubetas o panales de cartón. No confundir: limón → el limón es verde o amarillo, con poros y una puntica; papa criolla → la papa criolla es amarilla, irregular y con tierra.
+- ZANAHORIA (verdura): alargada y cónica, naranja. CLAVE: raíz naranja en forma de cono.
+- ARRACACHA (tubérculo): raíces gruesas y cortas, crema o amarillas. CLAVE: forma irregular, como dedos gruesos unidos. No confundir: yuca → la yuca es larga, de piel café gruesa como corteza; zanahoria → la zanahoria es naranja y cónica.
+
+## LO QUE NO ES UN PRODUCTO
+Papel de seda o forros de colores (morados, rosados, blancos) dentro de las canastas, bolsas plásticas, mallas, costales vacíos, canastas, cajas, cubetas o panales vacíos, estantes, etiquetas, carteles y precios NO son productos. Si un producto está tapado y no se ve qué es, NO lo reportes: no adivines por el envase.
+
+## CÓMO DECIDIR
+Para cada recorte, mira de cerca la textura de la piel (opaca, brillante, aterciopelada, con pelusa, con poros),
+la forma y los rasgos especiales, y compáralos con el rasgo CLAVE de cada candidato.
+- Si el recorte muestra un producto distinto a todos los candidatos y estás seguro, puedes dar otro nombre común.
+- Si lo que se ve no es un producto (papel, forro, bolsa, canasta) o no se distingue qué hay, responde "no_es_producto".
+
+Devuelve ÚNICAMENTE un arreglo JSON válido, sin Markdown, con un elemento por recorte:
+[
+  {"recorte": 1, "objeto": "durazno", "confianza": 0.9, "razon": "piel aterciopelada y surco lateral, no lisa como el mango"}
+]
+
+
+=== RESPUESTA ===
+[
+  {"recorte": 1, "objeto": "fríjol verde", "confianza": 0.85, "razon": "vainas gruesas, aplanadas/abultadas con tonos rojizos/morados claros sobre una base, típicas de fríjol verde desgranable o en vaina, más anchas que la habichuela delgada"},
+  {"recorte": 2, "objeto": "plátano", "confianza": 0.95, "razon": "frutos muy gruesos, grandes y angulosos con aristas marcadas y extremos cónicos, correspondientes a plátano maduro/hartón"},
+  {"recorte": 3, "objeto": "calabacín", "confianza": 0.95, "razon": "alargados con tallo verde grueso y visible en el extremo, piel verde oscura con motas claras"},
+  {"recorte": 4, "objeto": "remolacha", "confianza": 0.9, "razon": "cuerpo globular morado oscuro rojizo con piel opaca y restos de raíces/tallos"},
+  {"recorte": 5, "objeto": "pepino de rellenar", "confianza": 0.85, "razon": "frutos verde claro, huecos, cónicos y alargados con textura irregular, típicos de pepino de rellenar (o pimentón verde alargado)"},
+  {"recorte": 6, "objeto": "tomate", "confianza": 0.95, "razon": "frutos redondos, lisos y brillantes de color rojo y anaranjado"},
+  {"recorte": 7, "objeto": "ají", "confianza": 0.85, "razon": "frutos alargados, cónicos y puntiagudos de color rojo y verde amarillento en canastilla"},
+  {"recorte": 8, "objeto": "papa criolla", "confianza": 0.95, "razon": "tubérculos pequeños, redondos y de color amarillo dorado con piel fina y rastros de tierra"},
+  {"recorte": 9, "objeto": "habichuela", "confianza": 0.95, "razon": "abundantes vainas verdes, muy delgadas, largas y cilíndricas"},
+  {"recorte": 10, "objeto": "zanahoria", "confianza": 0.95, "razon": "raíces gruesas, alargadas y cónicas de color naranja brillante"}
+]

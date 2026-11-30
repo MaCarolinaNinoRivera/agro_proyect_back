@@ -1,0 +1,22 @@
+# Lo que NO debe copiarse a la imagen
+venv/
+.venv/
+__pycache__/
+**/__pycache__/
+*.pyc
+.pytest_cache/
+.git/
+.gitignore
+.vscode/
+.idea/
+.DS_Store
+
+# Secretos: se inyectan al ejecutar, nunca dentro de la imagen
+.env
+.env.*
+
+# Pesos de modelos y archivos temporales (se descargan o generan en el contenedor)
+*.pt
+temp_*
+tests/
+Dockerfile*

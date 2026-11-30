@@ -1,0 +1,1032 @@
+{
+  "paneles": [
+    {
+      "campos": [
+        {
+          "id": "Estandar",
+          "nombre": "series",
+          "opciones": [],
+          "tag": "INPUT",
+          "texto": "",
+          "tipo": "radio",
+          "valor": " ",
+          "visible": true
+        },
+        {
+          "id": "Especial",
+          "nombre": "series",
+          "opciones": [],
+          "tag": "INPUT",
+          "texto": "",
+          "tipo": "radio",
+          "valor": " ",
+          "visible": true
+        },
+        {
+          "id": "Parametro",
+          "nombre": "",
+          "opciones": [
+            {
+              "texto": "Seleccione Variable...",
+              "valor": "seleccione"
+            },
+            {
+              "texto": "Altura de la base de la nube",
+              "valor": "ALTURA"
+            },
+            {
+              "texto": "Ángulo de elevación de la nube",
+              "valor": "ANG ELEVACION"
+            },
+            {
+              "texto": "Brillo solar",
+              "valor": "BRILLO SOLAR"
+            },
+            {
+              "texto": "Caudal",
+              "valor": "CAUDAL"
+            },
+            {
+              "texto": "Clasificación de la nube",
+              "valor": "TIPO NUBOSIDAD"
+            },
+            {
+              "texto": "Concentración media de sedimentos",
+              "valor": "CM"
+            },
+            {
+              "texto": "Concentración superficial de sedimentos",
+              "valor": "CS"
+            },
+            {
+              "texto": "Dirección del viento",
+              "valor": "DIR VIENTO"
+            },
+            {
+              "texto": "Dirección nube convectiva",
+              "valor": "DIR NUBOSIDAD"
+            },
+            {
+              "texto": "Estado suelo",
+              "valor": "ESTADO SUELO"
+            },
+            {
+              "texto": "Evaporación",
+              "valor": "EVAPORACION"
+            },
+            {
+              "texto": "Fenómenos atmosféricos",
+              "valor": "FEN ATMOS"
+            },
+            {
+              "texto": "Humedad del suelo",
+              "valor": "HUM SUELO"
+            },
+            {
+              "texto": "Humedad relativa",
+              "valor": "HUM RELATIVA"
+            },
+            {
+              "texto": "Nivel",
+              "valor": "NIVEL"
+            },
+            {
+              "texto": "Nubosidad",
+              "valor": "NUBOSIDAD"
+            },
+            {
+              "texto": "Número de días con lluvia",
+              "valor": "DURACION"
+            },
+            {
+              "texto": "Precipitación",
+              "valor": "PRECIPITACION"
+            },
+            {
+              "texto": "Presión atmosférica",
+              "valor": "PRES ATMOS"
+            },
+            {
+              "texto": "Radiación ultravioleta",
+              "valor": "RAD UV"
+            },
+            {
+              "texto": "Radicación solar",
+              "valor": "RAD SOLAR"
+            },
+            {
+              "texto": "Temperatura",
+              "valor": "TEMPERATURA"
+            },
+            {
+              "texto": "Temperatura del suelo",
+              "valor": "TEMP SUELO"
+            },
+            {
+              "texto": "Tensión vapor",
+              "valor": "TENSION VAPOR"
+            },
+            {
+              "texto": "Transporte de sedimentos",
+              "valor": "TM"
+            },
+            {
+              "texto": "Velocidad del viento",
+              "valor": "VEL VIENTO"
+            }
+          ],
+          "tag": "SELECT",
+          "texto": "Seleccione Variable...Altura de la base de la nubeÁngulo de elevación de la nubeBrillo solarCaudalClasificación de la nubeConcentración media de sedimentosConcentración superficial de sedimentosDirección del vientoDirección nube convectivaEstado sueloEvaporaciónFenómenos atmosféricosHumedad del sueloHumedad relativaNivelNubosidad Número de días con lluviaPrecipitaciónPresión atmosféricaRadiación ultravioletaRadicación solarTemperaturaTemperatura del sueloTensión vaporTransporte de sedimentosVelocidad del viento",
+          "tipo": "select-multiple",
+          "valor": "seleccione",
+          "visible": false
+        },
+        {
+          "id": "FrecuenciaE",
+          "nombre": "",
+          "opciones": [
+            {
+              "texto": "Seleccione Frecuencia...",
+              "valor": "Seleccione Frecuencia..."
+            },
+            {
+              "texto": "Decadal",
+              "valor": "Decadal"
+            },
+            {
+              "texto": "Multianual",
+              "valor": "Multianual"
+            }
+          ],
+          "tag": "SELECT",
+          "texto": "Seleccione Frecuencia...DecadalMultianual",
+          "tipo": "select-multiple",
+          "valor": "Seleccione Frecuencia...",
+          "visible": false
+        },
+        {
+          "id": "ParametroE",
+          "nombre": "",
+          "opciones": [
+            {
+              "texto": "Seleccione Variable...",
+              "valor": "Seleccione Variable..."
+            }
+          ],
+          "tag": "SELECT",
+          "texto": "Seleccione Variable...",
+          "tipo": "select-multiple",
+          "valor": "Seleccione Variable...",
+          "visible": false
+        },
+        {
+          "id": "textEtiquetaEst",
+          "nombre": "",
+          "opciones": [],
+          "tag": "INPUT",
+          "texto": "",
+          "tipo": "hidden",
+          "valor": " ",
+          "visible": false
+        },
+        {
+          "id": "textEtiquetaPer",
+          "nombre": "",
+          "opciones": [],
+          "tag": "INPUT",
+          "texto": "",
+          "tipo": "hidden",
+          "valor": " ",
+          "visible": false
+        },
+        {
+          "id": "textEtiquetaEsp",
+          "nombre": "",
+          "opciones": [],
+          "tag": "INPUT",
+          "texto": "",
+          "tipo": "hidden",
+          "valor": " ",
+          "visible": false
+        },
+        {
+          "id": "textEtiquetaDesc",
+          "nombre": "",
+          "opciones": [],
+          "tag": "INPUT",
+          "texto": "",
+          "tipo": "hidden",
+          "valor": " ",
+          "visible": false
+        },
+        {
+          "id": "calculoEtiquetaEsp",
+          "nombre": "",
+          "opciones": [],
+          "tag": "INPUT",
+          "texto": "",
+          "tipo": "hidden",
+          "valor": " ",
+          "visible": false
+        },
+        {
+          "id": "completaEst",
+          "nombre": "listadosEst",
+          "opciones": [],
+          "tag": "INPUT",
+          "texto": "",
+          "tipo": "radio",
+          "valor": " ",
+          "visible": true
+        },
+        {
+          "id": "abreviadoEst",
+          "nombre": "listadosEst",
+          "opciones": [],
+          "tag": "INPUT",
+          "texto": "",
+          "tipo": "radio",
+          "valor": " ",
+          "visible": true
+        },
+        {
+          "id": "completaEsp",
+          "nombre": "listadosEsp",
+          "opciones": [],
+          "tag": "INPUT",
+          "texto": "",
+          "tipo": "radio",
+          "valor": " ",
+          "visible": false
+        },
+        {
+          "id": "abreviadoEsp",
+          "nombre": "listadosEsp",
+          "opciones": [],
+          "tag": "INPUT",
+          "texto": "",
+          "tipo": "radio",
+          "valor": " ",
+          "visible": false
+        },
+        {
+          "id": "search",
+          "nombre": "",
+          "opciones": [],
+          "tag": "INPUT",
+          "texto": "",
+          "tipo": "text",
+          "valor": "",
+          "visible": true
+        },
+        {
+          "id": "deptos",
+          "nombre": "",
+          "opciones": [
+            {
+              "texto": "Seleccione Departamento...",
+              "valor": "Seleccione Departamento..."
+            }
+          ],
+          "tag": "SELECT",
+          "texto": "Seleccione Departamento...",
+          "tipo": "select-one",
+          "valor": "Seleccione Departamento...",
+          "visible": false
+        },
+        {
+          "id": "municipio",
+          "nombre": "",
+          "opciones": [
+            {
+              "texto": "Seleccione Municipio...",
+              "valor": "Seleccione Municipio..."
+            }
+          ],
+          "tag": "SELECT",
+          "texto": "Seleccione Municipio...",
+          "tipo": "select-one",
+          "valor": "Seleccione Municipio...",
+          "visible": false
+        },
+        {
+          "id": "Codigo",
+          "nombre": "",
+          "opciones": [
+            {
+              "texto": "Seleccione Código...",
+              "valor": "Seleccione Código..."
+            }
+          ],
+          "tag": "SELECT",
+          "texto": "Seleccione Código...",
+          "tipo": "select-one",
+          "valor": "Seleccione Código...",
+          "visible": false
+        },
+        {
+          "id": "Estacion",
+          "nombre": "",
+          "opciones": [
+            {
+              "texto": "Seleccione Nombre...",
+              "valor": "Seleccione Nombre..."
+            }
+          ],
+          "tag": "SELECT",
+          "texto": "Seleccione Nombre...",
+          "tipo": "select-one",
+          "valor": "Seleccione Nombre...",
+          "visible": false
+        },
+        {
+          "id": "deptos2",
+          "nombre": "",
+          "opciones": [
+            {
+              "texto": "Seleccione Departamento...",
+              "valor": "Seleccione Departamento..."
+            }
+          ],
+          "tag": "SELECT",
+          "texto": "Seleccione Departamento...",
+          "tipo": "select-one",
+          "valor": "Seleccione Departamento...",
+          "visible": false
+        },
+        {
+          "id": "municipio2",
+          "nombre": "",
+          "opciones": [
+            {
+              "texto": "Seleccione Municipio...",
+              "valor": "Seleccione Municipio..."
+            }
+          ],
+          "tag": "SELECT",
+          "texto": "Seleccione Municipio...",
+          "tipo": "select-one",
+          "valor": "Seleccione Municipio...",
+          "visible": false
+        },
+        {
+          "id": "nombreEstacion",
+          "nombre": "",
+          "opciones": [
+            {
+              "texto": "Seleccione Nombre...",
+              "valor": "Seleccione Nombre..."
+            }
+          ],
+          "tag": "SELECT",
+          "texto": "Seleccione Nombre...",
+          "tipo": "select-one",
+          "valor": "Seleccione Nombre...",
+          "visible": false
+        },
+        {
+          "id": "checkTodosMetaData",
+          "nombre": "",
+          "opciones": [],
+          "tag": "INPUT",
+          "texto": "",
+          "tipo": "checkbox",
+          "valor": "on",
+          "visible": true
+        },
+        {
+          "id": "search-codigo",
+          "nombre": "",
+          "opciones": [],
+          "tag": "INPUT",
+          "texto": "",
+          "tipo": "text",
+          "valor": "",
+          "visible": true
+        },
+        {
+          "id": "search-estaciones",
+          "nombre": "",
+          "opciones": [],
+          "tag": "INPUT",
+          "texto": "",
+          "tipo": "text",
+          "valor": "",
+          "visible": true
+        },
+        {
+          "id": "search-fechaIni",
+          "nombre": "",
+          "opciones": [],
+          "tag": "INPUT",
+          "texto": "",
+          "tipo": "text",
+          "valor": "",
+          "visible": true
+        },
+        {
+          "id": "search-fechaFin",
+          "nombre": "",
+          "opciones": [],
+          "tag": "INPUT",
+          "texto": "",
+          "tipo": "text",
+          "valor": "",
+          "visible": true
+        },
+        {
+          "id": "datepicker",
+          "nombre": "",
+          "opciones": [],
+          "tag": "INPUT",
+          "texto": "",
+          "tipo": "text",
+          "valor": "21/10/2026",
+          "visible": true
+        },
+        {
+          "id": "datepicker1",
+          "nombre": "",
+          "opciones": [],
+          "tag": "INPUT",
+          "texto": "",
+          "tipo": "text",
+          "valor": "21/10/2026",
+          "visible": true
+        }
+      ],
+      "clase": "dijitTabContainerTopChildWrapper dijitVisible",
+      "indice": 0,
+      "texto": "Serie de Tiempo y Frecuencia Estándar Especial (decadal/multianual) Variable: Seleccione Variable... select Parámetro: Lista Completa Listado abreviado Descripción Datos Estación Departamento(*): Seleccione Departamento... select Municipio(*): Seleccione Municipio... select Nombre o código: Seleccione Nombre... select Filtrar Seleccione las estaciones a descargar: Código Nombre FechaIni FechaFin Cantidad Probable Periodo Fecha Inicial: select Fecha Final: select Agregar a la Consulta Limpiar Filtros",
+      "visible": true
+    },
+    {
+      "campos": [
+        {
+          "id": "OptionCSV",
+          "nombre": "flexRadioDefault",
+          "opciones": [],
+          "tag": "INPUT",
+          "texto": "",
+          "tipo": "radio",
+          "valor": "on",
+          "visible": true
+        },
+        {
+          "id": "OptionExcel",
+          "nombre": "flexRadioDefault",
+          "opciones": [],
+          "tag": "INPUT",
+          "texto": "",
+          "tipo": "radio",
+          "valor": "on",
+          "visible": true
+        }
+      ],
+      "clase": "dijitTabContainerTopChildWrapper dijitHidden",
+      "indice": 1,
+      "texto": "",
+      "visible": false
+    },
+    {
+      "campos": [
+        {
+          "id": "tipoDocumento",
+          "nombre": "",
+          "opciones": [
+            {
+              "texto": "Seleccione ...",
+              "valor": "0"
+            },
+            {
+              "texto": "Perfiles Transversales",
+              "valor": "1"
+            },
+            {
+              "texto": "Curvas IDF",
+              "valor": "2"
+            },
+            {
+              "texto": "Red de isotopía",
+              "valor": "3"
+            },
+            {
+              "texto": "Radiación Global-Promedios",
+              "valor": "4"
+            }
+          ],
+          "tag": "SELECT",
+          "texto": "Seleccione ...Perfiles TransversalesCurvas IDFRed de isotopíaRadiación Global-Promedios",
+          "tipo": "select-one",
+          "valor": "0",
+          "visible": false
+        },
+        {
+          "id": "tipoEstacion",
+          "nombre": "",
+          "opciones": [
+            {
+              "texto": "Seleccione ...",
+              "valor": "0"
+            },
+            {
+              "texto": "Convencionales",
+              "valor": "1"
+            },
+            {
+              "texto": "Automáticas",
+              "valor": "2"
+            }
+          ],
+          "tag": "SELECT",
+          "texto": "Seleccione ...ConvencionalesAutomáticas",
+          "tipo": "select-one",
+          "valor": "0",
+          "visible": false
+        },
+        {
+          "id": "tipoReporte",
+          "nombre": "",
+          "opciones": [
+            {
+              "texto": "Seleccione ...",
+              "valor": "Seleccione ..."
+            }
+          ],
+          "tag": "SELECT",
+          "texto": "Seleccione ...",
+          "tipo": "select-one",
+          "valor": "Seleccione ...",
+          "visible": false
+        },
+        {
+          "id": "deptos3",
+          "nombre": "",
+          "opciones": [
+            {
+              "texto": "Seleccione el Departamento...",
+              "valor": "seleccione"
+            },
+            {
+              "texto": "Antioquia",
+              "valor": "5"
+            },
+            {
+              "texto": "Atlantico",
+              "valor": "8"
+            },
+            {
+              "texto": "Bogotá",
+              "valor": "11"
+            },
+            {
+              "texto": "Bolívar",
+              "valor": "13"
+            },
+            {
+              "texto": "Boyacá",
+              "valor": "15"
+            },
+            {
+              "texto": "Caldas",
+              "valor": "17"
+            },
+            {
+              "texto": "Caquetá",
+              "valor": "18"
+            },
+            {
+              "texto": "Cauca",
+              "valor": "19"
+            },
+            {
+              "texto": "Cesar",
+              "valor": "20"
+            },
+            {
+              "texto": "Córdoba",
+              "valor": "23"
+            },
+            {
+              "texto": "Cundinamarca",
+              "valor": "25"
+            },
+            {
+              "texto": "Chocó",
+              "valor": "27"
+            },
+            {
+              "texto": "Huila",
+              "valor": "41"
+            },
+            {
+              "texto": "La Guajira",
+              "valor": "44"
+            },
+            {
+              "texto": "Magdalena",
+              "valor": "47"
+            },
+            {
+              "texto": "Meta",
+              "valor": "50"
+            },
+            {
+              "texto": "Nariño",
+              "valor": "52"
+            },
+            {
+              "texto": "Norte de Santander",
+              "valor": "54"
+            },
+            {
+              "texto": "Quindío",
+              "valor": "63"
+            },
+            {
+              "texto": "RIsaralda",
+              "valor": "66"
+            },
+            {
+              "texto": "Santander",
+              "valor": "68"
+            },
+            {
+              "texto": "Sucre",
+              "valor": "70"
+            },
+            {
+              "texto": "Tolima",
+              "valor": "73"
+            },
+            {
+              "texto": "Valle del Cauca",
+              "valor": "76"
+            },
+            {
+              "texto": "Arauca",
+              "valor": "81"
+            },
+            {
+              "texto": "Casanare",
+              "valor": "85"
+            },
+            {
+              "texto": "Putumayo",
+              "valor": "86"
+            },
+            {
+              "texto": "Archipiélago de San Andres, Providencia y Santa Catalina",
+              "valor": "88"
+            },
+            {
+              "texto": "Amazonas",
+              "valor": "91"
+            },
+            {
+              "texto": "Guainía",
+              "valor": "94"
+            },
+            {
+              "texto": "Guaviare",
+              "valor": "95"
+            },
+            {
+              "texto": "Vaupes",
+              "valor": "97"
+            },
+            {
+              "texto": "Vichada",
+              "valor": "99"
+            }
+          ],
+          "tag": "SELECT",
+          "texto": "Seleccione el Departamento...AntioquiaAtlanticoBogotáBolívarBoyacáCaldasCaquetáCaucaCesarCórdobaCundinamarcaChocóHuilaLa GuajiraMagdalenaMetaNariñoNorte de SantanderQuindíoRIsaraldaSantanderSucreTolimaValle del CaucaAraucaCasanarePutumayoArchipiélago de San Andres, Providencia y Santa CatalinaAmazonasGuainíaGuaviareVaupesVichada",
+          "tipo": "select-one",
+          "valor": "seleccione",
+          "visible": false
+        },
+        {
+          "id": "seleccionCheckEnlaces",
+          "nombre": "",
+          "opciones": [],
+          "tag": "INPUT",
+          "texto": "",
+          "tipo": "checkbox",
+          "valor": "on",
+          "visible": true
+        },
+        {
+          "id": "seleccionCheckEnlaces2",
+          "nombre": "",
+          "opciones": [],
+          "tag": "INPUT",
+          "texto": "",
+          "tipo": "checkbox",
+          "valor": "on",
+          "visible": false
+        },
+        {
+          "id": "CajaTexo",
+          "nombre": "",
+          "opciones": [],
+          "tag": "INPUT",
+          "texto": "",
+          "tipo": "text",
+          "valor": "",
+          "visible": false
+        },
+        {
+          "id": "datepicker2",
+          "nombre": "",
+          "opciones": [],
+          "tag": "INPUT",
+          "texto": "",
+          "tipo": "text",
+          "valor": "21/10/2026",
+          "visible": false
+        },
+        {
+          "id": "datepicker3",
+          "nombre": "",
+          "opciones": [],
+          "tag": "INPUT",
+          "texto": "",
+          "tipo": "text",
+          "valor": "21/10/2026",
+          "visible": false
+        },
+        {
+          "id": "yearpicker",
+          "nombre": "",
+          "opciones": [],
+          "tag": "INPUT",
+          "texto": "",
+          "tipo": "text",
+          "valor": "",
+          "visible": false
+        },
+        {
+          "id": "btnArchivos",
+          "nombre": "",
+          "opciones": [],
+          "tag": "BUTTON",
+          "texto": "Consultar",
+          "tipo": "submit",
+          "valor": "",
+          "visible": false
+        }
+      ],
+      "clase": "dijitTabContainerTopChildWrapper dijitHidden",
+      "indice": 2,
+      "texto": "",
+      "visible": false
+    },
+    {
+      "campos": [
+        {
+          "id": "redAgua",
+          "nombre": "",
+          "opciones": [
+            {
+              "texto": "Seleccione red...",
+              "valor": "Seleccione red..."
+            },
+            {
+              "texto": "Todos",
+              "valor": "-1"
+            },
+            {
+              "texto": "Red de calidad del agua",
+              "valor": "1"
+            }
+          ],
+          "tag": "SELECT",
+          "texto": "Seleccione red...TodosRed de calidad del agua",
+          "tipo": "select-one",
+          "valor": "Seleccione red...",
+          "visible": false
+        },
+        {
+          "id": "deptosAgua",
+          "nombre": "",
+          "opciones": [
+            {
+              "texto": "Seleccione Departamento...",
+              "valor": "Seleccione Departamento..."
+            }
+          ],
+          "tag": "SELECT",
+          "texto": "Seleccione Departamento...",
+          "tipo": "select-one",
+          "valor": "Seleccione Departamento...",
+          "visible": false
+        },
+        {
+          "id": "mpiosAgua",
+          "nombre": "",
+          "opciones": [
+            {
+              "texto": "Seleccione Municipio...",
+              "valor": "Seleccione Municipio..."
+            }
+          ],
+          "tag": "SELECT",
+          "texto": "Seleccione Municipio...",
+          "tipo": "select-one",
+          "valor": "Seleccione Municipio...",
+          "visible": false
+        },
+        {
+          "id": "corrienteAgua",
+          "nombre": "",
+          "opciones": [
+            {
+              "texto": "Seleccione Corriente...",
+              "valor": "Seleccione Corriente..."
+            }
+          ],
+          "tag": "SELECT",
+          "texto": "Seleccione Corriente...",
+          "tipo": "select-one",
+          "valor": "Seleccione Corriente...",
+          "visible": false
+        },
+        {
+          "id": "",
+          "nombre": "",
+          "opciones": [],
+          "tag": "INPUT",
+          "texto": "",
+          "tipo": "text",
+          "valor": "Seleccione el punto...",
+          "visible": true
+        },
+        {
+          "id": "puntoAgua",
+          "nombre": "",
+          "opciones": [
+            {
+              "texto": "Seleccione punto...",
+              "valor": "Seleccione punto..."
+            }
+          ],
+          "tag": "SELECT",
+          "texto": "Seleccione punto...",
+          "tipo": "select-multiple",
+          "valor": "",
+          "visible": false
+        },
+        {
+          "id": "",
+          "nombre": "",
+          "opciones": [],
+          "tag": "INPUT",
+          "texto": "",
+          "tipo": "text",
+          "valor": "Seleccione la variable...",
+          "visible": true
+        },
+        {
+          "id": "variableAgua",
+          "nombre": "",
+          "opciones": [
+            {
+              "texto": "Seleccione variable...",
+              "valor": "Seleccione variable..."
+            }
+          ],
+          "tag": "SELECT",
+          "texto": "Seleccione variable...",
+          "tipo": "select-multiple",
+          "valor": "",
+          "visible": false
+        },
+        {
+          "id": "datepickerini",
+          "nombre": "",
+          "opciones": [],
+          "tag": "INPUT",
+          "texto": "",
+          "tipo": "text",
+          "valor": "21/10/2026",
+          "visible": true
+        },
+        {
+          "id": "datepickerfinal",
+          "nombre": "",
+          "opciones": [],
+          "tag": "INPUT",
+          "texto": "",
+          "tipo": "text",
+          "valor": "21/10/2026",
+          "visible": true
+        }
+      ],
+      "clase": "dijitTabContainerTopChildWrapper dijitHidden",
+      "indice": 3,
+      "texto": "",
+      "visible": false
+    },
+    {
+      "campos": [
+        {
+          "id": "checkTodos",
+          "nombre": "",
+          "opciones": [],
+          "tag": "INPUT",
+          "texto": "",
+          "tipo": "checkbox",
+          "valor": "on",
+          "visible": true
+        },
+        {
+          "id": "0",
+          "nombre": "checkTamanio[]",
+          "opciones": [],
+          "tag": "INPUT",
+          "texto": "",
+          "tipo": "checkbox",
+          "valor": "on",
+          "visible": true
+        },
+        {
+          "id": "1",
+          "nombre": "checkTamanio[]",
+          "opciones": [],
+          "tag": "INPUT",
+          "texto": "",
+          "tipo": "checkbox",
+          "valor": "on",
+          "visible": true
+        },
+        {
+          "id": "2",
+          "nombre": "checkTamanio[]",
+          "opciones": [],
+          "tag": "INPUT",
+          "texto": "",
+          "tipo": "checkbox",
+          "valor": "on",
+          "visible": true
+        },
+        {
+          "id": "3",
+          "nombre": "checkTamanio[]",
+          "opciones": [],
+          "tag": "INPUT",
+          "texto": "",
+          "tipo": "checkbox",
+          "valor": "on",
+          "visible": true
+        },
+        {
+          "id": "4",
+          "nombre": "checkTamanio[]",
+          "opciones": [],
+          "tag": "INPUT",
+          "texto": "",
+          "tipo": "checkbox",
+          "valor": "on",
+          "visible": true
+        }
+      ],
+      "clase": "dijitTabContainerTopChildWrapper dijitHidden",
+      "indice": 4,
+      "texto": "",
+      "visible": false
+    }
+  ],
+  "tabs": [
+    {
+      "clase": "tabLabel",
+      "id": "ContenedorCiudadano_tablist_first",
+      "seleccionado": "true",
+      "texto": "Consultar"
+    },
+    {
+      "clase": "tabLabel",
+      "id": "ContenedorCiudadano_tablist_second",
+      "seleccionado": null,
+      "texto": "Descargar"
+    },
+    {
+      "clase": "tabLabel",
+      "id": "ContenedorCiudadano_tablist_third",
+      "seleccionado": null,
+      "texto": "Información Especial"
+    },
+    {
+      "clase": "tabLabel",
+      "id": "ContenedorCiudadano_tablist_fifth",
+      "seleccionado": null,
+      "texto": "Calidad del agua"
+    },
+    {
+      "clase": "tabLabel",
+      "id": "ContenedorCiudadano_tablist_quarter",
+      "seleccionado": null,
+      "texto": "Recursos"
+    }
+  ]
+}

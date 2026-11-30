@@ -1,0 +1,305 @@
+[
+  {
+    "encontrado": true,
+    "id": "Parametro",
+    "opcionesHTML": [
+      {
+        "texto": "Seleccione Variable...",
+        "valor": "seleccione"
+      },
+      {
+        "texto": "Altura de la base de la nube",
+        "valor": "ALTURA"
+      },
+      {
+        "texto": "Ángulo de elevación de la nube",
+        "valor": "ANG ELEVACION"
+      },
+      {
+        "texto": "Brillo solar",
+        "valor": "BRILLO SOLAR"
+      },
+      {
+        "texto": "Caudal",
+        "valor": "CAUDAL"
+      },
+      {
+        "texto": "Clasificación de la nube",
+        "valor": "TIPO NUBOSIDAD"
+      },
+      {
+        "texto": "Concentración media de sedimentos",
+        "valor": "CM"
+      },
+      {
+        "texto": "Concentración superficial de sedimentos",
+        "valor": "CS"
+      },
+      {
+        "texto": "Dirección del viento",
+        "valor": "DIR VIENTO"
+      },
+      {
+        "texto": "Dirección nube convectiva",
+        "valor": "DIR NUBOSIDAD"
+      },
+      {
+        "texto": "Estado suelo",
+        "valor": "ESTADO SUELO"
+      },
+      {
+        "texto": "Evaporación",
+        "valor": "EVAPORACION"
+      },
+      {
+        "texto": "Fenómenos atmosféricos",
+        "valor": "FEN ATMOS"
+      },
+      {
+        "texto": "Humedad del suelo",
+        "valor": "HUM SUELO"
+      },
+      {
+        "texto": "Humedad relativa",
+        "valor": "HUM RELATIVA"
+      },
+      {
+        "texto": "Nivel",
+        "valor": "NIVEL"
+      },
+      {
+        "texto": "Nubosidad",
+        "valor": "NUBOSIDAD"
+      },
+      {
+        "texto": "Número de días con lluvia",
+        "valor": "DURACION"
+      },
+      {
+        "texto": "Precipitación",
+        "valor": "PRECIPITACION"
+      },
+      {
+        "texto": "Presión atmosférica",
+        "valor": "PRES ATMOS"
+      },
+      {
+        "texto": "Radiación ultravioleta",
+        "valor": "RAD UV"
+      },
+      {
+        "texto": "Radicación solar",
+        "valor": "RAD SOLAR"
+      },
+      {
+        "texto": "Temperatura",
+        "valor": "TEMPERATURA"
+      },
+      {
+        "texto": "Temperatura del suelo",
+        "valor": "TEMP SUELO"
+      },
+      {
+        "texto": "Tensión vapor",
+        "valor": "TENSION VAPOR"
+      },
+      {
+        "texto": "Transporte de sedimentos",
+        "valor": "TM"
+      },
+      {
+        "texto": "Velocidad del viento",
+        "valor": "VEL VIENTO"
+      }
+    ],
+    "opcionesKendo": [
+      {
+        "texto": null,
+        "valor": "seleccione"
+      },
+      {
+        "texto": null,
+        "valor": "ALTURA"
+      },
+      {
+        "texto": null,
+        "valor": "ANG ELEVACION"
+      },
+      {
+        "texto": null,
+        "valor": "BRILLO SOLAR"
+      },
+      {
+        "texto": null,
+        "valor": "CAUDAL"
+      },
+      {
+        "texto": null,
+        "valor": "TIPO NUBOSIDAD"
+      },
+      {
+        "texto": null,
+        "valor": "CM"
+      },
+      {
+        "texto": null,
+        "valor": "CS"
+      },
+      {
+        "texto": null,
+        "valor": "DIR VIENTO"
+      },
+      {
+        "texto": null,
+        "valor": "DIR NUBOSIDAD"
+      },
+      {
+        "texto": null,
+        "valor": "ESTADO SUELO"
+      },
+      {
+        "texto": null,
+        "valor": "EVAPORACION"
+      },
+      {
+        "texto": null,
+        "valor": "FEN ATMOS"
+      },
+      {
+        "texto": null,
+        "valor": "HUM SUELO"
+      },
+      {
+        "texto": null,
+        "valor": "HUM RELATIVA"
+      },
+      {
+        "texto": null,
+        "valor": "NIVEL"
+      },
+      {
+        "texto": null,
+        "valor": "NUBOSIDAD"
+      },
+      {
+        "texto": null,
+        "valor": "DURACION"
+      },
+      {
+        "texto": null,
+        "valor": "PRECIPITACION"
+      },
+      {
+        "texto": null,
+        "valor": "PRES ATMOS"
+      },
+      {
+        "texto": null,
+        "valor": "RAD UV"
+      },
+      {
+        "texto": null,
+        "valor": "RAD SOLAR"
+      },
+      {
+        "texto": null,
+        "valor": "TEMPERATURA"
+      },
+      {
+        "texto": null,
+        "valor": "TEMP SUELO"
+      },
+      {
+        "texto": null,
+        "valor": "TENSION VAPOR"
+      },
+      {
+        "texto": null,
+        "valor": "TM"
+      },
+      {
+        "texto": null,
+        "valor": "VEL VIENTO"
+      }
+    ],
+    "valor": "seleccione",
+    "valorKendo": "seleccione",
+    "widgetKendo": true
+  },
+  {
+    "encontrado": true,
+    "id": "deptos",
+    "opcionesHTML": [
+      {
+        "texto": "Seleccione Departamento...",
+        "valor": "Seleccione Departamento..."
+      }
+    ],
+    "opcionesKendo": [
+      {
+        "texto": null,
+        "valor": "Seleccione Departamento..."
+      }
+    ],
+    "valor": "Seleccione Departamento...",
+    "valorKendo": "Seleccione Departamento...",
+    "widgetKendo": true
+  },
+  {
+    "encontrado": true,
+    "id": "municipio",
+    "opcionesHTML": [
+      {
+        "texto": "Seleccione Municipio...",
+        "valor": "Seleccione Municipio..."
+      }
+    ],
+    "opcionesKendo": [
+      {
+        "texto": null,
+        "valor": "Seleccione Municipio..."
+      }
+    ],
+    "valor": "Seleccione Municipio...",
+    "valorKendo": "Seleccione Municipio...",
+    "widgetKendo": true
+  },
+  {
+    "encontrado": true,
+    "id": "Codigo",
+    "opcionesHTML": [
+      {
+        "texto": "Seleccione Código...",
+        "valor": "Seleccione Código..."
+      }
+    ],
+    "opcionesKendo": [
+      {
+        "texto": null,
+        "valor": "Seleccione Código..."
+      }
+    ],
+    "valor": "Seleccione Código...",
+    "valorKendo": "Seleccione Código...",
+    "widgetKendo": true
+  },
+  {
+    "encontrado": true,
+    "id": "Estacion",
+    "opcionesHTML": [
+      {
+        "texto": "Seleccione Nombre...",
+        "valor": "Seleccione Nombre..."
+      }
+    ],
+    "opcionesKendo": [
+      {
+        "texto": null,
+        "valor": "Seleccione Nombre..."
+      }
+    ],
+    "valor": "Seleccione Nombre...",
+    "valorKendo": "Seleccione Nombre...",
+    "widgetKendo": true
+  }
+]

@@ -1,0 +1,667 @@
+[
+  {
+    "cantidadDatos": 27,
+    "deshabilitado": false,
+    "id": "Parametro",
+    "kendo": true,
+    "nombre": "",
+    "opciones": [
+      {
+        "seleccionado": false,
+        "texto": "Seleccione Variable...",
+        "valor": "seleccione"
+      },
+      {
+        "seleccionado": false,
+        "texto": "Altura de la base de la nube",
+        "valor": "ALTURA"
+      },
+      {
+        "seleccionado": false,
+        "texto": "Ángulo de elevación de la nube",
+        "valor": "ANG ELEVACION"
+      },
+      {
+        "seleccionado": false,
+        "texto": "Brillo solar",
+        "valor": "BRILLO SOLAR"
+      },
+      {
+        "seleccionado": false,
+        "texto": "Caudal",
+        "valor": "CAUDAL"
+      },
+      {
+        "seleccionado": false,
+        "texto": "Clasificación de la nube",
+        "valor": "TIPO NUBOSIDAD"
+      },
+      {
+        "seleccionado": false,
+        "texto": "Concentración media de sedimentos",
+        "valor": "CM"
+      },
+      {
+        "seleccionado": false,
+        "texto": "Concentración superficial de sedimentos",
+        "valor": "CS"
+      },
+      {
+        "seleccionado": false,
+        "texto": "Dirección del viento",
+        "valor": "DIR VIENTO"
+      },
+      {
+        "seleccionado": false,
+        "texto": "Dirección nube convectiva",
+        "valor": "DIR NUBOSIDAD"
+      },
+      {
+        "seleccionado": false,
+        "texto": "Estado suelo",
+        "valor": "ESTADO SUELO"
+      },
+      {
+        "seleccionado": false,
+        "texto": "Evaporación",
+        "valor": "EVAPORACION"
+      },
+      {
+        "seleccionado": false,
+        "texto": "Fenómenos atmosféricos",
+        "valor": "FEN ATMOS"
+      },
+      {
+        "seleccionado": false,
+        "texto": "Humedad del suelo",
+        "valor": "HUM SUELO"
+      },
+      {
+        "seleccionado": false,
+        "texto": "Humedad relativa",
+        "valor": "HUM RELATIVA"
+      },
+      {
+        "seleccionado": false,
+        "texto": "Nivel",
+        "valor": "NIVEL"
+      },
+      {
+        "seleccionado": false,
+        "texto": "Nubosidad",
+        "valor": "NUBOSIDAD"
+      },
+      {
+        "seleccionado": false,
+        "texto": "Número de días con lluvia",
+        "valor": "DURACION"
+      },
+      {
+        "seleccionado": true,
+        "texto": "Precipitación",
+        "valor": "PRECIPITACION"
+      },
+      {
+        "seleccionado": false,
+        "texto": "Presión atmosférica",
+        "valor": "PRES ATMOS"
+      },
+      {
+        "seleccionado": false,
+        "texto": "Radiación ultravioleta",
+        "valor": "RAD UV"
+      },
+      {
+        "seleccionado": false,
+        "texto": "Radicación solar",
+        "valor": "RAD SOLAR"
+      },
+      {
+        "seleccionado": false,
+        "texto": "Temperatura",
+        "valor": "TEMPERATURA"
+      },
+      {
+        "seleccionado": false,
+        "texto": "Temperatura del suelo",
+        "valor": "TEMP SUELO"
+      },
+      {
+        "seleccionado": false,
+        "texto": "Tensión vapor",
+        "valor": "TENSION VAPOR"
+      },
+      {
+        "seleccionado": false,
+        "texto": "Transporte de sedimentos",
+        "valor": "TM"
+      },
+      {
+        "seleccionado": false,
+        "texto": "Velocidad del viento",
+        "valor": "VEL VIENTO"
+      }
+    ],
+    "valor": "PRECIPITACION",
+    "valorWidget": "PRECIPITACION"
+  },
+  {
+    "cantidadDatos": 3,
+    "deshabilitado": false,
+    "id": "FrecuenciaE",
+    "kendo": true,
+    "nombre": "",
+    "opciones": [
+      {
+        "seleccionado": true,
+        "texto": "Seleccione Frecuencia...",
+        "valor": "Seleccione Frecuencia..."
+      },
+      {
+        "seleccionado": false,
+        "texto": "Decadal",
+        "valor": "Decadal"
+      },
+      {
+        "seleccionado": false,
+        "texto": "Multianual",
+        "valor": "Multianual"
+      }
+    ],
+    "valor": "Seleccione Frecuencia...",
+    "valorWidget": "Seleccione Frecuencia..."
+  },
+  {
+    "cantidadDatos": 1,
+    "deshabilitado": false,
+    "id": "ParametroE",
+    "kendo": true,
+    "nombre": "",
+    "opciones": [
+      {
+        "seleccionado": true,
+        "texto": "Seleccione Variable...",
+        "valor": "Seleccione Variable..."
+      }
+    ],
+    "valor": "Seleccione Variable...",
+    "valorWidget": "Seleccione Variable..."
+  },
+  {
+    "cantidadDatos": 1,
+    "deshabilitado": false,
+    "id": "deptos",
+    "kendo": true,
+    "nombre": "",
+    "opciones": [
+      {
+        "seleccionado": true,
+        "texto": "Seleccione Departamento...",
+        "valor": "seleccione"
+      }
+    ],
+    "valor": "seleccione",
+    "valorWidget": "seleccione"
+  },
+  {
+    "cantidadDatos": 1,
+    "deshabilitado": false,
+    "id": "municipio",
+    "kendo": true,
+    "nombre": "",
+    "opciones": [
+      {
+        "seleccionado": true,
+        "texto": "Seleccione Municipio...",
+        "valor": "seleccione"
+      }
+    ],
+    "valor": "seleccione",
+    "valorWidget": "seleccione"
+  },
+  {
+    "cantidadDatos": 1,
+    "deshabilitado": false,
+    "id": "Codigo",
+    "kendo": true,
+    "nombre": "",
+    "opciones": [
+      {
+        "seleccionado": true,
+        "texto": "Seleccione Código...",
+        "valor": "Seleccione Código..."
+      }
+    ],
+    "valor": "Seleccione Código...",
+    "valorWidget": "Seleccione Código..."
+  },
+  {
+    "cantidadDatos": 1,
+    "deshabilitado": false,
+    "id": "Estacion",
+    "kendo": true,
+    "nombre": "",
+    "opciones": [
+      {
+        "seleccionado": true,
+        "texto": "Seleccione Nombre...",
+        "valor": "Seleccione Nombre..."
+      }
+    ],
+    "valor": "Seleccione Nombre...",
+    "valorWidget": "Seleccione Nombre..."
+  },
+  {
+    "cantidadDatos": 1,
+    "deshabilitado": false,
+    "id": "deptos2",
+    "kendo": true,
+    "nombre": "",
+    "opciones": [
+      {
+        "seleccionado": true,
+        "texto": "Seleccione Departamento...",
+        "valor": "seleccione"
+      }
+    ],
+    "valor": "seleccione",
+    "valorWidget": "seleccione"
+  },
+  {
+    "cantidadDatos": 1,
+    "deshabilitado": false,
+    "id": "municipio2",
+    "kendo": true,
+    "nombre": "",
+    "opciones": [
+      {
+        "seleccionado": true,
+        "texto": "Seleccione Municipio...",
+        "valor": "seleccione"
+      }
+    ],
+    "valor": "seleccione",
+    "valorWidget": "seleccione"
+  },
+  {
+    "cantidadDatos": 1,
+    "deshabilitado": false,
+    "id": "nombreEstacion",
+    "kendo": true,
+    "nombre": "",
+    "opciones": [
+      {
+        "seleccionado": true,
+        "texto": "Seleccione Nombre...",
+        "valor": "Seleccione Nombre..."
+      }
+    ],
+    "valor": "Seleccione Nombre...",
+    "valorWidget": "Seleccione Nombre..."
+  },
+  {
+    "cantidadDatos": 5,
+    "deshabilitado": false,
+    "id": "tipoDocumento",
+    "kendo": true,
+    "nombre": "",
+    "opciones": [
+      {
+        "seleccionado": true,
+        "texto": "Seleccione ...",
+        "valor": "0"
+      },
+      {
+        "seleccionado": false,
+        "texto": "Perfiles Transversales",
+        "valor": "1"
+      },
+      {
+        "seleccionado": false,
+        "texto": "Curvas IDF",
+        "valor": "2"
+      },
+      {
+        "seleccionado": false,
+        "texto": "Red de isotopía",
+        "valor": "3"
+      },
+      {
+        "seleccionado": false,
+        "texto": "Radiación Global-Promedios",
+        "valor": "4"
+      }
+    ],
+    "valor": "0",
+    "valorWidget": "0"
+  },
+  {
+    "cantidadDatos": 3,
+    "deshabilitado": false,
+    "id": "tipoEstacion",
+    "kendo": true,
+    "nombre": "",
+    "opciones": [
+      {
+        "seleccionado": true,
+        "texto": "Seleccione ...",
+        "valor": "0"
+      },
+      {
+        "seleccionado": false,
+        "texto": "Convencionales",
+        "valor": "1"
+      },
+      {
+        "seleccionado": false,
+        "texto": "Automáticas",
+        "valor": "2"
+      }
+    ],
+    "valor": "0",
+    "valorWidget": "0"
+  },
+  {
+    "cantidadDatos": 1,
+    "deshabilitado": false,
+    "id": "tipoReporte",
+    "kendo": true,
+    "nombre": "",
+    "opciones": [
+      {
+        "seleccionado": true,
+        "texto": "Seleccione ...",
+        "valor": "Seleccione ..."
+      }
+    ],
+    "valor": "Seleccione ...",
+    "valorWidget": "Seleccione ..."
+  },
+  {
+    "cantidadDatos": 34,
+    "deshabilitado": false,
+    "id": "deptos3",
+    "kendo": true,
+    "nombre": "",
+    "opciones": [
+      {
+        "seleccionado": true,
+        "texto": "Seleccione el Departamento...",
+        "valor": "seleccione"
+      },
+      {
+        "seleccionado": false,
+        "texto": "Antioquia",
+        "valor": "5"
+      },
+      {
+        "seleccionado": false,
+        "texto": "Atlantico",
+        "valor": "8"
+      },
+      {
+        "seleccionado": false,
+        "texto": "Bogotá",
+        "valor": "11"
+      },
+      {
+        "seleccionado": false,
+        "texto": "Bolívar",
+        "valor": "13"
+      },
+      {
+        "seleccionado": false,
+        "texto": "Boyacá",
+        "valor": "15"
+      },
+      {
+        "seleccionado": false,
+        "texto": "Caldas",
+        "valor": "17"
+      },
+      {
+        "seleccionado": false,
+        "texto": "Caquetá",
+        "valor": "18"
+      },
+      {
+        "seleccionado": false,
+        "texto": "Cauca",
+        "valor": "19"
+      },
+      {
+        "seleccionado": false,
+        "texto": "Cesar",
+        "valor": "20"
+      },
+      {
+        "seleccionado": false,
+        "texto": "Córdoba",
+        "valor": "23"
+      },
+      {
+        "seleccionado": false,
+        "texto": "Cundinamarca",
+        "valor": "25"
+      },
+      {
+        "seleccionado": false,
+        "texto": "Chocó",
+        "valor": "27"
+      },
+      {
+        "seleccionado": false,
+        "texto": "Huila",
+        "valor": "41"
+      },
+      {
+        "seleccionado": false,
+        "texto": "La Guajira",
+        "valor": "44"
+      },
+      {
+        "seleccionado": false,
+        "texto": "Magdalena",
+        "valor": "47"
+      },
+      {
+        "seleccionado": false,
+        "texto": "Meta",
+        "valor": "50"
+      },
+      {
+        "seleccionado": false,
+        "texto": "Nariño",
+        "valor": "52"
+      },
+      {
+        "seleccionado": false,
+        "texto": "Norte de Santander",
+        "valor": "54"
+      },
+      {
+        "seleccionado": false,
+        "texto": "Quindío",
+        "valor": "63"
+      },
+      {
+        "seleccionado": false,
+        "texto": "RIsaralda",
+        "valor": "66"
+      },
+      {
+        "seleccionado": false,
+        "texto": "Santander",
+        "valor": "68"
+      },
+      {
+        "seleccionado": false,
+        "texto": "Sucre",
+        "valor": "70"
+      },
+      {
+        "seleccionado": false,
+        "texto": "Tolima",
+        "valor": "73"
+      },
+      {
+        "seleccionado": false,
+        "texto": "Valle del Cauca",
+        "valor": "76"
+      },
+      {
+        "seleccionado": false,
+        "texto": "Arauca",
+        "valor": "81"
+      },
+      {
+        "seleccionado": false,
+        "texto": "Casanare",
+        "valor": "85"
+      },
+      {
+        "seleccionado": false,
+        "texto": "Putumayo",
+        "valor": "86"
+      },
+      {
+        "seleccionado": false,
+        "texto": "Archipiélago de San Andres, Providencia y Santa Catalina",
+        "valor": "88"
+      },
+      {
+        "seleccionado": false,
+        "texto": "Amazonas",
+        "valor": "91"
+      },
+      {
+        "seleccionado": false,
+        "texto": "Guainía",
+        "valor": "94"
+      },
+      {
+        "seleccionado": false,
+        "texto": "Guaviare",
+        "valor": "95"
+      },
+      {
+        "seleccionado": false,
+        "texto": "Vaupes",
+        "valor": "97"
+      },
+      {
+        "seleccionado": false,
+        "texto": "Vichada",
+        "valor": "99"
+      }
+    ],
+    "valor": "seleccione",
+    "valorWidget": "seleccione"
+  },
+  {
+    "cantidadDatos": 3,
+    "deshabilitado": false,
+    "id": "redAgua",
+    "kendo": true,
+    "nombre": "",
+    "opciones": [
+      {
+        "seleccionado": true,
+        "texto": "Seleccione red...",
+        "valor": "Seleccione red..."
+      },
+      {
+        "seleccionado": false,
+        "texto": "Todos",
+        "valor": "-1"
+      },
+      {
+        "seleccionado": false,
+        "texto": "Red de calidad del agua",
+        "valor": "1"
+      }
+    ],
+    "valor": "Seleccione red...",
+    "valorWidget": "Seleccione red..."
+  },
+  {
+    "cantidadDatos": 1,
+    "deshabilitado": false,
+    "id": "deptosAgua",
+    "kendo": true,
+    "nombre": "",
+    "opciones": [
+      {
+        "seleccionado": true,
+        "texto": "Seleccione Departamento...",
+        "valor": "Seleccione Departamento..."
+      }
+    ],
+    "valor": "Seleccione Departamento...",
+    "valorWidget": "Seleccione Departamento..."
+  },
+  {
+    "cantidadDatos": 1,
+    "deshabilitado": false,
+    "id": "mpiosAgua",
+    "kendo": true,
+    "nombre": "",
+    "opciones": [
+      {
+        "seleccionado": true,
+        "texto": "Seleccione Municipio...",
+        "valor": "Seleccione Municipio..."
+      }
+    ],
+    "valor": "Seleccione Municipio...",
+    "valorWidget": "Seleccione Municipio..."
+  },
+  {
+    "cantidadDatos": 1,
+    "deshabilitado": false,
+    "id": "corrienteAgua",
+    "kendo": true,
+    "nombre": "",
+    "opciones": [
+      {
+        "seleccionado": true,
+        "texto": "Seleccione Corriente...",
+        "valor": "Seleccione Corriente..."
+      }
+    ],
+    "valor": "Seleccione Corriente...",
+    "valorWidget": "Seleccione Corriente..."
+  },
+  {
+    "cantidadDatos": 1,
+    "deshabilitado": false,
+    "id": "puntoAgua",
+    "kendo": false,
+    "nombre": "",
+    "opciones": [
+      {
+        "seleccionado": false,
+        "texto": "Seleccione punto...",
+        "valor": "Seleccione punto..."
+      }
+    ],
+    "valor": "",
+    "valorWidget": null
+  },
+  {
+    "cantidadDatos": 1,
+    "deshabilitado": false,
+    "id": "variableAgua",
+    "kendo": false,
+    "nombre": "",
+    "opciones": [
+      {
+        "seleccionado": false,
+        "texto": "Seleccione variable...",
+        "valor": "Seleccione variable..."
+      }
+    ],
+    "valor": "",
+    "valorWidget": null
+  }
+]

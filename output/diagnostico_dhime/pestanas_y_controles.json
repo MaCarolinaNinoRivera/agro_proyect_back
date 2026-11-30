@@ -1,0 +1,192 @@
+[
+  {
+    "clase": "tabLabel",
+    "id": "ContenedorCiudadano_tablist_first",
+    "role": "tab",
+    "selector": "[role=\"tab\"]",
+    "tag": "SPAN",
+    "texto": "Consultar",
+    "title": "",
+    "visible": true
+  },
+  {
+    "clase": "tabLabel",
+    "id": "ContenedorCiudadano_tablist_second",
+    "role": "tab",
+    "selector": "[role=\"tab\"]",
+    "tag": "SPAN",
+    "texto": "Descargar",
+    "title": "",
+    "visible": true
+  },
+  {
+    "clase": "tabLabel",
+    "id": "ContenedorCiudadano_tablist_third",
+    "role": "tab",
+    "selector": "[role=\"tab\"]",
+    "tag": "SPAN",
+    "texto": "Información Especial",
+    "title": "",
+    "visible": true
+  },
+  {
+    "clase": "tabLabel",
+    "id": "ContenedorCiudadano_tablist_fifth",
+    "role": "tab",
+    "selector": "[role=\"tab\"]",
+    "tag": "SPAN",
+    "texto": "Calidad del agua",
+    "title": "",
+    "visible": true
+  },
+  {
+    "clase": "tabLabel",
+    "id": "ContenedorCiudadano_tablist_quarter",
+    "role": "tab",
+    "selector": "[role=\"tab\"]",
+    "tag": "SPAN",
+    "texto": "Recursos",
+    "title": "",
+    "visible": true
+  },
+  {
+    "clase": "dijitTabContainerTopChildWrapper dijitVisible",
+    "id": "",
+    "role": "tabpanel",
+    "selector": "[role=\"tabpanel\"]",
+    "tag": "DIV",
+    "texto": "Serie de Tiempo y Frecuencia Estándar Especial (decadal/multianual) Variable: Seleccione Variable... select Parámetro: Lista Completa Listado abreviado Descripción Datos Estación Departamento(*): Sele",
+    "title": null,
+    "visible": true
+  },
+  {
+    "clase": "dijitTabContainerTopChildWrapper dijitHidden",
+    "id": "",
+    "role": "tabpanel",
+    "selector": "[role=\"tabpanel\"]",
+    "tag": "DIV",
+    "texto": "Periodo : Visualización del informe CSV Excel Descargar Ajustar Fechas Agregar Otros Limpiar Estimado usuario, se están descargando la metadata de cada estación, el tiempo depende del tamaño del depar",
+    "title": null,
+    "visible": false
+  },
+  {
+    "clase": "dijitTabContainerTopChildWrapper dijitHidden",
+    "id": "",
+    "role": "tabpanel",
+    "selector": "[role=\"tabpanel\"]",
+    "tag": "DIV",
+    "texto": "Datos Estación Tema: Seleccione ...selectSeleccione ...Perfiles TransversalesCurvas IDFRed de isotopíaRadiación Global-Promedios Para mayor información dirijase a la pestaña de recursos y descargue el",
+    "title": null,
+    "visible": false
+  },
+  {
+    "clase": "dijitTabContainerTopChildWrapper dijitHidden",
+    "id": "",
+    "role": "tabpanel",
+    "selector": "[role=\"tabpanel\"]",
+    "tag": "DIV",
+    "texto": "Calidad del agua Redes proyectos: Seleccione red...selectSeleccione red...TodosRed de calidad del agua Departamento: Seleccione Departamento...selectSeleccione Departamento... Municipio: Seleccione Mu",
+    "title": null,
+    "visible": false
+  },
+  {
+    "clase": "dijitTabContainerTopChildWrapper dijitHidden",
+    "id": "",
+    "role": "tabpanel",
+    "selector": "[role=\"tabpanel\"]",
+    "tag": "DIV",
+    "texto": "Listado Archivos Selección Nombre archivo Seleccionar todo CATALOGO_NACIONAL_DE_ESTACIONES_(EXCEL).xls CATALOGO_NACIONAL_DE_ESTACIONES_(SHAPE).zip CATALOGO_NACIONAL_DE_OTRAS_ENTIDADES_(EXCEL).xls GLOS",
+    "title": null,
+    "visible": false
+  },
+  {
+    "clase": "dijitTabInnerDiv dijitTabContent dijitButtonContents dijitTab tabStripButton dijitbelow-altArrowButton tabStripButton-top dijitAlignRight",
+    "id": "ContenedorCiudadano_tablist_menuBtn",
+    "role": "button",
+    "selector": ".dijitTab",
+    "tag": "DIV",
+    "texto": "▼",
+    "title": "",
+    "visible": true
+  },
+  {
+    "clase": "dijitTabInnerDiv dijitTabContent dijitButtonContents tabStripButton-top dijitAlignLeft dijitTab tabStripButton dijitTabDisabled tabStripButtonDisabled dijitDisabled",
+    "id": "ContenedorCiudadano_tablist_leftBtn",
+    "role": "button",
+    "selector": ".dijitTab",
+    "tag": "DIV",
+    "texto": "◀",
+    "title": "",
+    "visible": true
+  },
+  {
+    "clase": "dijitTabInnerDiv dijitTabContent dijitButtonContents dijitTab tabStripButton tabStripButton-top dijitAlignRight",
+    "id": "ContenedorCiudadano_tablist_rightBtn",
+    "role": "button",
+    "selector": ".dijitTab",
+    "tag": "DIV",
+    "texto": "▶",
+    "title": "",
+    "visible": true
+  },
+  {
+    "clase": "dijitTabInner dijitTabContent dijitTab dijitTabChecked dijitChecked",
+    "id": "",
+    "role": "presentation",
+    "selector": ".dijitTab",
+    "tag": "DIV",
+    "texto": "Consultar",
+    "title": null,
+    "visible": true
+  },
+  {
+    "clase": "dijitTabInner dijitTabContent dijitTab",
+    "id": "",
+    "role": "presentation",
+    "selector": ".dijitTab",
+    "tag": "DIV",
+    "texto": "Descargar",
+    "title": null,
+    "visible": true
+  },
+  {
+    "clase": "dijitTabInner dijitTabContent dijitTab",
+    "id": "",
+    "role": "presentation",
+    "selector": ".dijitTab",
+    "tag": "DIV",
+    "texto": "Información Especial",
+    "title": null,
+    "visible": true
+  },
+  {
+    "clase": "dijitTabInner dijitTabContent dijitTab",
+    "id": "",
+    "role": "presentation",
+    "selector": ".dijitTab",
+    "tag": "DIV",
+    "texto": "Calidad del agua",
+    "title": null,
+    "visible": true
+  },
+  {
+    "clase": "dijitTabInner dijitTabContent dijitTab",
+    "id": "",
+    "role": "presentation",
+    "selector": ".dijitTab",
+    "tag": "DIV",
+    "texto": "Recursos",
+    "title": null,
+    "visible": true
+  },
+  {
+    "clase": "jimu-btn",
+    "id": "btnArchivos",
+    "role": null,
+    "selector": "button",
+    "tag": "BUTTON",
+    "texto": "Consultar",
+    "title": null,
+    "visible": false
+  }
+]

@@ -1,0 +1,373 @@
+[
+  {
+    "cantidadDatos": 27,
+    "deshabilitado": false,
+    "encontrado": true,
+    "id": "Parametro",
+    "kendo": true,
+    "opciones": [
+      {
+        "texto": null,
+        "valor": "seleccione"
+      },
+      {
+        "texto": null,
+        "valor": "ALTURA"
+      },
+      {
+        "texto": null,
+        "valor": "ANG ELEVACION"
+      },
+      {
+        "texto": null,
+        "valor": "BRILLO SOLAR"
+      },
+      {
+        "texto": null,
+        "valor": "CAUDAL"
+      },
+      {
+        "texto": null,
+        "valor": "TIPO NUBOSIDAD"
+      },
+      {
+        "texto": null,
+        "valor": "CM"
+      },
+      {
+        "texto": null,
+        "valor": "CS"
+      },
+      {
+        "texto": null,
+        "valor": "DIR VIENTO"
+      },
+      {
+        "texto": null,
+        "valor": "DIR NUBOSIDAD"
+      },
+      {
+        "texto": null,
+        "valor": "ESTADO SUELO"
+      },
+      {
+        "texto": null,
+        "valor": "EVAPORACION"
+      },
+      {
+        "texto": null,
+        "valor": "FEN ATMOS"
+      },
+      {
+        "texto": null,
+        "valor": "HUM SUELO"
+      },
+      {
+        "texto": null,
+        "valor": "HUM RELATIVA"
+      },
+      {
+        "texto": null,
+        "valor": "NIVEL"
+      },
+      {
+        "texto": null,
+        "valor": "NUBOSIDAD"
+      },
+      {
+        "texto": null,
+        "valor": "DURACION"
+      },
+      {
+        "texto": null,
+        "valor": "PRECIPITACION"
+      },
+      {
+        "texto": null,
+        "valor": "PRES ATMOS"
+      },
+      {
+        "texto": null,
+        "valor": "RAD UV"
+      },
+      {
+        "texto": null,
+        "valor": "RAD SOLAR"
+      },
+      {
+        "texto": null,
+        "valor": "TEMPERATURA"
+      },
+      {
+        "texto": null,
+        "valor": "TEMP SUELO"
+      },
+      {
+        "texto": null,
+        "valor": "TENSION VAPOR"
+      },
+      {
+        "texto": null,
+        "valor": "TM"
+      },
+      {
+        "texto": null,
+        "valor": "VEL VIENTO"
+      }
+    ],
+    "valor": "seleccione",
+    "valorWidget": "seleccione"
+  },
+  {
+    "cantidadDatos": 1,
+    "deshabilitado": false,
+    "encontrado": true,
+    "id": "deptos",
+    "kendo": true,
+    "opciones": [
+      {
+        "texto": null,
+        "valor": "Seleccione Departamento..."
+      }
+    ],
+    "valor": "Seleccione Departamento...",
+    "valorWidget": "Seleccione Departamento..."
+  },
+  {
+    "cantidadDatos": 1,
+    "deshabilitado": false,
+    "encontrado": true,
+    "id": "municipio",
+    "kendo": true,
+    "opciones": [
+      {
+        "texto": null,
+        "valor": "Seleccione Municipio..."
+      }
+    ],
+    "valor": "Seleccione Municipio...",
+    "valorWidget": "Seleccione Municipio..."
+  },
+  {
+    "cantidadDatos": 1,
+    "deshabilitado": false,
+    "encontrado": true,
+    "id": "Codigo",
+    "kendo": true,
+    "opciones": [
+      {
+        "texto": null,
+        "valor": "Seleccione Código..."
+      }
+    ],
+    "valor": "Seleccione Código...",
+    "valorWidget": "Seleccione Código..."
+  },
+  {
+    "cantidadDatos": 1,
+    "deshabilitado": false,
+    "encontrado": true,
+    "id": "Estacion",
+    "kendo": true,
+    "opciones": [
+      {
+        "texto": null,
+        "valor": "Seleccione Nombre..."
+      }
+    ],
+    "valor": "Seleccione Nombre...",
+    "valorWidget": "Seleccione Nombre..."
+  },
+  {
+    "cantidadDatos": 1,
+    "deshabilitado": false,
+    "encontrado": true,
+    "id": "deptos2",
+    "kendo": true,
+    "opciones": [
+      {
+        "texto": null,
+        "valor": "Seleccione Departamento..."
+      }
+    ],
+    "valor": "Seleccione Departamento...",
+    "valorWidget": "Seleccione Departamento..."
+  },
+  {
+    "cantidadDatos": 1,
+    "deshabilitado": false,
+    "encontrado": true,
+    "id": "municipio2",
+    "kendo": true,
+    "opciones": [
+      {
+        "texto": null,
+        "valor": "Seleccione Municipio..."
+      }
+    ],
+    "valor": "Seleccione Municipio...",
+    "valorWidget": "Seleccione Municipio..."
+  },
+  {
+    "cantidadDatos": 1,
+    "deshabilitado": false,
+    "encontrado": true,
+    "id": "nombreEstacion",
+    "kendo": true,
+    "opciones": [
+      {
+        "texto": null,
+        "valor": "Seleccione Nombre..."
+      }
+    ],
+    "valor": "Seleccione Nombre...",
+    "valorWidget": "Seleccione Nombre..."
+  },
+  {
+    "cantidadDatos": 34,
+    "deshabilitado": false,
+    "encontrado": true,
+    "id": "deptos3",
+    "kendo": true,
+    "opciones": [
+      {
+        "texto": null,
+        "valor": "seleccione"
+      },
+      {
+        "texto": null,
+        "valor": 5
+      },
+      {
+        "texto": null,
+        "valor": 8
+      },
+      {
+        "texto": null,
+        "valor": 11
+      },
+      {
+        "texto": null,
+        "valor": 13
+      },
+      {
+        "texto": null,
+        "valor": 15
+      },
+      {
+        "texto": null,
+        "valor": 17
+      },
+      {
+        "texto": null,
+        "valor": 18
+      },
+      {
+        "texto": null,
+        "valor": 19
+      },
+      {
+        "texto": null,
+        "valor": 20
+      },
+      {
+        "texto": null,
+        "valor": 23
+      },
+      {
+        "texto": null,
+        "valor": 25
+      },
+      {
+        "texto": null,
+        "valor": 27
+      },
+      {
+        "texto": null,
+        "valor": 41
+      },
+      {
+        "texto": null,
+        "valor": 44
+      },
+      {
+        "texto": null,
+        "valor": 47
+      },
+      {
+        "texto": null,
+        "valor": 50
+      },
+      {
+        "texto": null,
+        "valor": 52
+      },
+      {
+        "texto": null,
+        "valor": 54
+      },
+      {
+        "texto": null,
+        "valor": 63
+      },
+      {
+        "texto": null,
+        "valor": 66
+      },
+      {
+        "texto": null,
+        "valor": 68
+      },
+      {
+        "texto": null,
+        "valor": 70
+      },
+      {
+        "texto": null,
+        "valor": 73
+      },
+      {
+        "texto": null,
+        "valor": 76
+      },
+      {
+        "texto": null,
+        "valor": 81
+      },
+      {
+        "texto": null,
+        "valor": 85
+      },
+      {
+        "texto": null,
+        "valor": 86
+      },
+      {
+        "texto": null,
+        "valor": 88
+      },
+      {
+        "texto": null,
+        "valor": 91
+      },
+      {
+        "texto": null,
+        "valor": 94
+      },
+      {
+        "texto": null,
+        "valor": 95
+      },
+      {
+        "texto": null,
+        "valor": 97
+      },
+      {
+        "texto": null,
+        "valor": 99
+      }
+    ],
+    "valor": "seleccione",
+    "valorWidget": "seleccione"
+  }
+]

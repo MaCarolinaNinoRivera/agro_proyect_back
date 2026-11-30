@@ -1,0 +1,116 @@
+[
+  {
+    "level": "INFO",
+    "message": "https://atencionciudadano.ideam.gov.co/jimu.js/main.js?wab_dv=2.5 192:14 \"jimu.js init...\"",
+    "source": "console-api",
+    "timestamp": 1792619403320
+  },
+  {
+    "level": "DEBUG",
+    "message": "https://atencionciudadano.ideam.gov.co/jimu.js/ConfigManager.js?wab_dv=2.5 135:16 \"Load Config: 35113.08203125 ms\"",
+    "source": "console-api",
+    "timestamp": 1792619448588
+  },
+  {
+    "level": "DEBUG",
+    "message": "https://atencionciudadano.ideam.gov.co/jimu.js/MapManager.js?wab_dv=2.5 213:16 \"Load Map: 398.5791015625 ms\"",
+    "source": "console-api",
+    "timestamp": 1792619448594
+  },
+  {
+    "level": "INFO",
+    "message": "https://atencionciudadano.ideam.gov.co/jimu.js/WidgetManager.js?wab_dv=2.5 113:24 \"widget [widgets/Scalebar/Widget] created.\"",
+    "source": "console-api",
+    "timestamp": 1792619448601
+  },
+  {
+    "level": "INFO",
+    "message": "https://atencionciudadano.ideam.gov.co/jimu.js/WidgetManager.js?wab_dv=2.5 113:24 \"widget [widgets/ZoomSlider/Widget] created.\"",
+    "source": "console-api",
+    "timestamp": 1792619448601
+  },
+  {
+    "level": "INFO",
+    "message": "https://atencionciudadano.ideam.gov.co/jimu.js/WidgetManager.js?wab_dv=2.5 113:24 \"widget [widgets/HomeButton/Widget] created.\"",
+    "source": "console-api",
+    "timestamp": 1792619448602
+  },
+  {
+    "level": "INFO",
+    "message": "https://atencionciudadano.ideam.gov.co/jimu.js/WidgetManager.js?wab_dv=2.5 113:24 \"widget [widgets/OverviewMap/Widget] created.\"",
+    "source": "console-api",
+    "timestamp": 1792619448605
+  },
+  {
+    "level": "INFO",
+    "message": "https://atencionciudadano.ideam.gov.co/jimu.js/WidgetManager.js?wab_dv=2.5 113:24 \"widget [widgets/Coordinate/Widget] created.\"",
+    "source": "console-api",
+    "timestamp": 1792619448605
+  },
+  {
+    "level": "INFO",
+    "message": "https://atencionciudadano.ideam.gov.co/jimu.js/WidgetManager.js?wab_dv=2.5 113:24 \"widget [widgets/Splash/Widget] created.\"",
+    "source": "console-api",
+    "timestamp": 1792619448606
+  },
+  {
+    "level": "INFO",
+    "message": "https://atencionciudadano.ideam.gov.co/jimu.js/WidgetManager.js?wab_dv=2.5 113:24 \"widget [themes/JewelryBoxTheme/widgets/HeaderController/Widget] created.\"",
+    "source": "console-api",
+    "timestamp": 1792619448607
+  },
+  {
+    "level": "INFO",
+    "message": "https://atencionciudadano.ideam.gov.co/jimu.js/PanelManager.js?wab_dv=2.5 82:20 \"panel [_20_panel] created.\"",
+    "source": "console-api",
+    "timestamp": 1792619448608
+  },
+  {
+    "level": "WARNING",
+    "message": "https://atencionciudadano.ideam.gov.co/jimu.js/portalUtils.js?wab_dv=2.5 961:18 \"credential is null.\"",
+    "source": "console-api",
+    "timestamp": 1792619448608
+  },
+  {
+    "level": "INFO",
+    "message": "https://atencionciudadano.ideam.gov.co/jimu.js/WidgetManager.js?wab_dv=2.5 113:24 \"widget [widgets/ExtentNavigate/Widget] created.\"",
+    "source": "console-api",
+    "timestamp": 1792619448608
+  },
+  {
+    "level": "INFO",
+    "message": "https://atencionciudadano.ideam.gov.co/jimu.js/WidgetManager.js?wab_dv=2.5 113:24 \"widget [widgets/Search/Widget] created.\"",
+    "source": "console-api",
+    "timestamp": 1792619448608
+  },
+  {
+    "level": "DEBUG",
+    "message": "https://atencionciudadano.ideam.gov.co/jimu.js/layoutManagers/AbsolutePositionLayoutManager.js?wab_dv=2.5 105:16 \"Load widgetOnScreen: 276.744873046875 ms\"",
+    "source": "console-api",
+    "timestamp": 1792619448610
+  },
+  {
+    "level": "INFO",
+    "message": "https://atencionciudadano.ideam.gov.co/widgets/Ciudadano/Widget.js?wab_dv=2.5 167:20 \"CiudadanoWithSubWidgets::postCreate\"",
+    "source": "console-api",
+    "timestamp": 1792619448616
+  },
+  {
+    "level": "INFO",
+    "message": "https://atencionciudadano.ideam.gov.co/jimu.js/WidgetManager.js?wab_dv=2.5 113:24 \"widget [widgets/Ciudadano/Widget] created.\"",
+    "source": "console-api",
+    "timestamp": 1792619448616
+  },
+  {
+    "level": "INFO",
+    "message": "https://atencionciudadano.ideam.gov.co/widgets/Ciudadano/Widget.js?wab_dv=2.5 191:20 \"CiudadanoWithSubWidgets::startup\"",
+    "source": "console-api",
+    "timestamp": 1792619448617
+  },
+  {
+    "level": "INFO",
+    "message": "https://atencionciudadano.ideam.gov.co/widgets/Ciudadano/Widget.js?wab_dv=2.5 3932:20 \"Se abre el widget Consultar--->\"",
+    "source": "console-api",
+    "timestamp": 1792619448617
+  }
+]
